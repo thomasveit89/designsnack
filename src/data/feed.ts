@@ -10,6 +10,12 @@ export type FeedItem = {
 
 export const feedItems: FeedItem[] = [
   {
+    id: 'designsnack-posters',
+    type: 'image',
+    title: 'designsnack Posters',
+    src: '/assets/feed/designsnack-posters.gif',
+  },
+  {
     id: 'joyo-demo',
     type: 'video',
     title: 'Joyo — product demo',
