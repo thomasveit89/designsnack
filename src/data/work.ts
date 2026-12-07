@@ -18,33 +18,15 @@ export type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
-    slug: 'joyo',
-    title: 'Joyo',
-    oneLiner:
-      'Turn any invitation, announcement, or gift into an interactive experience. Because the reveal is part of the magic.',
-    meta: {
-      role: 'Design Engineer',
-      duration: '6 months',
-      year: '2025–26',
-      type: 'Self-initiated',
-    },
-    heroImage: '/assets/work/joyo/joyo.webp',
-    heroVideo: '/assets/work/joyo/joyo-product-video.mp4',
-    tools: ['Figma', 'Next.js', 'Shadcn', 'Tailwind CSS', 'Supabase', 'Claude Code', 'Anthropic API', 'Unsplash API', 'Google OAuth', 'Vercel'],
-    url: 'https://www.joyo.ch',
-    urlLabel: 'Visit site',
-    nextSlug: 'finnova',
-  },
-  {
     slug: 'finnova',
     title: 'Core Banking Platform',
     oneLiner:
-      "Brought in as a UX designer to work on a large-scale project for one of Switzerland's leading core banking platforms.",
+      "Embedded as senior UX designer on a large-scale initiative at one of Switzerland's leading core banking platforms. Extended four times.",
     meta: {
-      role: 'UX Designer',
-      duration: '1 year & counting',
+      role: 'Senior UX Designer',
+      duration: 'Since April 2025',
       year: '2025–present',
-      type: 'Client work',
+      type: 'Embedded',
     },
     heroImage: '/assets/work/finnova/finnova.webp',
     tools: ['Figma', 'Design System', 'Jira', 'Confluence'],
@@ -83,6 +65,22 @@ export const caseStudies: CaseStudy[] = [
     url: 'https://www.amboss-immo.ch',
     urlLabel: 'Visit site',
     nextSlug: 'joyo',
+  },
+  {
+    slug: 'joyo',
+    title: 'Joyo',
+    oneLiner:
+      'An AI-powered platform for interactive gift experiences. Designed, built and run in production, then shut down.',
+    meta: {
+      role: 'Design Engineer',
+      duration: '6 months',
+      year: '2025–26',
+      type: 'Self-initiated · shut down 2026',
+    },
+    heroImage: '/assets/work/joyo/joyo.webp',
+    heroVideo: '/assets/work/joyo/joyo-product-video.mp4',
+    tools: ['Figma', 'Next.js', 'Shadcn', 'Tailwind CSS', 'Supabase', 'Claude Code', 'Anthropic API', 'Unsplash API', 'Google OAuth', 'Vercel'],
+    nextSlug: 'finnova',
   },
 ]
 

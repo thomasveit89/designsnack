@@ -6,23 +6,12 @@ import { Button } from '@/components/ui/Button'
 
 const projects = [
   {
-    id: 'joyo',
-    slug: '/work/joyo',
-    title: 'Joyo',
-    description:
-      'Designed and built an AI-powered SaaS platform for personalised gift experiences – from concept to production.',
-    tag: 'Self-initiated · 2025/26',
-    bg: '#fafaf9',
-    dark: false,
-    image: '/assets/work/joyo/joyo.webp',
-  },
-  {
     id: 'finnova',
     slug: '/work/finnova',
     title: 'Core Banking Platform',
     description:
-      "One year embedded as senior design partner on one of Switzerland's leading core banking platforms.",
-    tag: 'Embedded · 1 year & counting',
+      "Embedded as senior design partner on one of Switzerland's leading core banking platforms. Extended four times.",
+    tag: 'Embedded · since 2025',
     bg: '#0e0e10',
     dark: true,
     image: '/assets/work/finnova/finnova.webp',
@@ -49,6 +38,17 @@ const projects = [
     bg: '#14161a',
     dark: true,
     image: '/assets/work/amboss/amboss-immobilien.webp',
+  },
+  {
+    id: 'joyo',
+    slug: '/work/joyo',
+    title: 'Joyo',
+    description:
+      'Designed and built an AI-powered platform for interactive gift experiences. Ran it in production, then shut it down.',
+    tag: 'Self-initiated · 2025–26 · Shut down',
+    bg: '#fafaf9',
+    dark: false,
+    image: '/assets/work/joyo/joyo.webp',
   },
 ]
 

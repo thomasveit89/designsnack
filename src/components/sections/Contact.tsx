@@ -2,6 +2,7 @@
 
 import { useRef } from 'react'
 import { motion, useInView } from 'framer-motion'
+import { AvailabilityStatus } from '@/components/ui/AvailabilityStatus'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -48,30 +49,7 @@ export function Contact() {
             transition={{ duration: 0.7, ease, delay: 0.3 }}
             className="flex items-center gap-5"
           >
-            {/* Availability */}
-            <div className="flex items-center gap-2">
-              <div className="relative flex-none w-[7px] h-[7px]">
-                {/* Radiating ring 1 */}
-                <motion.span
-                  className="absolute inset-0 rounded-full"
-                  animate={{ scale: [1, 2.5, 3], opacity: [0, 0.25, 0] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: 'easeOut' }}
-                  style={{ backgroundColor: '#4ade80' }}
-                />
-                {/* Radiating ring 2 — staggered */}
-                <motion.span
-                  className="absolute inset-0 rounded-full"
-                  animate={{ scale: [1, 2.5, 3], opacity: [0, 0.45, 0] }}
-                  transition={{ duration: 3, repeat: Infinity, ease: 'easeOut', delay: 1.5 }}
-                  style={{ backgroundColor: '#4ade80' }}
-                />
-                {/* Core dot */}
-                <span className="absolute inset-0 rounded-full" style={{ backgroundColor: '#4ade80' }} />
-              </div>
-              <span className="font-medium text-muted" style={{ fontSize: '18px' }}>
-                Available for new projects
-              </span>
-            </div>
+            <AvailabilityStatus variant="long" className="lg:justify-end" />
           </motion.div>
         </div>
 

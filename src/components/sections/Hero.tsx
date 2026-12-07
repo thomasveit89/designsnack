@@ -3,6 +3,7 @@
 import { motion } from 'framer-motion'
 import { Button } from '@/components/ui/Button'
 import { HeroPhysics } from './HeroPhysics'
+import { AvailabilityStatus } from '@/components/ui/AvailabilityStatus'
 
 const ease = [0.22, 1, 0.36, 1] as const
 
@@ -87,11 +88,12 @@ export function Hero() {
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7, ease, delay: 1.25 }}
-          className="mt-12 pointer-events-auto w-fit"
+          className="mt-12 pointer-events-auto flex flex-col items-start gap-5 md:flex-row md:items-center md:gap-8"
         >
           <Button href="mailto:tommy@designsnack.ch">
             Let&apos;s chat →
           </Button>
+          <AvailabilityStatus size="lg" />
         </motion.div>
       </div>
     </section>

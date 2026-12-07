@@ -5,10 +5,10 @@ import { CaseStudyBody, Intro, Closing } from '@/components/work/CaseStudyBody'
 
 export const metadata: Metadata = {
   title: 'Core Banking Platform — DESIGNSNACK',
-  description: "Brought in as a UX designer to work on a large-scale project for one of Switzerland's leading core banking platforms.",
+  description: "Embedded as senior UX designer on a large-scale initiative at one of Switzerland's leading core banking platforms.",
   openGraph: {
     title: 'Core Banking Platform — DESIGNSNACK',
-    description: "Brought in as a UX designer to work on a large-scale project for one of Switzerland's leading core banking platforms.",
+    description: "Embedded as senior UX designer on a large-scale initiative at one of Switzerland's leading core banking platforms.",
     url: 'https://designsnack.ch/work/finnova',
   },
 }
@@ -30,11 +30,11 @@ export default function FinnovaPage() {
     >
       <CaseStudyBody>
         <Intro>
-          I was hired as a UX designer to contribute to a large and complex product initiative at
+          I was brought in as a senior UX designer to contribute to a large and complex product initiative at
           one of Switzerland&apos;s most established core banking platforms. The work involved deep
           collaboration with product and engineering teams across a sustained engagement – not a
           short sprint, but the kind of project where understanding the system takes weeks before
-          you can meaningfully improve it. The contract has been extended twice.
+          you can meaningfully improve it. The engagement has been extended four times.
         </Intro>
 
         <Closing>

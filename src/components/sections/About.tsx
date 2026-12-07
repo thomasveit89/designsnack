@@ -71,7 +71,7 @@ export function About() {
         >
           <img
             src="/assets/tommy.webp"
-            alt="Thomas Veit — Design Engineer based in Zurich"
+            alt="Thomas Veit — Design Engineer based in Romanshorn, Switzerland"
             className="block w-full rounded-t-[16px]"
             style={{ maxWidth: '420px' }}
           />

@@ -17,12 +17,15 @@ export function Footer() {
       <div className="border-t border-white/10 pt-8 md:pt-10 flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
 
         {/* Left: brand identity */}
-        <div>
+        <div className="flex items-center gap-4">
           <img
             src="/assets/designsnack-logo.svg"
             alt="DESIGNSNACK"
             className="h-[14px] md:h-[18px] w-auto"
           />
+          <span className="font-medium text-steel-mist" style={{ fontSize: '13px' }}>
+            © {new Date().getFullYear()} DESIGNSNACK GmbH
+          </span>
         </div>
 
         {/* Right: status + links */}

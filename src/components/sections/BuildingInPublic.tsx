@@ -244,7 +244,7 @@ export function BuildingInPublic() {
           className="font-medium text-muted mt-8"
           style={{ fontSize: 'clamp(17px, 2vw, 32px)' }}
         >
-          A feed of AI experiments, videos, shipped products, and things I&apos;m making.
+          Side projects, experiments, and things I&apos;m making. Shipped or not.
         </p>
       </motion.div>
 

@@ -5,10 +5,10 @@ import { CaseStudyBody, Intro, Chapter, Closing } from '@/components/work/CaseSt
 
 export const metadata: Metadata = {
   title: 'Joyo — DESIGNSNACK',
-  description: 'Turn any invitation, announcement, or gift into an interactive experience. Because the reveal is part of the magic.',
+  description: 'An AI-powered platform for interactive gift experiences. Designed, built and run in production, then shut down.',
   openGraph: {
     title: 'Joyo — DESIGNSNACK',
-    description: 'Turn any invitation, announcement, or gift into an interactive experience. Because the reveal is part of the magic.',
+    description: 'An AI-powered platform for interactive gift experiences. Designed, built and run in production, then shut down.',
     url: 'https://designsnack.ch/work/joyo',
   },
 }
@@ -64,9 +64,10 @@ export default function JoyoPage() {
         </Chapter>
 
         <Closing>
-          Joyo is live – the full flow in production, in English and German. Designing and building
-          a consumer SaaS solo, from concept through Claude API integration to deployed product, is
-          what Design Engineer means in practice.
+          Joyo ran in production, the full flow in English and German, until I shut it down in
+          November 2026. Designing and building a consumer SaaS solo, from concept through Claude
+          API integration to a deployed product, is what Design Engineer means in practice. Knowing
+          when to stop is part of building products too.
         </Closing>
       </CaseStudyBody>
     </CaseStudyLayout>

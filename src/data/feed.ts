@@ -16,12 +16,6 @@ export const feedItems: FeedItem[] = [
     src: '/assets/feed/designsnack-posters.gif',
   },
   {
-    id: 'joyo-demo',
-    type: 'video',
-    title: 'Joyo — product demo',
-    src: '/assets/feed/joyo-product-video.mp4',
-  },
-  {
     id: 'empire-builder',
     type: 'video',
     title: 'Empire Builder',
@@ -44,12 +38,6 @@ export const feedItems: FeedItem[] = [
     type: 'video',
     title: 'Laws & Patterns',
     src: '/assets/feed/laws-and-patterns.mp4',
-  },
-  {
-    id: 'cvsnack',
-    type: 'image',
-    title: 'CV Snack',
-    src: '/assets/feed/cvsnack.webp',
   },
   {
     id: 'design-system',
