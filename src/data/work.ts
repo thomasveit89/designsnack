@@ -30,6 +30,21 @@ export const caseStudies: CaseStudy[] = [
     },
     heroImage: '/assets/work/finnova/finnova.webp',
     tools: ['Figma', 'Design System', 'Jira', 'Confluence'],
+    nextSlug: 'plan',
+  },
+  {
+    slug: 'plan',
+    title: 'Plan',
+    oneLiner:
+      'Shift planning for Swiss nursing homes, with an auto-planner that knows Swiss labour law. Designed, built, and running in a pilot.',
+    meta: {
+      role: 'Design Engineer',
+      duration: 'Since August 2026',
+      year: '2026',
+      type: 'Product · with Rexpert',
+    },
+    heroImage: '/assets/work/plan/plan-schedule.jpg',
+    tools: ['Next.js', 'TypeScript', 'Tailwind CSS', 'shadcn/ui', 'Prisma', 'Supabase', 'Python', 'OR-Tools', 'Vercel', 'Claude Code'],
     nextSlug: 'laws-and-patterns',
   },
   {

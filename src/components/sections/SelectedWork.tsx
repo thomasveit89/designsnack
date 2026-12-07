@@ -17,6 +17,17 @@ const projects = [
     image: '/assets/work/finnova/finnova.webp',
   },
   {
+    id: 'plan',
+    slug: '/work/plan',
+    title: 'Plan',
+    description:
+      'Designed and built shift planning for Swiss nursing homes, with an auto-planner that knows Swiss labour law. Running in a pilot.',
+    tag: 'Product · pilot 2026',
+    bg: '#fafaf9',
+    dark: false,
+    image: '/assets/work/plan/plan-schedule.jpg',
+  },
+  {
     id: 'laws-and-patterns',
     slug: '/work/laws-and-patterns',
     title: 'Laws & Patterns',
