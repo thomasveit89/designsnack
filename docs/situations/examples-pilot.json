@@ -16,9 +16,9 @@
           "basis": "practice"
         },
         {
-          "situation": "pricing",
-          "scenario": "You're deciding how many plans to show on the pricing page.",
-          "guidance": "Three plans with one highlighted is usually easier to choose from than five. If you need more, add a step that asks what people need and recommend one plan.",
+          "situation": "search",
+          "scenario": "Your search page shows 15 filter groups at once.",
+          "guidance": "Every visible filter is one more thing to weigh. Show the few that people actually use for this kind of search, and tuck the rest behind 'More filters'.",
           "basis": "practice"
         },
         {
@@ -195,9 +195,9 @@
           "basis": "practice"
         },
         {
-          "situation": "choices",
-          "scenario": "A product list has a 'most popular' badge.",
-          "guidance": "A popularity badge helps undecided people choose quickly. Make sure it's true and kept up to date, because fake popularity is easy to spot and costs trust.",
+          "situation": "community",
+          "scenario": "New members of your community don't know what to post.",
+          "guidance": "Show what others have shared, like a few great recent posts or a thread where people introduce themselves. Seeing others go first makes it easier to join in.",
           "basis": "practice"
         }
       ]

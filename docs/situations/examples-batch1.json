@@ -5,265 +5,773 @@
     {
       "slug": "consistency-standards",
       "examples": [
-        { "situation": "copy", "scenario": "Your product says 'Delete', 'Remove' and 'Archive' for what turns out to be the same action.", "guidance": "Pick one word per action and keep it in a shared glossary. If the actions really differ, make the difference visible and explain it once.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "Two teams built two tables in the same product: one sorts by clicking the header, the other with a dropdown.", "guidance": "Same component, same behavior. One shared table in the design system is cheaper than teaching users two ways to do the same thing.", "basis": "practice" },
-        { "situation": "presenting", "scenario": "A stakeholder wants the main button on one important page to be orange, so it stands out.", "guidance": "Breaking the system once teaches people that color means nothing. Make the action stand out with placement and hierarchy within the rules, or change the rule everywhere.", "basis": "practice" }
+        {
+          "situation": "copy",
+          "scenario": "Your product says 'Delete', 'Remove' and 'Archive' for what turns out to be the same action.",
+          "guidance": "Pick one word per action and keep it in a shared glossary. If the actions really differ, make the difference visible and explain it once.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "Two teams built two tables in the same product: one sorts by clicking the header, the other with a dropdown.",
+          "guidance": "Same component, same behavior. One shared table in the design system is cheaper than teaching users two ways to do the same thing.",
+          "basis": "practice"
+        },
+        {
+          "situation": "presenting",
+          "scenario": "A stakeholder wants the main button on one important page to be orange, so it stands out.",
+          "guidance": "Breaking the system once teaches people that color means nothing. Make the action stand out with placement and hierarchy within the rules, or change the rule everywhere.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "error-prevention",
       "examples": [
-        { "situation": "forms", "scenario": "People keep entering dates in the wrong format in your booking form.", "guidance": "Use a date picker, or accept any reasonable format and show how you read it ('Tue, 3 March'). A constraint prevents the error; a message only reports it.", "basis": "practice" },
-        { "situation": "errors", "scenario": "Users still delete projects by accident, despite a confirmation dialog.", "guidance": "People click through 'Are you sure?' out of habit. Offer undo or a trash with recovery instead, and for the riskiest actions, ask them to type the project name.", "basis": "practice" },
-        { "situation": "checkout", "scenario": "Customers keep shipping orders to an old address.", "guidance": "Show the address in plain words on the final review step, and flag it when it differs from their recent orders. Catch the slip where it happens.", "basis": "practice" }
+        {
+          "situation": "forms",
+          "scenario": "People keep entering dates in the wrong format in your booking form.",
+          "guidance": "Use a date picker, or accept any reasonable format and show how you read it ('Tue, 3 March'). A constraint prevents the error; a message only reports it.",
+          "basis": "practice"
+        },
+        {
+          "situation": "errors",
+          "scenario": "Users still delete projects by accident, despite a confirmation dialog.",
+          "guidance": "People click through 'Are you sure?' out of habit. Offer undo or a trash with recovery instead, and for the riskiest actions, ask them to type the project name.",
+          "basis": "practice"
+        },
+        {
+          "situation": "search",
+          "scenario": "A search for 'iphnoe case' returns nothing because of a typo.",
+          "guidance": "Tolerate typos and show results for the likely spelling, with a link back to the original. A dead-end 'No results' page is a mistake the system could have caught.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "nudging-principle",
       "examples": [
-        { "situation": "settings", "scenario": "You want more people to turn on automatic backups.", "guidance": "Make it the default, with a clear way to turn it off and one line on why it matters. Defaults are the strongest nudge, so use them only in the user's interest.", "basis": "research", "source": "Johnson & Goldstein (2003); Thaler & Sunstein (2008)" },
-        { "situation": "habits", "scenario": "Your health app wants people to drink more water.", "guidance": "A small cue at the right moment, like a reminder after a workout, works better than a lecture. Nudge toward the user's own goal, not your engagement metric.", "basis": "practice" },
-        { "situation": "checkout", "scenario": "Marketing wants a pre-ticked 'Subscribe to our newsletter' box at checkout.", "guidance": "That isn't a nudge, it's a choice made for people, and in the EU it doesn't count as consent. Use an unticked box and say what's in it for them.", "basis": "practice" }
+        {
+          "situation": "settings",
+          "scenario": "You want more people to turn on automatic backups.",
+          "guidance": "Make it the default, with a clear way to turn it off and one line on why it matters. Defaults are the strongest nudge, so use them only in the user's interest.",
+          "basis": "research",
+          "source": "Johnson & Goldstein (2003); Thaler & Sunstein (2008)"
+        },
+        {
+          "situation": "habits",
+          "scenario": "Your health app wants people to drink more water.",
+          "guidance": "A small cue at the right moment, like a reminder after a workout, works better than a lecture. Nudge toward the user's own goal, not your engagement metric.",
+          "basis": "practice"
+        },
+        {
+          "situation": "checkout",
+          "scenario": "Marketing wants a pre-ticked 'Subscribe to our newsletter' box at checkout.",
+          "guidance": "That isn't a nudge, it's a choice made for people, and in the EU it doesn't count as consent. Use an unticked box and say what's in it for them.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "occams-razor",
       "examples": [
-        { "situation": "planning", "scenario": "Your team proposes a configurable rules engine for a problem three customers have.", "guidance": "Ship the simplest thing that solves the known cases. Add flexibility when real demand shows up, not before.", "basis": "practice" },
-        { "situation": "experiments", "scenario": "Sign-ups dropped, and the team debates a bug in the new form versus a shift in the market.", "guidance": "Check the simple, testable explanation first. A broken form is more likely than a change in mood, and much quicker to rule out.", "basis": "practice" },
-        { "situation": "settings", "scenario": "A feature request asks for one more toggle in settings.", "guidance": "Before adding a setting, ask whether a better default would remove the need. Every setting is a decision you hand to the user.", "basis": "practice" }
+        {
+          "situation": "planning",
+          "scenario": "Your team proposes a configurable rules engine for a problem three customers have.",
+          "guidance": "Ship the simplest thing that solves the known cases. Add flexibility when real demand shows up, not before.",
+          "basis": "practice"
+        },
+        {
+          "situation": "experiments",
+          "scenario": "Sign-ups dropped, and the team debates a bug in the new form versus a shift in the market.",
+          "guidance": "Check the simple, testable explanation first. A broken form is more likely than a change in mood, and much quicker to rule out.",
+          "basis": "practice"
+        },
+        {
+          "situation": "settings",
+          "scenario": "A feature request asks for one more toggle in settings.",
+          "guidance": "Before adding a setting, ask whether a better default would remove the need. Every setting is a decision you hand to the user.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "recognition-over-recall",
       "examples": [
-        { "situation": "search", "scenario": "Your search box stays empty until people start typing.", "guidance": "Show recent and popular searches as soon as the field is focused. People recognize what they want much faster than they can put it into words.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "Your editor is only efficient for people who memorize its shortcuts.", "guidance": "Add a command palette that lists every action with its shortcut. Newcomers find things by browsing, and pick up the shortcuts along the way.", "basis": "practice" },
-        { "situation": "forms", "scenario": "Your support form asks people to type their order number.", "guidance": "For signed-in users, let them pick the order from a list of recent ones. Nobody remembers order numbers.", "basis": "practice" }
+        {
+          "situation": "search",
+          "scenario": "Your search box stays empty until people start typing.",
+          "guidance": "Show recent and popular searches as soon as the field is focused. People recognize what they want much faster than they can put it into words.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "Your editor is only efficient for people who memorize its shortcuts.",
+          "guidance": "Add a command palette that lists every action with its shortcut. Newcomers find things by browsing, and pick up the shortcuts along the way.",
+          "basis": "practice"
+        },
+        {
+          "situation": "forms",
+          "scenario": "Your support form asks people to type their order number.",
+          "guidance": "For signed-in users, let them pick the order from a list of recent ones. Nobody remembers order numbers.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "temptation-coupling",
       "examples": [
-        { "situation": "habits", "scenario": "Users of your language app keep skipping the grammar lessons.", "guidance": "Pair them with something people enjoy, like unlocking the next chapter of a story only after practice. The reward makes the chore easier to start.", "basis": "research", "source": "Milkman, Minson & Volpp (2014)" },
-        { "situation": "onboarding", "scenario": "Filling in a profile is a chore new users put off.", "guidance": "Let people do the enjoyable part first, then ask for details when they unlock something they actually want.", "basis": "practice" },
-        { "situation": "learning", "scenario": "Employees have to complete mandatory security training.", "guidance": "Short sessions built around real stories or a small game beat a long video. Keep the fun part from overshadowing what people need to learn.", "basis": "practice" }
+        {
+          "situation": "habits",
+          "scenario": "Users of your language app keep skipping the grammar lessons.",
+          "guidance": "Pair them with something people enjoy, like unlocking the next chapter of a story only after practice. The reward makes the chore easier to start.",
+          "basis": "research",
+          "source": "Milkman, Minson & Volpp (2014)"
+        },
+        {
+          "situation": "onboarding",
+          "scenario": "Filling in a profile is a chore new users put off.",
+          "guidance": "Let people do the enjoyable part first, then ask for details when they unlock something they actually want.",
+          "basis": "practice"
+        },
+        {
+          "situation": "learning",
+          "scenario": "Employees have to complete mandatory security training.",
+          "guidance": "Short sessions built around real stories or a small game beat a long video. Keep the fun part from overshadowing what people need to learn.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "aha-moment",
       "examples": [
-        { "situation": "onboarding", "scenario": "New users of your collaboration tool churn within the first week.", "guidance": "Find the action that goes with staying, like inviting one teammate, and get people there in the first session. Cut every step that doesn't lead to it.", "basis": "practice" },
-        { "situation": "experiments", "scenario": "You're looking for your product's aha moment in the data.", "guidance": "Compare the first week of users who stayed with those who left, looking for a specific action and threshold. Treat it as a hypothesis until an experiment confirms it.", "basis": "practice" },
-        { "situation": "landing-pages", "scenario": "Your landing page lists features, but sign-ups stay flat.", "guidance": "Show the result people get, ideally live: a demo, a sample result, something to try. Let visitors feel a bit of the aha before they sign up.", "basis": "practice" }
+        {
+          "situation": "onboarding",
+          "scenario": "New users of your collaboration tool churn within the first week.",
+          "guidance": "Find the action that goes with staying, like inviting one teammate, and get people there in the first session. Cut every step that doesn't lead to it.",
+          "basis": "practice"
+        },
+        {
+          "situation": "experiments",
+          "scenario": "You're looking for your product's aha moment in the data.",
+          "guidance": "Compare the first week of users who stayed with those who left, looking for a specific action and threshold. Treat it as a hypothesis until an experiment confirms it.",
+          "basis": "practice"
+        },
+        {
+          "situation": "landing-pages",
+          "scenario": "Your landing page lists features, but sign-ups stay flat.",
+          "guidance": "Show the result people get, ideally live: a demo, a sample result, something to try. Let visitors feel a bit of the aha before they sign up.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "cognitive-load",
       "examples": [
-        { "situation": "checkout", "scenario": "Your checkout asks for a billing address, even when it's the same as the shipping address.", "guidance": "Default to 'Same as shipping' and only show the billing fields when people untick it. Every field you remove is effort you save them.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "A dashboard shows 30 metrics, all with the same weight.", "guidance": "Lead with the three to five numbers people make decisions on, and keep the rest one click away. Dense isn't the problem; undifferentiated is.", "basis": "practice" },
-        { "situation": "copy", "scenario": "Your error messages are full of technical terms.", "guidance": "Say what happened and what to do next, in plain words. Decoding jargon is effort the user never signed up for.", "basis": "practice" }
+        {
+          "situation": "checkout",
+          "scenario": "Your checkout asks for a billing address, even when it's the same as the shipping address.",
+          "guidance": "Default to 'Same as shipping' and only show the billing fields when people untick it. Every field you remove is effort you save them.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "A dashboard shows 30 metrics, all with the same weight.",
+          "guidance": "Lead with the three to five numbers people make decisions on, and keep the rest one click away. Dense isn't the problem; undifferentiated is.",
+          "basis": "practice"
+        },
+        {
+          "situation": "copy",
+          "scenario": "Your error messages are full of technical terms.",
+          "guidance": "Say what happened and what to do next, in plain words. Decoding jargon is effort the user never signed up for.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "contrast-principle",
       "examples": [
-        { "situation": "layout", "scenario": "A dialog has three buttons, all in the same filled style.", "guidance": "Give the main action the strongest contrast, the alternative an outline, and Cancel a plain text link. Contrast tells people which one you expect them to choose.", "basis": "practice" },
-        { "situation": "forms", "scenario": "Your form uses light grey placeholder text as the only label.", "guidance": "Placeholders disappear while typing and usually fail contrast checks. Use a visible label, and keep text at a contrast ratio of at least 4.5:1, as WCAG asks.", "basis": "practice" },
-        { "situation": "presenting", "scenario": "Your slide shows a chart where every line has a strong color.", "guidance": "Grey out the context and color only the line that carries your point. The audience looks where the contrast is.", "basis": "practice" }
+        {
+          "situation": "layout",
+          "scenario": "A dialog has three buttons, all in the same filled style.",
+          "guidance": "Give the main action the strongest contrast, the alternative an outline, and Cancel a plain text link. Contrast tells people which one you expect them to choose.",
+          "basis": "practice"
+        },
+        {
+          "situation": "forms",
+          "scenario": "Your form uses light grey placeholder text as the only label.",
+          "guidance": "Placeholders disappear while typing and usually fail contrast checks. Use a visible label, and keep text at a contrast ratio of at least 4.5:1, as WCAG asks.",
+          "basis": "practice"
+        },
+        {
+          "situation": "presenting",
+          "scenario": "Your slide shows a chart where every line has a strong color.",
+          "guidance": "Grey out the context and color only the line that carries your point. The audience looks where the contrast is.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "delighters-principle",
       "examples": [
-        { "situation": "onboarding", "scenario": "A new user finishes setting up their account.", "guidance": "A small, earned moment, like a short animation and a clear 'You're all set', makes the end feel good. Keep it brief, and lead straight into the first real task.", "basis": "practice" },
-        { "situation": "planning", "scenario": "Your roadmap schedules delightful extras before basic reliability fixes.", "guidance": "Delight only works on top of basics that work. In the Kano model, broken basics cause dissatisfaction that no delighter can make up for.", "basis": "research", "source": "Kano et al. (1984)" },
-        { "situation": "feedback", "scenario": "An animation that delighted people at launch now plays 50 times a day.", "guidance": "Delighters wear off and turn into waiting time. Keep frequent moments fast, and save the surprises for rare ones.", "basis": "practice" }
+        {
+          "situation": "onboarding",
+          "scenario": "A new user finishes setting up their account.",
+          "guidance": "A small, earned moment, like a short animation and a clear 'You're all set', makes the end feel good. Keep it brief, and lead straight into the first real task.",
+          "basis": "practice"
+        },
+        {
+          "situation": "planning",
+          "scenario": "Your roadmap schedules delightful extras before basic reliability fixes.",
+          "guidance": "Delight only works on top of basics that work. In the Kano model, broken basics cause dissatisfaction that no delighter can make up for.",
+          "basis": "research",
+          "source": "Kano et al. (1984)"
+        },
+        {
+          "situation": "feedback",
+          "scenario": "An animation that delighted people at launch now plays 50 times a day.",
+          "guidance": "Delighters wear off and turn into waiting time. Keep frequent moments fast, and save the surprises for rare ones.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "discoverability",
       "examples": [
-        { "situation": "new-features", "scenario": "You launched a feature, but usage is low and people ask support for exactly that feature.", "guidance": "Put the entry point where the need comes up, inside the flow, not only in a changelog. Introduce it in context the first time it's useful.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "Your app relies on swipe gestures and long-press menus.", "guidance": "Hidden gestures are fast for people who know them and invisible to everyone else. Offer a visible alternative for every important gesture.", "basis": "practice" },
-        { "situation": "navigation", "scenario": "Your mobile app hides its main sections behind a hamburger menu.", "guidance": "Hidden navigation gets used less. If people switch between sections often, use a visible tab bar instead.", "basis": "research", "source": "Pernice & Budiu (2016), Nielsen Norman Group" }
+        {
+          "situation": "new-features",
+          "scenario": "You launched a feature, but usage is low and people ask support for exactly that feature.",
+          "guidance": "Put the entry point where the need comes up, inside the flow, not only in a changelog. Introduce it in context the first time it's useful.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "Your app relies on swipe gestures and long-press menus.",
+          "guidance": "Hidden gestures are fast for people who know them and invisible to everyone else. Offer a visible alternative for every important gesture.",
+          "basis": "practice"
+        },
+        {
+          "situation": "navigation",
+          "scenario": "Your mobile app hides its main sections behind a hamburger menu.",
+          "guidance": "Hidden navigation gets used less. If people switch between sections often, use a visible tab bar instead.",
+          "basis": "research",
+          "source": "Pernice & Budiu (2016), Nielsen Norman Group"
+        }
       ]
     },
     {
       "slug": "external-trigger",
       "examples": [
-        { "situation": "notifications", "scenario": "Your app sends a daily 'We miss you!' push notification.", "guidance": "Generic reminders teach people to ignore you. Tie each notification to something of value for that person, like a reply or a finished report.", "basis": "practice" },
-        { "situation": "onboarding", "scenario": "New users sign up, then never come back after the first day.", "guidance": "An email the next day that picks up exactly where they left off ('Your project is ready to share') brings them back to the next step, not to the home screen.", "basis": "practice" },
-        { "situation": "habits", "scenario": "You want reminders to grow into a habit.", "guidance": "External triggers get people started, but habits form when the product answers a need people already feel. Send fewer prompts as use becomes regular.", "basis": "practice" }
+        {
+          "situation": "notifications",
+          "scenario": "Your app sends a daily 'We miss you!' push notification.",
+          "guidance": "Generic reminders teach people to ignore you. Tie each notification to something of value for that person, like a reply or a finished report.",
+          "basis": "practice"
+        },
+        {
+          "situation": "onboarding",
+          "scenario": "New users sign up, then never come back after the first day.",
+          "guidance": "An email the next day that picks up exactly where they left off ('Your project is ready to share') brings them back to the next step, not to the home screen.",
+          "basis": "practice"
+        },
+        {
+          "situation": "habits",
+          "scenario": "You want reminders to grow into a habit.",
+          "guidance": "External triggers get people started, but habits form when the product answers a need people already feel. Send fewer prompts as use becomes regular.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "feedback-loop-principle",
       "examples": [
-        { "situation": "feedback", "scenario": "Clicking 'Save' shows no reaction for two seconds.", "guidance": "Respond within about a tenth of a second, even if it's only a pressed state. After a second, show progress; after ten, say how long it will take.", "basis": "research", "source": "Miller (1968); Nielsen (1993)" },
-        { "situation": "forms", "scenario": "Your password rules only appear after a failed submit.", "guidance": "Show the rules as a live checklist while people type. Immediate feedback teaches the rules without ever showing an error.", "basis": "practice" },
-        { "situation": "experiments", "scenario": "Your team only sees how a launch performed at the quarterly review.", "guidance": "Shorten the loop: a weekly look at one key metric lets you correct course while it's still cheap.", "basis": "practice" }
+        {
+          "situation": "feedback",
+          "scenario": "Clicking 'Save' shows no reaction for two seconds.",
+          "guidance": "Respond within about a tenth of a second, even if it's only a pressed state. After a second, show progress; after ten, say how long it will take.",
+          "basis": "research",
+          "source": "Miller (1968); Nielsen (1993)"
+        },
+        {
+          "situation": "forms",
+          "scenario": "Your password rules only appear after a failed submit.",
+          "guidance": "Show the rules as a live checklist while people type. Immediate feedback teaches the rules without ever showing an error.",
+          "basis": "practice"
+        },
+        {
+          "situation": "search",
+          "scenario": "Your search only runs once people press Enter.",
+          "guidance": "Show results, or at least suggestions, as people type. Seeing what a query returns helps them adjust it right away, instead of starting over.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "feedforward",
       "examples": [
-        { "situation": "checkout", "scenario": "A button says 'Continue', and it's unclear whether it charges the card.", "guidance": "Label the outcome instead: 'Pay €49 and start'. People commit more confidently when they know what's about to happen.", "basis": "practice" },
-        { "situation": "errors", "scenario": "A bulk action applies to a selection of unclear size.", "guidance": "Say how many items will be affected before people confirm: 'Delete 128 files'. Surprises after the fact are much harder to fix.", "basis": "practice" },
-        { "situation": "settings", "scenario": "A setting changes how things look, but people can't tell how until they save.", "guidance": "Show a live preview next to the control, so people see the result before they commit to it.", "basis": "practice" }
+        {
+          "situation": "checkout",
+          "scenario": "A button says 'Continue', and it's unclear whether it charges the card.",
+          "guidance": "Label the outcome instead: 'Pay €49 and start'. People commit more confidently when they know what's about to happen.",
+          "basis": "practice"
+        },
+        {
+          "situation": "errors",
+          "scenario": "A bulk action applies to a selection of unclear size.",
+          "guidance": "Say how many items will be affected before people confirm: 'Delete 128 files'. Surprises after the fact are much harder to fix.",
+          "basis": "practice"
+        },
+        {
+          "situation": "settings",
+          "scenario": "A setting changes how things look, but people can't tell how until they save.",
+          "guidance": "Show a live preview next to the control, so people see the result before they commit to it.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "flow-state",
       "examples": [
-        { "situation": "complex-tools", "scenario": "Writers using your editor get interrupted by save prompts and tooltips.", "guidance": "Save automatically and keep the interface quiet while people work. Offer tips between sessions, not in the middle of a sentence.", "basis": "practice" },
-        { "situation": "notifications", "scenario": "Your app asks for a rating in the middle of a task.", "guidance": "Ask at a natural pause, right after a success. Interrupting focused work costs goodwill and gets you worse answers.", "basis": "practice" },
-        { "situation": "learning", "scenario": "Your course has a big jump in difficulty in lesson four, where many people drop out.", "guidance": "Keep the challenge just above current skill. Add a bridging step, or adapt the difficulty to how people are doing.", "basis": "research", "source": "Csikszentmihalyi (1990)" }
+        {
+          "situation": "complex-tools",
+          "scenario": "Writers using your editor get interrupted by save prompts and tooltips.",
+          "guidance": "Save automatically and keep the interface quiet while people work. Offer tips between sessions, not in the middle of a sentence.",
+          "basis": "practice"
+        },
+        {
+          "situation": "notifications",
+          "scenario": "Your app asks for a rating in the middle of a task.",
+          "guidance": "Ask at a natural pause, right after a success. Interrupting focused work costs goodwill and gets you worse answers.",
+          "basis": "practice"
+        },
+        {
+          "situation": "learning",
+          "scenario": "Your course has a big jump in difficulty in lesson four, where many people drop out.",
+          "guidance": "Keep the challenge just above current skill. Add a bridging step, or adapt the difficulty to how people are doing.",
+          "basis": "research",
+          "source": "Csikszentmihalyi (1990)"
+        }
       ]
     },
     {
       "slug": "jakobs-law",
       "examples": [
-        { "situation": "redesign", "scenario": "The new design moves the cart icon to the left, to be different.", "guidance": "Put it where people look for it. Be distinctive in content and brand, not in where things are.", "basis": "practice" },
-        { "situation": "presenting", "scenario": "A stakeholder asks for a navigation concept nobody has seen before.", "guidance": "Show what familiar patterns save: learning time for users and questions for support. Then point to where originality would actually add value.", "basis": "practice" },
-        { "situation": "checkout", "scenario": "You're designing the checkout for a new online shop.", "guidance": "People arrive with habits from the big shops: cart, address, shipping, payment, review. Keep that order and its conventions, and spend your creativity elsewhere.", "basis": "practice" }
+        {
+          "situation": "redesign",
+          "scenario": "The new design moves the cart icon to the left, to be different.",
+          "guidance": "Put it where people look for it. Be distinctive in content and brand, not in where things are.",
+          "basis": "practice"
+        },
+        {
+          "situation": "presenting",
+          "scenario": "A stakeholder asks for a navigation concept nobody has seen before.",
+          "guidance": "Show what familiar patterns save: learning time for users and questions for support. Then point to where originality would actually add value.",
+          "basis": "practice"
+        },
+        {
+          "situation": "checkout",
+          "scenario": "You're designing the checkout for a new online shop.",
+          "guidance": "People arrive with habits from the big shops: cart, address, shipping, payment, review. Keep that order and its conventions, and spend your creativity elsewhere.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "law-of-proximity",
       "examples": [
-        { "situation": "forms", "scenario": "In your form, the gap between a label and its field is the same as the gap to the next field.", "guidance": "Make the label-to-field gap clearly smaller than the gap between fields, so it's obvious which label belongs where.", "basis": "practice" },
-        { "situation": "choices", "scenario": "In a product grid, each price sits closer to the next card than to its own product.", "guidance": "Space inside a card should always be smaller than the space between cards. Otherwise people pair the wrong price with the wrong product.", "basis": "practice" },
-        { "situation": "settings", "scenario": "Your settings page lists 20 options in one long column.", "guidance": "Group related options, with more space between groups and a short heading for each. Spacing alone makes the structure readable.", "basis": "practice" }
+        {
+          "situation": "forms",
+          "scenario": "In your form, the gap between a label and its field is the same as the gap to the next field.",
+          "guidance": "Make the label-to-field gap clearly smaller than the gap between fields, so it's obvious which label belongs where.",
+          "basis": "practice"
+        },
+        {
+          "situation": "choices",
+          "scenario": "In a product grid, each price sits closer to the next card than to its own product.",
+          "guidance": "Space inside a card should always be smaller than the space between cards. Otherwise people pair the wrong price with the wrong product.",
+          "basis": "practice"
+        },
+        {
+          "situation": "settings",
+          "scenario": "Your settings page lists 20 options in one long column.",
+          "guidance": "Group related options, with more space between groups and a short heading for each. Spacing alone makes the structure readable.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "law-of-similarity",
       "examples": [
-        { "situation": "layout", "scenario": "Links and bold text both use your brand blue.", "guidance": "If it looks clickable, people expect it to be. Reserve the link style for links only.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "A chart uses similar shades for unrelated data series.", "guidance": "Similar colors read as related. Give related series similar colors, and clearly different ones to the series people need to compare.", "basis": "practice" },
-        { "situation": "navigation", "scenario": "Your tabs and your filter chips look identical.", "guidance": "They do different things, so make them look different. Similar styling promises similar behavior.", "basis": "practice" }
+        {
+          "situation": "layout",
+          "scenario": "Links and bold text both use your brand blue.",
+          "guidance": "If it looks clickable, people expect it to be. Reserve the link style for links only.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "A chart uses similar shades for unrelated data series.",
+          "guidance": "Similar colors read as related. Give related series similar colors, and clearly different ones to the series people need to compare.",
+          "basis": "practice"
+        },
+        {
+          "situation": "navigation",
+          "scenario": "Your tabs and your filter chips look identical.",
+          "guidance": "They do different things, so make them look different. Similar styling promises similar behavior.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "millers-rule",
       "examples": [
-        { "situation": "forms", "scenario": "People need to copy a 12-digit code from one screen to another.", "guidance": "Group the digits (482 193 765 004), or better, let people copy it or fill it in automatically. Working memory holds very little.", "basis": "research", "source": "Miller (1956); Cowan (2001)" },
-        { "situation": "presenting", "scenario": "You're presenting 12 findings from a research study.", "guidance": "Lead with three to five key insights, and put the rest in an appendix. Nobody walks out remembering twelve.", "basis": "practice" },
-        { "situation": "navigation", "scenario": "Someone cites Miller's 7±2 to argue the menu can't have more than seven items.", "guidance": "Miller is about holding things in memory, not choosing from a list you can see. A longer, well-grouped menu is fine, because nobody has to memorize it.", "basis": "practice" }
+        {
+          "situation": "forms",
+          "scenario": "People need to copy a 12-digit code from one screen to another.",
+          "guidance": "Group the digits (482 193 765 004), or better, let people copy it or fill it in automatically. Working memory holds very little.",
+          "basis": "research",
+          "source": "Miller (1956); Cowan (2001)"
+        },
+        {
+          "situation": "presenting",
+          "scenario": "You're presenting 12 findings from a research study.",
+          "guidance": "Lead with three to five key insights, and put the rest in an appendix. Nobody walks out remembering twelve.",
+          "basis": "practice"
+        },
+        {
+          "situation": "navigation",
+          "scenario": "Someone cites Miller's 7±2 to argue the menu can't have more than seven items.",
+          "guidance": "Miller is about holding things in memory, not choosing from a list you can see. A longer, well-grouped menu is fine, because nobody has to memorize it.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "pareto-principle",
       "examples": [
-        { "situation": "planning", "scenario": "Your backlog holds 80 small improvement requests.", "guidance": "Find the few that touch the most-used flows, and start there. Usage data is a better guide than whoever asks loudest.", "basis": "practice" },
-        { "situation": "research", "scenario": "You only have time to test a few flows this quarter.", "guidance": "Test the flows most people use and the ones that carry revenue. A small share of tasks usually covers most of the experience.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "Your toolbar shows all 40 tools with equal weight.", "guidance": "Show the handful most people use, and keep the rest one click away. Check the usage data first: the top tools are rarely the ones the team expects.", "basis": "practice" }
+        {
+          "situation": "planning",
+          "scenario": "Your backlog holds 80 small improvement requests.",
+          "guidance": "Find the few that touch the most-used flows, and start there. Usage data is a better guide than whoever asks loudest.",
+          "basis": "practice"
+        },
+        {
+          "situation": "research",
+          "scenario": "You only have time to test a few flows this quarter.",
+          "guidance": "Test the flows most people use and the ones that carry revenue. A small share of tasks usually covers most of the experience.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "Your toolbar shows all 40 tools with equal weight.",
+          "guidance": "Show the handful most people use, and keep the rest one click away. Check the usage data first: the top tools are rarely the ones the team expects.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "provide-exit-points",
       "examples": [
-        { "situation": "onboarding", "scenario": "Your setup wizard has no way to skip or leave.", "guidance": "Let people skip and finish later, and keep what they've entered. Feeling trapped makes people quit the whole product, not just the wizard.", "basis": "practice" },
-        { "situation": "cancellation", "scenario": "Cancelling a subscription requires calling support.", "guidance": "Let people cancel the same way they signed up. It's fairer, it protects trust, and in some countries, such as Germany, it's a legal requirement.", "basis": "practice" },
-        { "situation": "forms", "scenario": "A modal dialog can only be closed by completing it.", "guidance": "Add a visible close button, support Esc, and keep what people typed in case they come back.", "basis": "practice" }
+        {
+          "situation": "onboarding",
+          "scenario": "Your setup wizard has no way to skip or leave.",
+          "guidance": "Let people skip and finish later, and keep what they've entered. Feeling trapped makes people quit the whole product, not just the wizard.",
+          "basis": "practice"
+        },
+        {
+          "situation": "cancellation",
+          "scenario": "Cancelling a subscription requires calling support.",
+          "guidance": "Let people cancel the same way they signed up. It's fairer, it protects trust, and in some countries, such as Germany, it's a legal requirement.",
+          "basis": "practice"
+        },
+        {
+          "situation": "forms",
+          "scenario": "A modal dialog can only be closed by completing it.",
+          "guidance": "Add a visible close button, support Esc, and keep what people typed in case they come back.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "self-initiated-triggers-principle",
       "examples": [
-        { "situation": "notifications", "scenario": "Your app decides on its own when to send study reminders.", "guidance": "Let people pick the time and frequency, for example during onboarding. Reminders people chose feel like help, not noise.", "basis": "practice" },
-        { "situation": "habits", "scenario": "Users set a goal, then forget about it.", "guidance": "Let them tie the reminder to something they already do ('after my morning coffee'). Plans linked to an existing routine are more likely to be followed.", "basis": "research", "source": "Gollwitzer (1999)" },
-        { "situation": "settings", "scenario": "People switch off all notifications because the only control is on or off.", "guidance": "Offer controls per type and a snooze. People who can tune their reminders are more likely to keep them on.", "basis": "practice" }
+        {
+          "situation": "notifications",
+          "scenario": "Your app decides on its own when to send study reminders.",
+          "guidance": "Let people pick the time and frequency, for example during onboarding. Reminders people chose feel like help, not noise.",
+          "basis": "practice"
+        },
+        {
+          "situation": "habits",
+          "scenario": "Users set a goal, then forget about it.",
+          "guidance": "Let them tie the reminder to something they already do ('after my morning coffee'). Plans linked to an existing routine are more likely to be followed.",
+          "basis": "research",
+          "source": "Gollwitzer (1999)"
+        },
+        {
+          "situation": "settings",
+          "scenario": "People switch off all notifications because the only control is on or off.",
+          "guidance": "Offer controls per type and a snooze. People who can tune their reminders are more likely to keep them on.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "sensory-appeal",
       "examples": [
-        { "situation": "checkout", "scenario": "Your mobile app confirms a payment only on screen.", "guidance": "A short haptic tap at the moment of success makes it feel solid. Keep sound optional, since people often pay in quiet places.", "basis": "practice" },
-        { "situation": "landing-pages", "scenario": "The page for your physical product only uses stock photos.", "guidance": "Show texture, material and use: close-ups, short video, sound if it matters. People buy what they can almost feel.", "basis": "practice" },
-        { "situation": "feedback", "scenario": "Your app signals success only with a sound.", "guidance": "Pair every sound with a visual or haptic cue, so the meaning survives on mute and for people who can't hear it.", "basis": "practice" }
+        {
+          "situation": "checkout",
+          "scenario": "Your mobile app confirms a payment only on screen.",
+          "guidance": "A short haptic tap at the moment of success makes it feel solid. Keep sound optional, since people often pay in quiet places.",
+          "basis": "practice"
+        },
+        {
+          "situation": "landing-pages",
+          "scenario": "The page for your physical product only uses stock photos.",
+          "guidance": "Show texture, material and use: close-ups, short video, sound if it matters. People buy what they can almost feel.",
+          "basis": "practice"
+        },
+        {
+          "situation": "feedback",
+          "scenario": "Your app signals success only with a sound.",
+          "guidance": "Pair every sound with a visual or haptic cue, so the meaning survives on mute and for people who can't hear it.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "serial-position-effect",
       "examples": [
-        { "situation": "navigation", "scenario": "You're deciding the order of items in your app's tab bar.", "guidance": "Put the most important destinations first and last. The middle positions get the least attention.", "basis": "practice" },
-        { "situation": "research", "scenario": "Your usability test always runs its tasks in the same order.", "guidance": "Early and late tasks are remembered and rated differently, which skews the results. Rotate the task order between participants.", "basis": "practice" },
-        { "situation": "copy", "scenario": "You're writing a list of benefits for an email.", "guidance": "People remember the first and last items best. Open with the strongest benefit and close with the second strongest.", "basis": "research", "source": "Murdock (1962)" }
+        {
+          "situation": "search",
+          "scenario": "Your best search match ends up below three sponsored results.",
+          "guidance": "People look at the first few results most and rarely scroll. Put the best match first, and label sponsored results so clearly that nobody mistakes them for it.",
+          "basis": "practice"
+        },
+        {
+          "situation": "research",
+          "scenario": "Your usability test always runs its tasks in the same order.",
+          "guidance": "Early and late tasks are remembered and rated differently, which skews the results. Rotate the task order between participants.",
+          "basis": "practice"
+        },
+        {
+          "situation": "copy",
+          "scenario": "You're writing a list of benefits for an email.",
+          "guidance": "People remember the first and last items best. Open with the strongest benefit and close with the second strongest.",
+          "basis": "research",
+          "source": "Murdock (1962)"
+        }
       ]
     },
     {
       "slug": "shaping",
       "examples": [
-        { "situation": "onboarding", "scenario": "Your app asks new users for a big step first, like importing all their data.", "guidance": "Start with one small win, like importing a single file, acknowledge it, then build up. Each step makes the next one easier.", "basis": "practice" },
-        { "situation": "habits", "scenario": "Your fitness app suggests a 5k run to beginners.", "guidance": "Start with what they can do today, like a ten-minute walk, and raise the bar step by step, reinforcing each one.", "basis": "research", "source": "Skinner (1953)" },
-        { "situation": "learning", "scenario": "New users of your tool never reach its advanced features.", "guidance": "Introduce them one at a time, once the previous one is in use. Each feature then builds on something people already know.", "basis": "practice" }
+        {
+          "situation": "onboarding",
+          "scenario": "Your app asks new users for a big step first, like importing all their data.",
+          "guidance": "Start with one small win, like importing a single file, acknowledge it, then build up. Each step makes the next one easier.",
+          "basis": "practice"
+        },
+        {
+          "situation": "habits",
+          "scenario": "Your fitness app suggests a 5k run to beginners.",
+          "guidance": "Start with what they can do today, like a ten-minute walk, and raise the bar step by step, reinforcing each one.",
+          "basis": "research",
+          "source": "Skinner (1953)"
+        },
+        {
+          "situation": "learning",
+          "scenario": "New users of your tool never reach its advanced features.",
+          "guidance": "Introduce them one at a time, once the previous one is in use. Each feature then builds on something people already know.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "signifiers",
       "examples": [
-        { "situation": "layout", "scenario": "In your flat design, buttons and labels look almost the same.", "guidance": "Give interactive elements clear signs: shape, color, an underline or an arrow. Flat elements without them get fewer clicks and more hesitation.", "basis": "research", "source": "Moran (2017), Nielsen Norman Group" },
-        { "situation": "complex-tools", "scenario": "Cards on your board can be dragged, but nobody does it.", "guidance": "Show a drag handle and change the cursor on hover. If an interaction isn't signaled, it doesn't exist for most people.", "basis": "practice" },
-        { "situation": "copy", "scenario": "Your links say 'Click here'.", "guidance": "The words are signifiers too. 'Download the invoice (PDF)' says what happens before anyone clicks.", "basis": "practice" }
+        {
+          "situation": "layout",
+          "scenario": "In your flat design, buttons and labels look almost the same.",
+          "guidance": "Give interactive elements clear signs: shape, color, an underline or an arrow. Flat elements without them get fewer clicks and more hesitation.",
+          "basis": "research",
+          "source": "Moran (2017), Nielsen Norman Group"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "Cards on your board can be dragged, but nobody does it.",
+          "guidance": "Show a drag handle and change the cursor on hover. If an interaction isn't signaled, it doesn't exist for most people.",
+          "basis": "practice"
+        },
+        {
+          "situation": "copy",
+          "scenario": "Your links say 'Click here'.",
+          "guidance": "The words are signifiers too. 'Download the invoice (PDF)' says what happens before anyone clicks.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "skeuomorphism",
       "examples": [
-        { "situation": "new-features", "scenario": "You're introducing a new kind of control, like a gesture-based audio mixer.", "guidance": "Borrowing a familiar physical metaphor, like knobs and faders, helps people understand it at first sight. Simplify the details once it's familiar.", "basis": "practice" },
-        { "situation": "redesign", "scenario": "Your calendar app copies a paper calendar, page-turn animation included.", "guidance": "Metaphors help until they limit you. A digital calendar can search and repeat, so don't let the paper metaphor hide what paper can't do.", "basis": "practice" },
-        { "situation": "settings", "scenario": "A flat toggle leaves people unsure whether it's on or off.", "guidance": "A hint of physical form, like a knob that slides and a clearly colored 'on' side, answers the question instantly.", "basis": "practice" }
+        {
+          "situation": "new-features",
+          "scenario": "You're introducing a new kind of control, like a gesture-based audio mixer.",
+          "guidance": "Borrowing a familiar physical metaphor, like knobs and faders, helps people understand it at first sight. Simplify the details once it's familiar.",
+          "basis": "practice"
+        },
+        {
+          "situation": "redesign",
+          "scenario": "Your calendar app copies a paper calendar, page-turn animation included.",
+          "guidance": "Metaphors help until they limit you. A digital calendar can search and repeat, so don't let the paper metaphor hide what paper can't do.",
+          "basis": "practice"
+        },
+        {
+          "situation": "settings",
+          "scenario": "A flat toggle leaves people unsure whether it's on or off.",
+          "guidance": "A hint of physical form, like a knob that slides and a clearly colored 'on' side, answers the question instantly.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "teslers-law",
       "examples": [
-        { "situation": "forms", "scenario": "Users have to enter their postcode, city and region separately.", "guidance": "Let the system do the work: fill in city and region from the postcode. Complexity the system absorbs is complexity users never see.", "basis": "practice" },
-        { "situation": "planning", "scenario": "Engineering wants to 'keep it simple' by exposing raw options to users.", "guidance": "Simple to build can mean complex to use. Someone pays for the complexity, so decide on purpose whether it's the team, once, or every user, every time.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "Experts complain that your simplified tool removed the controls they rely on.", "guidance": "Simplifying for beginners pushed the complexity onto experts. Keep advanced controls available, just outside the default path.", "basis": "practice" }
+        {
+          "situation": "forms",
+          "scenario": "Users have to enter their postcode, city and region separately.",
+          "guidance": "Let the system do the work: fill in city and region from the postcode. Complexity the system absorbs is complexity users never see.",
+          "basis": "practice"
+        },
+        {
+          "situation": "planning",
+          "scenario": "Engineering wants to 'keep it simple' by exposing raw options to users.",
+          "guidance": "Simple to build can mean complex to use. Someone pays for the complexity, so decide on purpose whether it's the team, once, or every user, every time.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "Experts complain that your simplified tool removed the controls they rely on.",
+          "guidance": "Simplifying for beginners pushed the complexity onto experts. Keep advanced controls available, just outside the default path.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "visual-anchors",
       "examples": [
-        { "situation": "landing-pages", "scenario": "Visitors skim your long landing page and miss the key points.", "guidance": "Give each section a strong anchor, like a headline, a number or an image, so people can jump from one point to the next.", "basis": "practice" },
-        { "situation": "complex-tools", "scenario": "People lose track of where they are while scrolling a long table.", "guidance": "Keep the header row and the key column sticky, so there's always a fixed point to orient by.", "basis": "practice" },
-        { "situation": "learning", "scenario": "Your help articles are walls of text.", "guidance": "Use clear headings, bold key terms and short lists. People scan for anchors first and only read once they've found the right spot.", "basis": "research", "source": "Nielsen (2006); Pernice (2017), Nielsen Norman Group" }
+        {
+          "situation": "landing-pages",
+          "scenario": "Visitors skim your long landing page and miss the key points.",
+          "guidance": "Give each section a strong anchor, like a headline, a number or an image, so people can jump from one point to the next.",
+          "basis": "practice"
+        },
+        {
+          "situation": "complex-tools",
+          "scenario": "People lose track of where they are while scrolling a long table.",
+          "guidance": "Keep the header row and the key column sticky, so there's always a fixed point to orient by.",
+          "basis": "practice"
+        },
+        {
+          "situation": "learning",
+          "scenario": "Your help articles are walls of text.",
+          "guidance": "Use clear headings, bold key terms and short lists. People scan for anchors first and only read once they've found the right spot.",
+          "basis": "research",
+          "source": "Nielsen (2006); Pernice (2017), Nielsen Norman Group"
+        }
       ]
     },
     {
       "slug": "visual-hierarchy",
       "examples": [
-        { "situation": "layout", "scenario": "On your home screen, everything competes: notifications, stats, banners.", "guidance": "Decide what matters most and make it the biggest, highest and strongest. Squint at the screen: the first thing you see should be the most important.", "basis": "practice" },
-        { "situation": "presenting", "scenario": "A stakeholder asks to make the logo bigger and add more above the fold.", "guidance": "Show what users need to see first, and how each addition dilutes it. A quick five-second test with real users is a strong argument.", "basis": "practice" },
-        { "situation": "landing-pages", "scenario": "Your hero section has a headline, a subheadline, three buttons and a video.", "guidance": "One message, one main action. Make everything else visibly secondary.", "basis": "practice" }
+        {
+          "situation": "layout",
+          "scenario": "On your home screen, everything competes: notifications, stats, banners.",
+          "guidance": "Decide what matters most and make it the biggest, highest and strongest. Squint at the screen: the first thing you see should be the most important.",
+          "basis": "practice"
+        },
+        {
+          "situation": "presenting",
+          "scenario": "A stakeholder asks to make the logo bigger and add more above the fold.",
+          "guidance": "Show what users need to see first, and how each addition dilutes it. A quick five-second test with real users is a strong argument.",
+          "basis": "practice"
+        },
+        {
+          "situation": "landing-pages",
+          "scenario": "Your hero section has a headline, a subheadline, three buttons and a video.",
+          "guidance": "One message, one main action. Make everything else visibly secondary.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "von-restorff-effect",
       "examples": [
-        { "situation": "pricing", "scenario": "You want one plan to stand out on your pricing page.", "guidance": "Highlight only that one, with a different color or a 'Recommended' badge. If every plan is highlighted, none is.", "basis": "practice" },
-        { "situation": "errors", "scenario": "A critical warning looks just like your other info banners.", "guidance": "Give critical messages a distinct color, icon and position, and use that style for nothing else.", "basis": "practice" },
-        { "situation": "learning", "scenario": "The key point of a tutorial gets lost in the surrounding text.", "guidance": "Set the one thing to remember apart, as a callout or a worked example. Isolated items are remembered better.", "basis": "research", "source": "von Restorff (1933)" }
+        {
+          "situation": "pricing",
+          "scenario": "You want one plan to stand out on your pricing page.",
+          "guidance": "Highlight only that one, with a different color or a 'Recommended' badge. If every plan is highlighted, none is.",
+          "basis": "practice"
+        },
+        {
+          "situation": "errors",
+          "scenario": "A critical warning looks just like your other info banners.",
+          "guidance": "Give critical messages a distinct color, icon and position, and use that style for nothing else.",
+          "basis": "practice"
+        },
+        {
+          "situation": "learning",
+          "scenario": "The key point of a tutorial gets lost in the surrounding text.",
+          "guidance": "Set the one thing to remember apart, as a callout or a worked example. Isolated items are remembered better.",
+          "basis": "research",
+          "source": "von Restorff (1933)"
+        }
       ]
     },
     {
       "slug": "webers-law",
       "examples": [
-        { "situation": "redesign", "scenario": "You're planning a full visual redesign of a tool people use every day.", "guidance": "Roll it out in small steps, or let people switch when they're ready, so no single change feels like a disruption.", "basis": "practice" },
-        { "situation": "pricing", "scenario": "You need to raise your prices.", "guidance": "Small, regular increases are noticed less than rare big ones. Announce them anyway: hidden increases cost more trust than they save.", "basis": "practice" },
-        { "situation": "feedback", "scenario": "Your progress bar moves in steps too small to notice.", "guidance": "A change has to be big enough relative to the whole to be noticed. Make each step visible, or add a percentage.", "basis": "practice" }
+        {
+          "situation": "redesign",
+          "scenario": "You're planning a full visual redesign of a tool people use every day.",
+          "guidance": "Roll it out in small steps, or let people switch when they're ready, so no single change feels like a disruption.",
+          "basis": "practice"
+        },
+        {
+          "situation": "pricing",
+          "scenario": "You need to raise your prices.",
+          "guidance": "Small, regular increases are noticed less than rare big ones. Announce them anyway: hidden increases cost more trust than they save.",
+          "basis": "practice"
+        },
+        {
+          "situation": "feedback",
+          "scenario": "Your progress bar moves in steps too small to notice.",
+          "guidance": "A change has to be big enough relative to the whole to be noticed. Make each step visible, or add a percentage.",
+          "basis": "practice"
+        }
       ]
     },
     {
       "slug": "zeigarnik-effect",
       "examples": [
-        { "situation": "onboarding", "scenario": "Users fill in half their profile and stop.", "guidance": "Show the profile as unfinished, with a progress ring and the next step. Open tasks are more likely to stay on people's minds.", "basis": "practice" },
-        { "situation": "notifications", "scenario": "A user left a draft halfway done.", "guidance": "One gentle reminder that it's waiting, linking to the exact spot, helps people finish. Don't nag repeatedly.", "basis": "practice" },
-        { "situation": "learning", "scenario": "Every lesson in your course ends at a neat stopping point.", "guidance": "Ending on an open question or a preview of the next lesson pulls people back. Use it sparingly, or it starts to feel like a trick.", "basis": "practice" }
+        {
+          "situation": "onboarding",
+          "scenario": "Users fill in half their profile and stop.",
+          "guidance": "Show the profile as unfinished, with a progress ring and the next step. Open tasks are more likely to stay on people's minds.",
+          "basis": "practice"
+        },
+        {
+          "situation": "notifications",
+          "scenario": "A user left a draft halfway done.",
+          "guidance": "One gentle reminder that it's waiting, linking to the exact spot, helps people finish. Don't nag repeatedly.",
+          "basis": "practice"
+        },
+        {
+          "situation": "learning",
+          "scenario": "Every lesson in your course ends at a neat stopping point.",
+          "guidance": "Ending on an open question or a preview of the next lesson pulls people back. Use it sparingly, or it starts to feel like a trick.",
+          "basis": "practice"
+        }
       ]
     }
   ]
