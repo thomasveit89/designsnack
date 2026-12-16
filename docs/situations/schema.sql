@@ -1,7 +1,8 @@
 -- Situations, goals and examples for the Laws & Patterns library.
 -- Additive only: the existing `principles` table and its columns stay untouched,
 -- so the iOS app keeps working until it moves to the new data.
--- Run once in the Supabase SQL editor.
+-- Applied 2026-12-16 as migration `laws_situations_goals_examples`.
+-- Content is synced with: node scripts/situations-sql.mjs docs/situations/<examples>.json
 
 create table if not exists situation_groups (
   id    text primary key,
@@ -44,6 +45,7 @@ create table if not exists principle_goals (
   goal_id      text not null references goals(id),
   primary key (principle_id, goal_id)
 );
+create index if not exists principle_goals_goal_idx on principle_goals(goal_id);
 
 -- Public read access, like `principles`. Writes need the service role.
 alter table situation_groups   enable row level security;
@@ -52,8 +54,8 @@ alter table goals              enable row level security;
 alter table principle_examples enable row level security;
 alter table principle_goals    enable row level security;
 
-create policy "public read" on situation_groups   for select using (true);
-create policy "public read" on situations         for select using (true);
-create policy "public read" on goals              for select using (true);
-create policy "public read" on principle_examples for select using (true);
-create policy "public read" on principle_goals    for select using (true);
+create policy "public read" on situation_groups   for select to anon, authenticated using (true);
+create policy "public read" on situations         for select to anon, authenticated using (true);
+create policy "public read" on goals              for select to anon, authenticated using (true);
+create policy "public read" on principle_examples for select to anon, authenticated using (true);
+create policy "public read" on principle_goals    for select to anon, authenticated using (true);
