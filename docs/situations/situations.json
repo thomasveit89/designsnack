@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "status": "draft",
+  "goals": [
+    { "id": "reduce-effort", "label": "Make it effortless", "description": "Lower the mental and physical effort a task takes." },
+    { "id": "help-decide", "label": "Help people decide", "description": "Make choices faster, easier and more confident." },
+    { "id": "guide-attention", "label": "Guide attention", "description": "Get the right thing seen first, and the rest in order." },
+    { "id": "drive-action", "label": "Drive action", "description": "Move people to start, continue or convert." },
+    { "id": "build-trust", "label": "Build trust", "description": "Make the product and its claims feel credible and safe." },
+    { "id": "prevent-mistakes", "label": "Prevent mistakes", "description": "Avoid errors, regret and frustrating dead ends." },
+    { "id": "help-learn", "label": "Help people learn and remember", "description": "Make things understandable, learnable and memorable." },
+    { "id": "keep-coming-back", "label": "Keep people coming back", "description": "Build habits, loyalty and long-term engagement." },
+    { "id": "see-blind-spots", "label": "Check your own blind spots", "description": "Biases that skew how you research, test, decide and present." }
+  ],
+  "groups": [
+    { "id": "flows", "label": "Designing product flows" },
+    { "id": "interface", "label": "Interface and content" },
+    { "id": "growth", "label": "Growth and engagement" },
+    { "id": "work", "label": "Doing the work" }
+  ],
+  "situations": [
+    {
+      "id": "onboarding", "group": "flows", "label": "Onboarding and first use",
+      "description": "Sign-up, first-run experiences, setup wizards and the first session.",
+      "likely": ["aha-moment", "goal-gradient-effect", "zeigarnik-effect", "progressive-disclosure", "default-bias", "spark-effect", "peak-end-rule", "halo-effect", "curiosity-gap", "principle-of-reciprocity", "fresh-start-effect", "commitment-and-consistency-principle", "anchoring-bias"]
+    },
+    {
+      "id": "forms", "group": "flows", "label": "Forms and data entry",
+      "description": "Sign-up forms, surveys, settings input, multi-step flows and validation.",
+      "likely": ["chunking", "law-of-proximity", "default-bias", "error-prevention", "recognition-over-recall", "millers-rule", "spark-effect", "goal-gradient-effect", "feedback-loop-principle", "commitment-and-consistency-principle", "fittss-law"]
+    },
+    {
+      "id": "navigation", "group": "flows", "label": "Navigation and information architecture",
+      "description": "Menus, site structure, search, labels and wayfinding.",
+      "likely": ["hicks-law", "jakobs-law", "serial-position-effect", "millers-rule", "recognition-over-recall", "discoverability", "mental-model-principle", "provide-exit-points", "consistency-standards", "method-of-loci", "occams-razor"]
+    },
+    {
+      "id": "pricing", "group": "flows", "label": "Pricing and plans",
+      "description": "Pricing pages, plan tables, upgrades, trials and offers.",
+      "likely": ["anchoring-bias", "decoy-effect", "centre-stage-effect", "framing-principle", "choice-overload", "loss-aversion", "hyperbolic-discounting", "unit-bias", "scarcity-principle", "default-bias", "labor-illusion"]
+    },
+    {
+      "id": "checkout", "group": "flows", "label": "Checkout and payments",
+      "description": "Carts, checkout steps, payment methods and order confirmation.",
+      "likely": ["cashless-effect", "goal-gradient-effect", "feedforward", "error-prevention", "peak-end-rule", "commitment-and-consistency-principle", "provide-exit-points", "authority-bias", "loss-aversion"]
+    },
+    {
+      "id": "choices", "group": "flows", "label": "Product listings and comparisons",
+      "description": "Catalogs, search results, comparison tables and any set of options to pick from.",
+      "likely": ["choice-overload", "hicks-law", "cheerleader-effect", "centre-stage-effect", "serial-position-effect", "social-proof", "decision-fatigue", "picture-superiority-effect", "attentional-bias"]
+    },
+    {
+      "id": "settings", "group": "flows", "label": "Settings and personalization",
+      "description": "Preferences, defaults, customization and power-user options.",
+      "likely": ["default-bias", "decision-fatigue", "progressive-disclosure", "ikea-effect", "endowment-effect", "investment-loops", "reactance-principle", "teslers-law"]
+    },
+    {
+      "id": "errors", "group": "flows", "label": "Errors, warnings and destructive actions",
+      "description": "Error messages, confirmations, deleting data and risky or irreversible steps.",
+      "likely": ["error-prevention", "feedforward", "negativity-bias", "loss-aversion", "von-restorff-effect", "provide-exit-points", "self-serving-bias", "availability-heuristic", "contrast-principle"]
+    },
+    {
+      "id": "cancellation", "group": "flows", "label": "Cancellation, downgrades and offboarding",
+      "description": "Cancel flows, account deletion, downgrades and win-back. Retention without dark patterns.",
+      "likely": ["loss-aversion", "endowment-effect", "sunk-cost-fallacy", "provide-exit-points", "reactance-principle", "peak-end-rule", "investment-loops", "framing-principle"]
+    },
+    {
+      "id": "layout", "group": "interface", "label": "Layout and visual hierarchy",
+      "description": "Screen layout, emphasis, calls to action and grouping.",
+      "likely": ["visual-hierarchy", "contrast-principle", "von-restorff-effect", "law-of-proximity", "law-of-similarity", "law-of-pr-gnanz", "visual-anchors", "signifiers", "fittss-law", "aesthetic-usability-effect", "selective-attention", "serial-position-effect", "sensory-appeal", "skeuomorphism"]
+    },
+    {
+      "id": "copy", "group": "interface", "label": "Content, copy and messaging",
+      "description": "Microcopy, headlines, explanations and how a message is framed.",
+      "likely": ["framing-principle", "storytelling-effect", "curse-of-knowledge", "picture-superiority-effect", "chunking", "priming", "barnum-forer-effect", "backfire-effect", "cognitive-dissonance", "affect-heuristic"]
+    },
+    {
+      "id": "feedback", "group": "interface", "label": "Feedback, loading and waiting",
+      "description": "Confirmations, progress indicators, loading states and response times.",
+      "likely": ["feedback-loop-principle", "labor-illusion", "zeigarnik-effect", "goal-gradient-effect", "delighters-principle", "peak-end-rule", "self-serving-bias", "feedforward"]
+    },
+    {
+      "id": "complex-tools", "group": "interface", "label": "Complex tools and dense information",
+      "description": "Dashboards, data-heavy screens, pro tools and expert workflows.",
+      "likely": ["cognitive-load", "progressive-disclosure", "teslers-law", "chunking", "visual-anchors", "selective-attention", "law-of-pr-gnanz", "flow-state", "recognition-over-recall", "occams-razor", "pareto-principle", "law-of-the-instrument"]
+    },
+    {
+      "id": "learning", "group": "interface", "label": "Learning, help and documentation",
+      "description": "Tutorials, help centers, tooltips, education and training products.",
+      "likely": ["spacing-effect", "method-of-loci", "picture-superiority-effect", "storytelling-effect", "curse-of-knowledge", "dunning-kruger-effect", "skeuomorphism", "shaping", "chunking"]
+    },
+    {
+      "id": "redesign", "group": "interface", "label": "Redesigns and changing existing products",
+      "description": "Visual refreshes, moving features, changing workflows and migrations.",
+      "likely": ["webers-law", "jakobs-law", "familiarity-bias", "mental-model-principle", "expectations-bias", "sunk-cost-fallacy", "reactance-principle", "halo-effect", "consistency-standards"]
+    },
+    {
+      "id": "new-features", "group": "growth", "label": "Launching new features",
+      "description": "Announcing, introducing and getting people to try something new.",
+      "likely": ["discoverability", "aha-moment", "curiosity-gap", "signifiers", "shaping", "halo-effect", "external-trigger", "expectations-bias", "familiarity-bias"]
+    },
+    {
+      "id": "landing-pages", "group": "growth", "label": "Landing pages and marketing",
+      "description": "Homepages, campaigns, ads, product pages and sign-up conversion.",
+      "likely": ["social-proof", "authority-bias", "scarcity-principle", "noble-edge-effect", "halo-effect", "aesthetic-usability-effect", "storytelling-effect", "framing-principle", "anchoring-bias", "principle-of-reciprocity", "curiosity-gap", "barnum-forer-effect", "affect-heuristic"]
+    },
+    {
+      "id": "notifications", "group": "growth", "label": "Notifications and re-engagement",
+      "description": "Push, email, reminders, nudges and bringing people back.",
+      "likely": ["external-trigger", "internal-trigger", "self-initiated-triggers-principle", "sensory-adaptation", "variable-reward-principle", "curiosity-gap", "fresh-start-effect", "reactance-principle", "nudging-principle"]
+    },
+    {
+      "id": "habits", "group": "growth", "label": "Progress, habits and gamification",
+      "description": "Streaks, goals, rewards, progress tracking and behavior change.",
+      "likely": ["goal-gradient-effect", "zeigarnik-effect", "variable-reward-principle", "pseudo-set-framing", "investment-loops", "fresh-start-effect", "temptation-coupling", "shaping", "hyperbolic-discounting", "flow-state", "loss-aversion"]
+    },
+    {
+      "id": "community", "group": "growth", "label": "Community and social features",
+      "description": "Profiles, posting, reviews, sharing and anything people do in front of others.",
+      "likely": ["social-proof", "spotlight-effect", "social-desirability-bias", "principle-of-reciprocity", "investment-loops", "cheerleader-effect", "ikea-effect"]
+    },
+    {
+      "id": "research", "group": "work", "label": "User research and usability testing",
+      "description": "Interviews, usability tests, surveys and making sense of what users say.",
+      "likely": ["observer-expectancy-effect", "social-desirability-bias", "confirmation-bias", "false-consensus-effect", "hindsight-bias", "aesthetic-usability-effect", "curse-of-knowledge", "peak-end-rule", "self-serving-bias"]
+    },
+    {
+      "id": "experiments", "group": "work", "label": "A/B tests, analytics and metrics",
+      "description": "Experiments, reading data and judging whether a change worked.",
+      "likely": ["survivorship-bias", "confirmation-bias", "aesthetic-usability-effect", "sensory-adaptation", "hindsight-bias", "pareto-principle", "webers-law", "availability-heuristic"]
+    },
+    {
+      "id": "presenting", "group": "work", "label": "Design reviews and presenting to stakeholders",
+      "description": "Showing work, defending design decisions and getting buy-in.",
+      "likely": ["aesthetic-usability-effect", "framing-principle", "anchoring-bias", "storytelling-effect", "authority-bias", "social-proof", "picture-superiority-effect", "backfire-effect", "ikea-effect", "commitment-and-consistency-principle", "halo-effect"]
+    },
+    {
+      "id": "planning", "group": "work", "label": "Planning, estimation and prioritization",
+      "description": "Roadmaps, scoping, estimates and deciding what to build or kill.",
+      "likely": ["planning-fallacy", "pareto-principle", "sunk-cost-fallacy", "law-of-the-instrument", "dunning-kruger-effect", "occams-razor", "survivorship-bias", "availability-heuristic", "anchoring-bias", "empathy-gap"]
+    }
+  ]
+}
