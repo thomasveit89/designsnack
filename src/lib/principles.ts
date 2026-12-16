@@ -1,8 +1,8 @@
 // Server-only: imports Supabase. Do not import this in client components.
 import { supabase } from './supabase'
-import type { Principle, PrincipleWithSlug, PrincipleType } from './principles-types'
+import type { Principle, PrincipleWithSlug, PrincipleType, PrincipleExample } from './principles-types'
 
-export type { Principle, PrincipleWithSlug, PrincipleType }
+export type { Principle, PrincipleWithSlug, PrincipleType, PrincipleExample }
 export { CATEGORIES, TYPE_LABELS } from './principles-types'
 export type { CategoryKey } from './principles-types'
 
@@ -96,4 +96,35 @@ export async function fetchPrincipleBySlug(
 ): Promise<PrincipleWithSlug | null> {
   const all = await fetchAllPrinciples()
   return all.find((p) => p.slug === slug) ?? null
+}
+
+interface DbExample {
+  scenario: string
+  guidance: string
+  basis: 'research' | 'practice'
+  source: string | null
+  situations: { id: string; label: string } | null
+}
+
+// Examples are optional content: a failure here must never break the page.
+export async function fetchExamplesForPrinciple(
+  principleId: string
+): Promise<PrincipleExample[]> {
+  const { data, error } = await supabase
+    .from('principle_examples')
+    .select('scenario, guidance, basis, source, situations(id, label)')
+    .eq('principle_id', principleId)
+    .order('sort')
+
+  if (error || !data) return []
+
+  return (data as unknown as DbExample[])
+    .filter((e) => e.situations)
+    .map((e) => ({
+      situation: e.situations!,
+      scenario: e.scenario,
+      guidance: e.guidance,
+      basis: e.basis,
+      source: e.source,
+    }))
 }

@@ -6,6 +6,7 @@ import {
   TYPE_LABELS,
   type PrincipleWithSlug,
   type PrincipleType,
+  type PrincipleExample,
 } from '@/lib/principles-types'
 import { PrincipleArt, hasPrincipleImage } from './PrincipleArt'
 import { PrincipleCard } from './PrincipleCard'
@@ -38,9 +39,11 @@ function typeBadgeClass(type: PrincipleType) {
 
 export function PrincipleDetailClient({
   principle,
+  examples = [],
   nextPrinciple,
   similarPrinciples,
 }: {
+  examples?: PrincipleExample[]
   principle: PrincipleWithSlug
   nextPrinciple: PrincipleWithSlug | null
   similarPrinciples: PrincipleWithSlug[]
@@ -163,25 +166,58 @@ export function PrincipleDetailClient({
           </motion.section>
         )}
 
-        {/* When to apply */}
-        {principle.appliesWhen.length > 0 && (
+        {/* In practice: situation-based examples, with the old list as fallback */}
+        {examples.length > 0 ? (
           <motion.section {...fadeInView} className="mb-12 md:mb-16">
             <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
-              When to apply
+              In practice
             </h2>
-            <ul className="space-y-3">
-              {principle.appliesWhen.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                  <span className="text-steel-mist shrink-0 flex items-center h-[1lh]">
-                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                      <path d="M4 3L9 7L4 11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                    </svg>
-                  </span>
-                  <span>{item.charAt(0).toUpperCase() + item.slice(1)}</span>
+            <ol className="border-t border-white/[0.06]">
+              {examples.map((ex, i) => (
+                <li
+                  key={i}
+                  className="grid gap-3 border-b border-white/[0.06] py-7 md:grid-cols-[minmax(0,240px)_minmax(0,1fr)] md:gap-12 md:py-9"
+                >
+                  <p className="text-[13px] font-semibold uppercase tracking-[0.1em] leading-[1.5] text-steel-mist md:pt-[5px]">
+                    {ex.situation.label}
+                  </p>
+                  <div className="max-w-[68ch]">
+                    <p className="text-[18px] leading-[1.55] text-white/90 md:text-[20px]">
+                      {ex.scenario}
+                    </p>
+                    <p className="mt-3 text-[17px] leading-[1.65] text-white/60 md:text-[18px]">
+                      {ex.guidance}
+                    </p>
+                    {ex.basis === 'research' && ex.source && (
+                      <p className="mt-4 text-[14px] leading-[1.5] text-white/35">
+                        Research: {ex.source}
+                      </p>
+                    )}
+                  </div>
                 </li>
               ))}
-            </ul>
+            </ol>
           </motion.section>
+        ) : (
+          principle.appliesWhen.length > 0 && (
+            <motion.section {...fadeInView} className="mb-12 md:mb-16">
+              <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
+                When to apply
+              </h2>
+              <ul className="space-y-3">
+                {principle.appliesWhen.map((item, i) => (
+                  <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
+                    <span className="text-steel-mist shrink-0 flex items-center h-[1lh]">
+                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
+                        <path d="M4 3L9 7L4 11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                      </svg>
+                    </span>
+                    <span>{item.charAt(0).toUpperCase() + item.slice(1)}</span>
+                  </li>
+                ))}
+              </ul>
+            </motion.section>
+          )
         )}
 
         {/* Tags */}

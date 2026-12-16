@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation'
 import {
   fetchAllPrinciplesSafe,
   fetchAllPrinciples,
+  fetchExamplesForPrinciple,
 } from '@/lib/principles'
 import type { PrincipleWithSlug } from '@/lib/principles-types'
 import { PrincipleDetailClient } from '@/components/laws/PrincipleDetailClient'
@@ -58,10 +59,12 @@ export default async function PrincipleDetailPage({
   const similarPrinciples: PrincipleWithSlug[] = principles
     .filter((p) => p.slug !== slug && p.category === principle.category)
     .slice(0, 3)
+  const examples = await fetchExamplesForPrinciple(principle.id)
 
   return (
     <PrincipleDetailClient
       principle={principle}
+      examples={examples}
       nextPrinciple={nextPrinciple}
       similarPrinciples={similarPrinciples}
     />

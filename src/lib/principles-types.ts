@@ -16,6 +16,14 @@ export interface Principle {
   sources: string[]
 }
 
+export interface PrincipleExample {
+  situation: { id: string; label: string }
+  scenario: string
+  guidance: string
+  basis: 'research' | 'practice'
+  source: string | null
+}
+
 export interface PrincipleWithSlug extends Principle {
   slug: string
 }
