@@ -1,0 +1,478 @@
+{
+  "batch": 2,
+  "scope": "Cognitive biases not in the pilot",
+  "principles": [
+    {
+      "slug": "affect-heuristic",
+      "examples": [
+        { "situation": "errors", "scenario": "A payment fails right after people filled in a long form.", "guidance": "Frustration colors how people judge the whole product, including how safe it feels. Keep the tone calm, keep their data, and offer the quickest way to try again.", "basis": "practice" },
+        { "situation": "landing-pages", "scenario": "The landing page for your finance app uses alarming headlines to create urgency.", "guidance": "Fear makes everything feel risky, including signing up with you. Lead with calm, concrete benefits instead.", "basis": "research", "source": "Finucane et al. (2000)" },
+        { "situation": "research", "scenario": "You ask users to rate a feature right after they hit a frustrating bug.", "guidance": "Their mood leaks into every answer. Keep feedback requests away from incidents, and note the context when you read the ratings.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "attentional-bias",
+      "examples": [
+        { "situation": "layout", "scenario": "Someone waiting for a late package opens your shopping app.", "guidance": "They're looking for one thing only. When an order is on its way, put its status first, above any promotions.", "basis": "practice" },
+        { "situation": "notifications", "scenario": "Your general security tips are ignored by people who aren't worried.", "guidance": "People notice what matches their current concern. Show the tip at the moment it matters, like a sign-in from a new device.", "basis": "practice" },
+        { "situation": "research", "scenario": "In a usability test, a participant fixates on a typo and comments on little else.", "guidance": "Fix the typo, then steer back with neutral task prompts. Don't count a fixation as the session's main finding.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "authority-bias",
+      "examples": [
+        { "situation": "landing-pages", "scenario": "Your health product page says 'doctor-approved'.", "guidance": "Credentials persuade strongly, so they must be real and relevant: named experts, actual affiliations, linked evidence. Vague authority destroys trust once people notice.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "In design reviews, the most senior person's opinion settles every debate.", "guidance": "Collect opinions silently before discussing, and ground decisions in user evidence rather than rank.", "basis": "practice" },
+        { "situation": "learning", "scenario": "Your help articles have no author or date.", "guidance": "Credible attribution, like 'Reviewed by a tax advisor, updated March 2026', makes advice more trusted. Only use it when it's true.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "availability-heuristic",
+      "examples": [
+        { "situation": "planning", "scenario": "One angry customer email takes over the team's priorities for the week.", "guidance": "Vivid cases feel more common than they are. Check how many people are actually affected before you reprioritize.", "basis": "practice" },
+        { "situation": "research", "scenario": "Stakeholders keep quoting one memorable test session.", "guidance": "Report findings with how often they happened ('5 of 8 participants'), so one good story doesn't stand in for the whole pattern.", "basis": "practice" },
+        { "situation": "copy", "scenario": "You're explaining the risk of not backing up data.", "guidance": "A concrete, easy-to-picture case persuades more than a percentage. Use a short, real scenario, and stay honest about how likely it is.", "basis": "research", "source": "Tversky & Kahneman (1973)" }
+      ]
+    },
+    {
+      "slug": "backfire-effect",
+      "examples": [
+        { "situation": "copy", "scenario": "You need to correct a common misconception about your product.", "guidance": "Lead with the correct fact and why it's true, not with the myth. Repeating the myth, even to debunk it, makes it more familiar.", "basis": "research", "source": "Lewandowsky et al. (2012)" },
+        { "situation": "presenting", "scenario": "A stakeholder firmly believes users want a feature your research says they don't.", "guidance": "Don't argue head-on. Frame it as a shared question ('What would we need to see?'), and invite them to watch a session.", "basis": "practice" },
+        { "situation": "research", "scenario": "Someone uses the backfire effect to argue that facts never change minds.", "guidance": "Large follow-up studies found the effect is rare: corrections usually work. Present evidence respectfully and it mostly gets through.", "basis": "research", "source": "Wood & Porter (2019)" }
+      ]
+    },
+    {
+      "slug": "cashless-effect",
+      "examples": [
+        { "situation": "checkout", "scenario": "You're adding one-tap payments to your app.", "guidance": "Paying without visible cash feels less painful, which raises conversion and also regret. Show the total clearly before confirming, and make receipts easy to find.", "basis": "research", "source": "Prelec & Simester (2001)" },
+        { "situation": "habits", "scenario": "Your budgeting app wants to help people spend more mindfully.", "guidance": "Make spending feel real again: show running totals, and express costs in terms of the user's own goals.", "basis": "practice" },
+        { "situation": "pricing", "scenario": "Your game sells in-app coins instead of showing prices in euros.", "guidance": "Virtual currencies hide the real cost. Show the real price alongside, especially for younger players.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "centre-stage-effect",
+      "examples": [
+        { "situation": "pricing", "scenario": "You show three plans side by side.", "guidance": "When options look similar, the middle one gets picked more. Put the plan you genuinely recommend there, and make the differences clear so position isn't the only reason.", "basis": "research", "source": "Valenzuela & Raghubir (2009)" },
+        { "situation": "research", "scenario": "Your survey always lists answer options in the same order.", "guidance": "Position alone changes what people pick. Randomize the order of options that have no natural sequence.", "basis": "practice" },
+        { "situation": "choices", "scenario": "Your product grid places sponsored items in the center.", "guidance": "Central placement boosts choice, so label paid placements clearly and don't dress ads up as recommendations.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "cheerleader-effect",
+      "examples": [
+        { "situation": "choices", "scenario": "Your shop shows every product alone on a white background.", "guidance": "Items can look more appealing in a group. Show products in a set or styled with related items, as long as it's clear what's included.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "Stakeholders review a whole flow at once.", "guidance": "Weak screens hide in a strong group. Review key screens on their own too, before approving the flow.", "basis": "practice" },
+        { "situation": "landing-pages", "scenario": "Your features page presents each feature in isolation, far apart.", "guidance": "Grouping related features into one clear package makes the whole offer feel stronger than the parts.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "choice-overload",
+      "examples": [
+        { "situation": "pricing", "scenario": "Your pricing page offers eight plans plus add-ons.", "guidance": "Cut it down to a few plans and recommend one. Too many similar options make people put off the decision.", "basis": "research", "source": "Iyengar & Lepper (2000); Scheibehenne et al. (2010)" },
+        { "situation": "onboarding", "scenario": "New users have to choose from 40 templates before they can start.", "guidance": "Recommend two or three based on what they've told you, and offer 'Start blank' as an easy way out.", "basis": "practice" },
+        { "situation": "search", "scenario": "A search returns 600 results with no way to narrow them down.", "guidance": "Offer filters for the attributes people actually decide on, and a sensible sort order. A big set is fine when it's quick to narrow.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "chunking",
+      "examples": [
+        { "situation": "forms", "scenario": "Your sign-up form asks for 14 fields on one page.", "guidance": "Group them into three or four labeled sections, or steps. The same fields feel like much less work.", "basis": "practice" },
+        { "situation": "checkout", "scenario": "Your payment form shows the IBAN field as one block of 22 characters.", "guidance": "Format it in groups of four as people type. Mistakes become much easier to spot.", "basis": "practice" },
+        { "situation": "learning", "scenario": "Your onboarding video explains everything in one 12-minute take.", "guidance": "Split it into short, named pieces people can return to. Each piece should cover one idea.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "cognitive-dissonance",
+      "examples": [
+        { "situation": "pricing", "scenario": "Your premium plan is marketed as 'unlimited', but the terms set limits.", "guidance": "People feel misled when promise and reality clash, and that feeling sticks to your brand. Make the claims match the terms.", "basis": "practice" },
+        { "situation": "checkout", "scenario": "After buying, customers start wondering whether they made the right choice.", "guidance": "Doubt after a purchase is normal. Confirm what they got, what happens next and how to get the most from it.", "basis": "research", "source": "Festinger (1957)" },
+        { "situation": "research", "scenario": "Users say they care about privacy but share data freely in your app.", "guidance": "Stated values and behavior often clash. Design for actual behavior, and make it easy for people to act on their values.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "commitment-and-consistency-principle",
+      "examples": [
+        { "situation": "onboarding", "scenario": "You want new users to complete a full profile.", "guidance": "Start with a small, easy step, like picking interests. People who take a small step are more likely to take the next, bigger one.", "basis": "research", "source": "Freedman & Fraser (1966)" },
+        { "situation": "habits", "scenario": "Your app asks people to set a goal.", "guidance": "A goal people state themselves, in their own words, is more likely to be followed than one you assign.", "basis": "practice" },
+        { "situation": "cancellation", "scenario": "Marketing wants to remind cancelling users of every commitment they made.", "guidance": "Reminding people of what they built can be fair; guilt-tripping isn't. Mention it once, then respect their decision.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "confirmation-bias",
+      "examples": [
+        { "situation": "research", "scenario": "You're testing a design you strongly believe in.", "guidance": "Write down beforehand what would prove you wrong, and invite a skeptic to watch the sessions.", "basis": "research", "source": "Nickerson (1998)" },
+        { "situation": "experiments", "scenario": "An A/B test result is borderline, and the team wants it to be a win.", "guidance": "Set the success metric and the test duration before starting, and don't stop early just because the numbers look good.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "You present research to a stakeholder who has already made up their mind.", "guidance": "They'll pick out the findings that agree. Lead with what matters most for the decision, and show the evidence against your own recommendation too.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "curiosity-gap",
+      "examples": [
+        { "situation": "notifications", "scenario": "Your notification says 'Something happened in your account'.", "guidance": "Vague teasers get one open, then distrust. Give enough to judge the value: 'Anna replied to your comment'.", "basis": "practice" },
+        { "situation": "landing-pages", "scenario": "Your landing page gives everything away in the first screen.", "guidance": "Open a question worth answering, like a surprising result or a before-and-after, and let the page deliver the answer.", "basis": "practice" },
+        { "situation": "new-features", "scenario": "Users never explore beyond the features they started with.", "guidance": "Hint at what's next in context ('Two more ways to share this'), and make sure the payoff is worth the click.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "curse-of-knowledge",
+      "examples": [
+        { "situation": "copy", "scenario": "Your interface uses internal terms like 'workspace entity'.", "guidance": "Test the labels with people outside the team, and use the words they use.", "basis": "practice" },
+        { "situation": "onboarding", "scenario": "Your team thinks onboarding is obvious, because they built it.", "guidance": "Once you know something, it's hard to imagine not knowing it. Watch five new users try it without help.", "basis": "research", "source": "Camerer, Loewenstein & Weber (1989)" },
+        { "situation": "presenting", "scenario": "You present a design to executives using design jargon.", "guidance": "Explain it in terms of what users get and what the business gains. Jargon makes good work look obscure.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "decision-fatigue",
+      "examples": [
+        { "situation": "checkout", "scenario": "Your checkout ends with five upsell decisions.", "guidance": "Every extra decision makes the next one harder and abandoning more likely. Offer one relevant add-on at most.", "basis": "practice" },
+        { "situation": "settings", "scenario": "Your setup asks for 15 preferences before people can begin.", "guidance": "Use good defaults and let people adjust later, when they know what they actually want.", "basis": "practice" },
+        { "situation": "planning", "scenario": "Your team reviews 30 design decisions in one long meeting.", "guidance": "Put the important decisions first, while everyone is fresh, and split long sessions.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "decoy-effect",
+      "examples": [
+        { "situation": "pricing", "scenario": "You want more people to choose the annual plan.", "guidance": "A clearly weaker option next to it makes it look better. If you use one, keep it a real, honest option, or simply make the annual plan's value obvious.", "basis": "research", "source": "Huber, Payne & Puto (1982)" },
+        { "situation": "choices", "scenario": "You're building a comparison table against competitors.", "guidance": "What you include shapes preference. Keep the comparison fair: a table that admits where you lose is more believable.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "You show stakeholders three design options, one clearly weaker.", "guidance": "A weak third option makes another look stronger by comparison. Only show options you'd actually be willing to build.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "default-bias",
+      "examples": [
+        { "situation": "settings", "scenario": "Your app shares usage data by default.", "guidance": "Most people keep defaults, so the default is your decision on their behalf. For privacy, default to the protective option.", "basis": "research", "source": "Madrian & Shea (2001)" },
+        { "situation": "forms", "scenario": "Your donation form preselects the highest amount.", "guidance": "Defaults set expectations. Preselect the amount most people choose, and make changing it effortless.", "basis": "practice" },
+        { "situation": "onboarding", "scenario": "New users land on an empty dashboard.", "guidance": "A sensible default setup, like sample data or a starter layout, beats a blank page. People can change it once they know what they want.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "dunning-kruger-effect",
+      "examples": [
+        { "situation": "learning", "scenario": "Beginners skip your tutorial because they think they already know the tool.", "guidance": "Let them try a quick task. When it turns out harder than expected, offer the tutorial right there.", "basis": "practice" },
+        { "situation": "research", "scenario": "Your survey segments users by self-reported skill level.", "guidance": "People with less skill often rate themselves higher. Segment by behavior, like tasks completed, instead of self-ratings.", "basis": "research", "source": "Kruger & Dunning (1999)" },
+        { "situation": "presenting", "scenario": "Everyone in the review has a strong opinion on a specialist topic like accessibility.", "guidance": "Bring in expert input and data. Confidence isn't the same as competence, and that includes your own.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "empathy-gap",
+      "examples": [
+        { "situation": "errors", "scenario": "You design an error flow while calm at your desk.", "guidance": "People will see it stressed and in a hurry. Write messages for someone frustrated, and test in realistic conditions.", "basis": "research", "source": "Loewenstein (2005)" },
+        { "situation": "research", "scenario": "In a calm interview, users say they'd never use a pushy feature.", "guidance": "People predict their behavior poorly when they're in a different state. Watch what they actually do.", "basis": "practice" },
+        { "situation": "cancellation", "scenario": "Your account deletion flow was designed for the happy path.", "guidance": "People may be leaving after a bad experience or a life event. Keep it short and respectful, and drop the cheerful copy.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "endowment-effect",
+      "examples": [
+        { "situation": "pricing", "scenario": "You're designing a free trial.", "guidance": "Once people have set something up and used it, it feels like theirs. Help them make it their own during the trial.", "basis": "research", "source": "Kahneman, Knetsch & Thaler (1990)" },
+        { "situation": "redesign", "scenario": "You plan to remove a setting people have customized.", "guidance": "People value what they've made their own far beyond its actual use. Carry their choices over, or give them a clear alternative.", "basis": "practice" },
+        { "situation": "checkout", "scenario": "Customers configure a product before buying it.", "guidance": "A configured product already feels owned. Save the configuration so people can come back to it.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "expectations-bias",
+      "examples": [
+        { "situation": "research", "scenario": "You tell test participants the new design is 'much faster'.", "guidance": "They'll experience it as faster. Keep task instructions neutral, and measure speed instead of asking about it.", "basis": "practice" },
+        { "situation": "experiments", "scenario": "Users in a beta know they're trying something new.", "guidance": "Novelty and expectations inflate early ratings. Compare against a control group, and track behavior over several weeks.", "basis": "practice" },
+        { "situation": "new-features", "scenario": "You announce a new feature as 'magic'.", "guidance": "High expectations make a good feature feel like a letdown. Describe plainly what it does.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "false-consensus-effect",
+      "examples": [
+        { "situation": "research", "scenario": "Your team designs for 'people like us'.", "guidance": "Your own preferences feel normal, but they aren't the norm. Recruit participants who differ from the team.", "basis": "research", "source": "Ross, Greene & House (1977)" },
+        { "situation": "presenting", "scenario": "A stakeholder says 'Nobody uses that feature, I never do'.", "guidance": "Check the usage data before deciding. One person's habits say little about everyone else's.", "basis": "practice" },
+        { "situation": "copy", "scenario": "Your team loves the playful insider jokes in the UI copy.", "guidance": "Test them with people outside the team. Humor that works internally can confuse or exclude everyone else.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "familiarity-bias",
+      "examples": [
+        { "situation": "redesign", "scenario": "Users rate the new design worse, even though they complete tasks faster.", "guidance": "Familiar feels better at first. Measure task success, and give people time with the new design before judging it.", "basis": "practice" },
+        { "situation": "experiments", "scenario": "A redesign loses its A/B test in the first week.", "guidance": "Habits distort early results. Run the test long enough for people to adjust before calling it.", "basis": "practice" },
+        { "situation": "research", "scenario": "Your concept test pits a new interaction against one people know well.", "guidance": "Familiar options win first impressions. Give people some practice with the new one before asking them to compare.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "framing-principle",
+      "examples": [
+        { "situation": "copy", "scenario": "You're describing how reliable your service is.", "guidance": "'99% uptime' and 'about seven hours down a month' are the same fact, but they land very differently. Pick the frame that helps people decide, and don't hide the other.", "basis": "research", "source": "Tversky & Kahneman (1981)" },
+        { "situation": "pricing", "scenario": "You present the price of the annual plan.", "guidance": "'€8 a month, billed yearly' and '€96 a year' are the same price. Show both, so nobody is surprised by the charge.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "You present research results to leadership.", "guidance": "Frame findings in terms of their goals, like revenue or retention, rather than usability scores alone.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "fresh-start-effect",
+      "examples": [
+        { "situation": "habits", "scenario": "Your fitness app wants to win back people who stopped using it.", "guidance": "Reach out around natural fresh starts: a new week, month or year, or a birthday. People are more open to new goals then.", "basis": "research", "source": "Dai, Milkman & Riis (2014)" },
+        { "situation": "notifications", "scenario": "Returning users feel guilty about the streak they broke.", "guidance": "Offer a clean slate ('Start fresh this week') instead of reminding them of what they missed.", "basis": "practice" },
+        { "situation": "new-features", "scenario": "You're launching a major new version.", "guidance": "A new version is a natural fresh start. Invite people to set new goals or tidy up, instead of only listing what changed.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "goal-gradient-effect",
+      "examples": [
+        { "situation": "habits", "scenario": "Your loyalty card needs ten stamps for a reward.", "guidance": "Give two stamps upfront. A twelve-stamp card with two already filled gets completed faster than a blank ten-stamp card.", "basis": "research", "source": "Kivetz, Urminsky & Zheng (2006)" },
+        { "situation": "onboarding", "scenario": "Users drop off in the middle of your setup checklist.", "guidance": "Show progress, and count steps they've already done, like creating the account. Progress speeds people up as the end gets closer.", "basis": "practice" },
+        { "situation": "forms", "scenario": "Your long form opens with 'Step 1 of 8'.", "guidance": "Early on, progress feels slow. Make the first steps quick, and save the effortful ones for when the end is in sight.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "halo-effect",
+      "examples": [
+        { "situation": "landing-pages", "scenario": "Your landing page looks dated, though the product itself is great.", "guidance": "People form an impression of a site within a fraction of a second, and it spills over onto everything else. The first screen matters.", "basis": "research", "source": "Lindgaard et al. (2006)" },
+        { "situation": "research", "scenario": "Test participants love the visual design and rate everything highly.", "guidance": "Ask about specific tasks separately from overall impressions, and trust what they did more than what they rated.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "Proposals from a well-known designer get approved without scrutiny.", "guidance": "Review proposals against agreed criteria, ideally before you know whose they are.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "hindsight-bias",
+      "examples": [
+        { "situation": "planning", "scenario": "After a failed launch, the team says 'We knew it wouldn't work'.", "guidance": "Write down predictions before launches, so you can compare honestly afterwards and actually learn something.", "basis": "research", "source": "Fischhoff (1975)" },
+        { "situation": "errors", "scenario": "Support blames users for errors that 'were obvious'.", "guidance": "They only look obvious once you know the outcome. Look at what the screen showed at the moment of the decision.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "Your retrospective focuses on who should have seen the problem coming.", "guidance": "Focus on which signals were available and how the process handled them, not on blame.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "hyperbolic-discounting",
+      "examples": [
+        { "situation": "onboarding", "scenario": "Your product only shows its real value after weeks of use.", "guidance": "Give people an immediate benefit in the first session as well. Future value alone rarely beats today's effort.", "basis": "practice" },
+        { "situation": "pricing", "scenario": "People pick the monthly plan, even though the annual plan saves them money.", "guidance": "A saving at the end of the year feels abstract. Show it in terms people feel now, like two months free.", "basis": "practice" },
+        { "situation": "habits", "scenario": "Your savings app wants people to put money aside.", "guidance": "Make the future reward feel close: show progress today and celebrate small steps along the way.", "basis": "research", "source": "Laibson (1997)" }
+      ]
+    },
+    {
+      "slug": "ikea-effect",
+      "examples": [
+        { "situation": "onboarding", "scenario": "Your app sets everything up automatically for new users.", "guidance": "Let people make a few choices themselves, like a name, a color or a first item. They'll value the result more. Keep it to a few minutes.", "basis": "research", "source": "Norton, Mochon & Ariely (2012)" },
+        { "situation": "presenting", "scenario": "Your team is attached to a design it built from scratch.", "guidance": "Effort inflates how good something seems to its makers. Test it against alternatives with real users.", "basis": "practice" },
+        { "situation": "research", "scenario": "Participants in a co-design workshop love the solution they created.", "guidance": "They're invested in it. Validate the idea with people who weren't in the room.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "internal-trigger",
+      "examples": [
+        { "situation": "research", "scenario": "You want to understand when people reach for your app.", "guidance": "Ask about the feeling or situation right before using it (bored, unsure, anxious), not just the task they wanted to do.", "basis": "practice" },
+        { "situation": "landing-pages", "scenario": "Your marketing copy talks only about features.", "guidance": "Speak to the moment people are in: 'Not sure what to cook tonight?' lands better than a feature list.", "basis": "practice" },
+        { "situation": "notifications", "scenario": "You rely on push notifications to drive usage.", "guidance": "Lasting habits are triggered by an inner need, not a ping. Make your product the fastest answer to that need.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "investment-loops",
+      "examples": [
+        { "situation": "onboarding", "scenario": "New users have nothing stored in your app after day one.", "guidance": "Ask for a small investment early, like saving a first item or importing contacts, that makes the next visit better.", "basis": "practice" },
+        { "situation": "community", "scenario": "Few members come back to your community after their first visit.", "guidance": "Contributions that build a reputation, a collection or connections give people a reason to return.", "basis": "practice" },
+        { "situation": "cancellation", "scenario": "A user wants to leave but can't export what they built.", "guidance": "Investment should bring people back through value, not lock them in. Offer an easy export.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "labor-illusion",
+      "examples": [
+        { "situation": "feedback", "scenario": "Your flight search returns results instantly, and people doubt they're the best.", "guidance": "Showing the work ('Comparing 300 airlines…') can make results feel more valuable. Keep it honest and short.", "basis": "research", "source": "Buell & Norton (2011)" },
+        { "situation": "complex-tools", "scenario": "An AI feature produces a summary in one second.", "guidance": "Show what it considered, like the sources it used. People trust work they can see.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "You present weeks of design work as one final screen.", "guidance": "Show the process and the options you ruled out. It makes the result more convincing and heads off 'Did you consider…?'", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "law-of-pr-gnanz",
+      "examples": [
+        { "situation": "layout", "scenario": "Your icon set uses detailed, complex illustrations.", "guidance": "People read simple, clear shapes fastest. Reduce icons to their simplest recognizable form.", "basis": "practice" },
+        { "situation": "complex-tools", "scenario": "A chart shows overlapping shapes and areas.", "guidance": "Readers settle on the simplest interpretation, which may be the wrong one. Separate the shapes, or split the chart.", "basis": "practice" },
+        { "situation": "learning", "scenario": "Your help page explains the system with 12 connected boxes.", "guidance": "Simplify the diagram to its core structure first. Add detail only where people need it.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "law-of-the-instrument",
+      "examples": [
+        { "situation": "experiments", "scenario": "Your team's answer to every question is an A/B test.", "guidance": "A/B tests show what happened, not why. Some questions need interviews or observation instead.", "basis": "practice" },
+        { "situation": "research", "scenario": "Your research team only runs surveys.", "guidance": "Pick the method for the question, not the other way around. Surveys can't show how people actually use something.", "basis": "practice" },
+        { "situation": "planning", "scenario": "An AI feature is proposed for every item on the roadmap.", "guidance": "Start from the user problem, and only then decide which tool fits it.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "mental-model-principle",
+      "examples": [
+        { "situation": "navigation", "scenario": "Your app groups features the way your company's teams are organized.", "guidance": "Users don't know your org chart. Run a card sort to learn how they group things, and structure the navigation that way.", "basis": "practice" },
+        { "situation": "errors", "scenario": "Users think deleting the app also deletes their account.", "guidance": "Explain in the moment what an action really does, and what it doesn't.", "basis": "practice" },
+        { "situation": "redesign", "scenario": "You're switching from folders to tags.", "guidance": "People's mental model is still folders. Bridge it, for example by showing tags in a folder-like view at first.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "method-of-loci",
+      "examples": [
+        { "situation": "navigation", "scenario": "Your app reorders menu items based on how often they're used.", "guidance": "People remember where things are. Stable positions beat clever reordering.", "basis": "research", "source": "Findlater & McGrenere (2004)" },
+        { "situation": "learning", "scenario": "Your course teaches a long, multi-step process.", "guidance": "Map the steps to a journey or a place, so each step has a location people can recall.", "basis": "practice" },
+        { "situation": "complex-tools", "scenario": "Users arrange their dashboard widgets themselves.", "guidance": "Keep the layout exactly as they left it, across devices and updates.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "negativity-bias",
+      "examples": [
+        { "situation": "errors", "scenario": "One confusing error message spoils an otherwise smooth experience.", "guidance": "Bad moments weigh more than good ones. Polishing error states pays off more than adding another nice touch.", "basis": "practice" },
+        { "situation": "research", "scenario": "Your feedback widget collects mostly complaints.", "guidance": "Negative experiences are reported far more often. Weigh feedback by how many people it affects, and ask satisfied users too.", "basis": "research", "source": "Baumeister et al. (2001)" },
+        { "situation": "notifications", "scenario": "Your weekly summary leads with what went wrong.", "guidance": "Lead with progress, then mention issues together with what people can do about them.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "noble-edge-effect",
+      "examples": [
+        { "situation": "landing-pages", "scenario": "Your brand wants to highlight its sustainability work.", "guidance": "Be specific and verifiable. Vague 'eco-friendly' claims read as greenwashing, and EU rules increasingly restrict them.", "basis": "practice" },
+        { "situation": "checkout", "scenario": "You offer to round up the total for charity at checkout.", "guidance": "Make it opt-in, and show where the money goes. A pre-selected donation costs more goodwill than it raises.", "basis": "practice" },
+        { "situation": "copy", "scenario": "Marketing wants a 'we care' message right after a price increase.", "guidance": "Ethical messaging only works when behavior matches it. Otherwise it amplifies the distrust.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "observer-expectancy-effect",
+      "examples": [
+        { "situation": "research", "scenario": "You moderate usability tests of your own design.", "guidance": "Your hopes leak into your tone and questions. Use a neutral script, avoid leading questions, or have someone else moderate.", "basis": "research", "source": "Rosenthal (1966)" },
+        { "situation": "experiments", "scenario": "Analysts know which variant is the new one when coding open feedback.", "guidance": "Hide the variant labels while coding, so expectations don't shape how comments are categorized.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "You choose which session clips to show stakeholders.", "guidance": "Pick clips by criteria agreed beforehand, not the ones that support your view.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "picture-superiority-effect",
+      "examples": [
+        { "situation": "learning", "scenario": "Your help article explains a setting in text only.", "guidance": "Add a screenshot with the relevant spot marked. Pictures are remembered better than words.", "basis": "research", "source": "Paivio (1971); Nelson, Reed & Walling (1976)" },
+        { "situation": "onboarding", "scenario": "Your onboarding slides are mostly text.", "guidance": "Show the product doing the thing, with short captions. People remember what they see.", "basis": "practice" },
+        { "situation": "presenting", "scenario": "Your research readout is a long document.", "guidance": "Lead with visuals: short video clips, photos with quotes, one clear chart. They stick far longer than paragraphs.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "planning-fallacy",
+      "examples": [
+        { "situation": "planning", "scenario": "Your team estimates a redesign at six weeks.", "guidance": "Look at how long similar projects actually took, not how long this one should take. Past projects are the better predictor.", "basis": "research", "source": "Buehler, Griffin & Ross (1994)" },
+        { "situation": "presenting", "scenario": "A stakeholder asks when the feature will be ready.", "guidance": "Give a range rather than a date, and say what would move it.", "basis": "practice" },
+        { "situation": "onboarding", "scenario": "Your app promises 'Setup takes 2 minutes'.", "guidance": "Measure how long it really takes. A broken time promise costs more trust than no promise.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "priming",
+      "examples": [
+        { "situation": "research", "scenario": "Your survey asks about frustrations before asking about overall satisfaction.", "guidance": "Earlier questions shape later answers. Ask the overall question first, then the specific ones.", "basis": "practice" },
+        { "situation": "pricing", "scenario": "Your pricing page comes right after a page about premium features.", "guidance": "What people saw just before shapes what they notice next. Plan the order of pages deliberately.", "basis": "practice" },
+        { "situation": "onboarding", "scenario": "Your onboarding asks people what they want to achieve before showing any features.", "guidance": "That question primes what they'll notice next. Show the features that match their answer first.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "principle-of-reciprocity",
+      "examples": [
+        { "situation": "landing-pages", "scenario": "You ask visitors for their email before showing anything useful.", "guidance": "Give first: a free tool, a useful guide, a real preview. People are much more willing to give back once they've received something.", "basis": "research", "source": "Regan (1971)" },
+        { "situation": "notifications", "scenario": "Your app asks for a review on day one.", "guidance": "Ask only after you've delivered real value, like right after a success.", "basis": "practice" },
+        { "situation": "research", "scenario": "You're recruiting participants for interviews.", "guidance": "Offer a fair incentive and share what you learned afterwards. People who feel respected come back for the next round.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "pseudo-set-framing",
+      "examples": [
+        { "situation": "onboarding", "scenario": "Your setup has five tasks, shown as a plain list.", "guidance": "Present them as a set with progress ('4 of 5 done'). An almost complete set pulls people to finish it.", "basis": "research", "source": "Barasz et al. (2017)" },
+        { "situation": "learning", "scenario": "Your learning app shows lessons as one long list.", "guidance": "Group them into small collections people can complete. Finishing a set is its own reward.", "basis": "practice" },
+        { "situation": "pricing", "scenario": "Marketing wants to frame purchases as a collection to complete.", "guidance": "Sets are a strong pull, so use them for tasks with real value to the user, not to push spending.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "reactance-principle",
+      "examples": [
+        { "situation": "notifications", "scenario": "Your app shows a full-screen 'You must enable notifications'.", "guidance": "Pressure makes people say no. Explain the benefit and offer 'Not now'.", "basis": "research", "source": "Brehm (1966)" },
+        { "situation": "redesign", "scenario": "You switch every user to a new feature with no way back.", "guidance": "Offer a transition period with the option to switch back. People accept change they chose more easily.", "basis": "practice" },
+        { "situation": "cancellation", "scenario": "Your cancel flow shows three retention offers before people can leave.", "guidance": "Blocking people makes them more determined to go, and angrier on the way out. One fair offer, then let them leave.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "scarcity-principle",
+      "examples": [
+        { "situation": "checkout", "scenario": "Marketing wants a countdown timer at checkout.", "guidance": "Only if the deadline is real. Fake urgency is a dark pattern, and claiming a false time limit is banned under EU consumer law.", "basis": "practice" },
+        { "situation": "choices", "scenario": "Your booking site really does have only two rooms left.", "guidance": "Real, accurate scarcity helps people decide. Keep it up to date, and never show it when it isn't true.", "basis": "practice" },
+        { "situation": "new-features", "scenario": "Your beta has a limited number of seats.", "guidance": "Limited things feel more valuable. Say honestly why seats are limited and when more open up.", "basis": "research", "source": "Worchel, Lee & Adewole (1975)" }
+      ]
+    },
+    {
+      "slug": "selective-attention",
+      "examples": [
+        { "situation": "layout", "scenario": "Users ignore the banner at the top of your dashboard.", "guidance": "People learn to filter out anything that looks like an ad. Put important messages inside the content people are already looking at.", "basis": "research", "source": "Benway & Lane (1998)" },
+        { "situation": "research", "scenario": "Participants miss your new feature during a usability test.", "guidance": "They're focused on their task. Test discoverability in tasks where the feature is actually relevant.", "basis": "practice" },
+        { "situation": "errors", "scenario": "Users miss an error message shown at the top of a long form.", "guidance": "Show each error next to its field, where people's attention already is.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "self-serving-bias",
+      "examples": [
+        { "situation": "errors", "scenario": "Users blame your app when they make a mistake.", "guidance": "Write error messages that never blame, and help people fix the problem. They'll judge the product by how the moment felt.", "basis": "practice" },
+        { "situation": "research", "scenario": "In interviews, users credit themselves for successes and blame the tool for failures.", "guidance": "Keep that in mind when you interpret what they say, and rely on observation for what actually went wrong.", "basis": "practice" },
+        { "situation": "experiments", "scenario": "Your team credits a rise in a metric to the redesign, and a drop to seasonality.", "guidance": "Apply the same standard both ways. Decide beforehand how you'll judge the result, whichever way it goes.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "sensory-adaptation",
+      "examples": [
+        { "situation": "notifications", "scenario": "Red badges sit on many items in your app all the time.", "guidance": "People stop seeing a signal that never goes away. Reserve badges for things that really need attention.", "basis": "practice" },
+        { "situation": "landing-pages", "scenario": "A promo banner has been in the same spot for months.", "guidance": "Regular visitors no longer see it. Rotate content, or move important messages to where something changes.", "basis": "practice" },
+        { "situation": "feedback", "scenario": "Your app plays the same sound for every event.", "guidance": "People tune out a constant signal. Use distinct cues for the events that really matter.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "social-desirability-bias",
+      "examples": [
+        { "situation": "research", "scenario": "Users tell you they read the terms carefully.", "guidance": "People describe the person they'd like to be. Observe behavior, or use analytics, for questions like this.", "basis": "practice" },
+        { "situation": "forms", "scenario": "Your survey asks how often people exercise.", "guidance": "Ask anonymously and in neutral wording, without implying a right answer.", "basis": "research", "source": "Paulhus (1984)" },
+        { "situation": "experiments", "scenario": "Surveys say customers want healthier options, but sales don't change.", "guidance": "Trust behavior over stated preferences, and test with real choices instead of hypothetical ones.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "spacing-effect",
+      "examples": [
+        { "situation": "learning", "scenario": "Your course releases all lessons at once.", "guidance": "Build in reviews spread over days and weeks. Spaced practice is remembered far longer than cramming.", "basis": "research", "source": "Ebbinghaus (1885); Cepeda et al. (2006)" },
+        { "situation": "notifications", "scenario": "Your app sends five tips on the first day.", "guidance": "Spread them over the first weeks, each when it's relevant. Fewer at a time are remembered better.", "basis": "practice" },
+        { "situation": "onboarding", "scenario": "You explain every feature in the first session.", "guidance": "Introduce features over time instead, repeating the most important ones.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "spark-effect",
+      "examples": [
+        { "situation": "onboarding", "scenario": "Your onboarding starts by asking people to write a long bio.", "guidance": "Start with a tiny step, like picking a photo. Once people have started, the bigger steps follow more easily.", "basis": "practice" },
+        { "situation": "forms", "scenario": "Your feedback form has ten required fields.", "guidance": "Start with one question. Ask the rest as optional follow-ups once people have answered.", "basis": "practice" },
+        { "situation": "habits", "scenario": "Your meditation app suggests 20-minute sessions to beginners.", "guidance": "Start with two minutes. A tiny commitment gets people going; they'll extend it themselves.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "spotlight-effect",
+      "examples": [
+        { "situation": "community", "scenario": "New members hesitate to post in your community.", "guidance": "People overestimate how much others notice them. Offer low-stakes ways in: a small group, a welcome thread, drafts.", "basis": "research", "source": "Gilovich, Medvec & Savitsky (2000)" },
+        { "situation": "research", "scenario": "Participants feel watched and judged during a usability test.", "guidance": "Say upfront that you're testing the design, not them, and that there are no wrong answers.", "basis": "practice" },
+        { "situation": "settings", "scenario": "Users worry their activity is visible to others.", "guidance": "Show clearly, right where they act, who can see what.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "storytelling-effect",
+      "examples": [
+        { "situation": "presenting", "scenario": "Your research readout is a list of findings.", "guidance": "Tell one participant's story from start to finish, then show how it connects to the pattern.", "basis": "practice" },
+        { "situation": "landing-pages", "scenario": "Your landing page lists features.", "guidance": "Show a customer's before and after. A story about a real situation is easier to picture and remember.", "basis": "practice" },
+        { "situation": "learning", "scenario": "Your tutorial explains features in the abstract.", "guidance": "Walk through a realistic scenario instead, with a goal, a problem and a result.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "survivorship-bias",
+      "examples": [
+        { "situation": "research", "scenario": "You only interview active users about why they love your product.", "guidance": "They're the ones who stayed. Talk to people who left too: that's where you learn what's broken.", "basis": "practice" },
+        { "situation": "experiments", "scenario": "Your data shows users of a feature stay longer.", "guidance": "Maybe people who stay longer simply find more features. Check whether the feature causes retention before pushing it on everyone.", "basis": "practice" },
+        { "situation": "planning", "scenario": "You want to copy the strategy of a successful competitor.", "guidance": "You only see the companies that made it. Many others tried the same thing and failed.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "unit-bias",
+      "examples": [
+        { "situation": "habits", "scenario": "Your nutrition app shows a default portion size.", "guidance": "People treat one unit as the right amount, whatever its size. Set the default to a sensible portion.", "basis": "research", "source": "Geier, Rozin & Doros (2006)" },
+        { "situation": "choices", "scenario": "Your shop sells coffee only in large bags.", "guidance": "Offer sizes that match a natural unit of use, like a week's supply.", "basis": "practice" },
+        { "situation": "learning", "scenario": "Your lessons range from 3 to 30 minutes.", "guidance": "People treat one lesson as one sitting. Keep lessons short and similar in length.", "basis": "practice" }
+      ]
+    },
+    {
+      "slug": "variable-reward-principle",
+      "examples": [
+        { "situation": "habits", "scenario": "You want people to open your app every day.", "guidance": "Unpredictable rewards are powerful, which is why they also drive compulsive design. Use variety in content, not slot-machine mechanics.", "basis": "research", "source": "Ferster & Skinner (1957)" },
+        { "situation": "community", "scenario": "Your feed refreshes endlessly with new content.", "guidance": "Endless variable rewards can become compulsive. Add natural end points, like 'You're all caught up'.", "basis": "practice" },
+        { "situation": "pricing", "scenario": "Your game sells loot boxes.", "guidance": "Paid random rewards work like gambling and are restricted or banned in some countries, such as Belgium. Show odds, or sell items directly.", "basis": "practice" }
+      ]
+    }
+  ]
+}
