@@ -104,13 +104,13 @@ export function PrincipleModal({
   )
 
   return (
-    <div className="fixed inset-0 z-50 flex justify-end" role="presentation">
+    <div className="fixed inset-0 z-50 flex items-center justify-center md:p-8 lg:p-12" role="presentation">
       <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ duration: 0.25 }}
         onClick={close}
-        className="absolute inset-0 bg-black/60 backdrop-blur-[2px]"
+        className="absolute inset-0 bg-black/70 backdrop-blur-[3px]"
         aria-hidden="true"
       />
       <motion.div
@@ -119,10 +119,10 @@ export function PrincipleModal({
         role="dialog"
         aria-modal="true"
         aria-labelledby="principle-modal-title"
-        initial={{ x: 48, opacity: 0 }}
-        animate={{ x: 0, opacity: 1 }}
+        initial={{ y: 24, scale: 0.98, opacity: 0 }}
+        animate={{ y: 0, scale: 1, opacity: 1 }}
         transition={{ duration: 0.4, ease }}
-        className="relative h-dvh w-full max-w-[1040px] overflow-y-auto overscroll-contain border-l border-white/[0.08] bg-[#080B12] outline-none [scrollbar-color:rgba(255,255,255,0.12)_transparent] [scrollbar-width:thin]"
+        className="relative h-dvh w-full max-w-[1040px] overflow-y-auto overscroll-contain bg-[#080B12] md:h-auto md:max-h-full md:rounded-2xl md:border md:border-white/[0.08] md:shadow-[0_40px_120px_rgba(0,0,0,0.6)] outline-none [scrollbar-color:rgba(255,255,255,0.12)_transparent] [scrollbar-width:thin]"
       >
         {/* Toolbar */}
         <div className="sticky top-0 z-10 flex items-center gap-2 border-b border-white/[0.06] bg-[#080B12]/90 px-5 py-3 backdrop-blur md:px-10">
