@@ -18,7 +18,7 @@ The principle lists are a first-pass guess to check balance and coverage. The re
 | **Keep people coming back** | Build habits, loyalty and long-term engagement. |
 | **Check your own blind spots** | Biases that skew how you research, test, decide and present. |
 
-## Situations (24)
+## Situations (25)
 
 ### Designing product flows
 
@@ -27,6 +27,7 @@ The principle lists are a first-pass guess to check balance and coverage. The re
 | **Onboarding and first use** | Sign-up, first-run experiences, setup wizards and the first session. | Aha! Moment, Goal Gradient Effect, Zeigarnik Effect, Progressive Disclosure, Default Bias, Spark Effect, Peak-End Rule, Halo Effect, Curiosity Gap, Principle of Reciprocity, Fresh Start Effect, Commitment and Consistency Principle, Anchoring Bias |
 | **Forms and data entry** | Sign-up forms, surveys, settings input, multi-step flows and validation. | Chunking, Law of Proximity, Default Bias, Error Prevention, Recognition over Recall, Miller's Rule, Spark Effect, Goal Gradient Effect, Feedback Loop Principle, Commitment and Consistency Principle, Fitts's Law |
 | **Navigation and information architecture** | Menus, site structure, search, labels and wayfinding. | Hick's Law, Jakob's Law, Serial Position Effect, Miller's Rule, Recognition over Recall, Discoverability, Mental Model Principle, Provide Exit Points, Consistency & Standards, Method of Loci, Occam's Razor |
+| **Search and filtering** | Search boxes, autocomplete, filters, sorting and results pages. | Recognition over Recall, Hick's Law, Choice Overload, Serial Position Effect, Attentional Bias, Feedback Loop Principle, Default Bias, Selective Attention |
 | **Pricing and plans** | Pricing pages, plan tables, upgrades, trials and offers. | Anchoring Bias, Decoy Effect, Centre-Stage Effect, Framing Principle, Choice Overload, Loss Aversion, Hyperbolic Discounting, Unit Bias, Scarcity Principle, Default Bias, Labor Illusion |
 | **Checkout and payments** | Carts, checkout steps, payment methods and order confirmation. | Cashless Effect, Goal Gradient Effect, Feedforward, Error Prevention, Peak-End Rule, Commitment and Consistency Principle, Provide Exit Points, Authority Bias, Loss Aversion |
 | **Product listings and comparisons** | Catalogs, search results, comparison tables and any set of options to pick from. | Choice Overload, Hick's Law, Cheerleader Effect, Centre-Stage Effect, Serial Position Effect, Social Proof, Decision Fatigue, Picture Superiority Effect, Attentional Bias |
