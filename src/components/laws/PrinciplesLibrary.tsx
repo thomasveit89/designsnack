@@ -39,11 +39,17 @@ const normalize = (s: string) =>
 
 // Single letters match nearly everything, so they don't count as search terms.
 // Short terms must be whole words ('ab' shouldn't hit 'about'); longer ones match from a word start.
-const termPatterns = (q: string) =>
-  normalize(q)
+// Each term matches from the start of a word. Short terms (like "ab" in "ab test") must be whole
+// words, except the last one: that is the word still being typed, so "aes" finds "aesthetic".
+const termPatterns = (q: string) => {
+  const terms = normalize(q)
     .split(/[^a-z0-9]+/)
     .filter((t) => t.length > 1)
-    .map((t) => new RegExp(t.length <= 3 ? `\\b${t}\\b` : `\\b${t}`))
+  const typing = /[a-z0-9]$/.test(normalize(q))
+  return terms.map(
+    (t, i) => new RegExp(t.length <= 3 && !(typing && i === terms.length - 1) ? `\\b${t}\\b` : `\\b${t}`),
+  )
+}
 
 function readFilters(params: URLSearchParams): Filters {
   const type = params.get('type')
