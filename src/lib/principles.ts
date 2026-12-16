@@ -1,8 +1,15 @@
 // Server-only: imports Supabase. Do not import this in client components.
 import { supabase } from './supabase'
-import type { Principle, PrincipleWithSlug, PrincipleType, PrincipleExample } from './principles-types'
+import type {
+  Principle,
+  PrincipleWithSlug,
+  PrincipleType,
+  PrincipleExample,
+  LibraryTaxonomy,
+  PrincipleFacets,
+} from './principles-types'
 
-export type { Principle, PrincipleWithSlug, PrincipleType, PrincipleExample }
+export type { Principle, PrincipleWithSlug, PrincipleType, PrincipleExample, LibraryTaxonomy }
 export { CATEGORIES, TYPE_LABELS } from './principles-types'
 export type { CategoryKey } from './principles-types'
 
@@ -127,4 +134,42 @@ export async function fetchExamplesForPrinciple(
       basis: e.basis,
       source: e.source,
     }))
+}
+
+const EMPTY_TAXONOMY: LibraryTaxonomy = { groups: [], situations: [], goals: [], facets: {} }
+
+// Situations, goals and per-principle facets for the library index.
+// Navigation is optional: if any of this fails, the index falls back to the plain grid.
+export async function fetchLibraryTaxonomy(): Promise<LibraryTaxonomy> {
+  const [groups, situations, goals, examples, principleGoals] = await Promise.all([
+    supabase.from('situation_groups').select('id, label').order('sort'),
+    supabase.from('situations').select('id, group_id, label, description').order('sort'),
+    supabase.from('goals').select('id, label, description').order('sort'),
+    supabase.from('principle_examples').select('principle_id, situation_id, scenario, guidance').order('sort').range(0, 1999),
+    supabase.from('principle_goals').select('principle_id, goal_id').range(0, 1999),
+  ])
+  if (groups.error || situations.error || goals.error || examples.error || principleGoals.error) {
+    return EMPTY_TAXONOMY
+  }
+
+  const facets: Record<string, PrincipleFacets> = {}
+  const facet = (id: string) => (facets[id] ??= { situations: [], goals: [], text: '' })
+  for (const e of examples.data) {
+    const f = facet(e.principle_id)
+    f.situations.push({ id: e.situation_id, scenario: e.scenario })
+    f.text += ` ${e.scenario} ${e.guidance}`
+  }
+  for (const g of principleGoals.data) facet(g.principle_id).goals.push(g.goal_id)
+
+  return {
+    groups: groups.data,
+    situations: situations.data.map((x) => ({
+      id: x.id,
+      groupId: x.group_id,
+      label: x.label,
+      description: x.description,
+    })),
+    goals: goals.data,
+    facets,
+  }
 }

@@ -168,7 +168,7 @@ export function PrincipleDetailClient({
 
         {/* In practice: situation-based examples, with the old list as fallback */}
         {examples.length > 0 ? (
-          <motion.section {...fadeInView} className="mb-12 md:mb-16">
+          <motion.section {...fadeInView} id="in-practice" className="mb-12 scroll-mt-10 md:mb-16">
             <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
               In practice
             </h2>

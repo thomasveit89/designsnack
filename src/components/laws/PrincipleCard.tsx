@@ -14,11 +14,18 @@ function typeBadge(type: PrincipleType) {
   }
 }
 
-export function PrincipleCard({ principle }: { principle: PrincipleWithSlug }) {
+export function PrincipleCard({
+  principle,
+  context,
+}: {
+  principle: PrincipleWithSlug
+  /** Shown instead of the one-liner, e.g. the principle's scenario for the selected situation. */
+  context?: string
+}) {
   return (
     <Link
-      href={`/laws-and-patterns/${principle.slug}`}
-      className="group flex flex-col rounded-xl border border-white/8 bg-white/[0.025] hover:bg-white/[0.05] hover:border-white/15 transition-all duration-200 overflow-hidden"
+      href={`/laws-and-patterns/${principle.slug}${context ? '#in-practice' : ''}`}
+      className="group flex h-full flex-col rounded-xl border border-white/8 bg-white/[0.025] hover:bg-white/[0.05] hover:border-white/15 transition-all duration-200 overflow-hidden"
     >
       {/* Generative art thumbnail */}
       <div className="relative w-full aspect-[8/5] overflow-hidden">
@@ -44,7 +51,7 @@ export function PrincipleCard({ principle }: { principle: PrincipleWithSlug }) {
             {principle.title}
           </h3>
           <p className="text-white/50 leading-[1.55] text-[18px]">
-            {principle.oneLiner}
+            {context ?? principle.oneLiner}
           </p>
         </div>
       </div>

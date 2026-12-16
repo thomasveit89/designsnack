@@ -45,3 +45,38 @@ export const TYPE_LABELS: Record<PrincipleType, string> = {
   cognitive_bias: 'Cognitive Bias',
   heuristic: 'Heuristic',
 }
+
+// ─── Situations & goals (library navigation) ─────────────────────────────────
+
+export interface SituationGroup {
+  id: string
+  label: string
+}
+
+export interface Situation {
+  id: string
+  groupId: string
+  label: string
+  description: string | null
+}
+
+export interface Goal {
+  id: string
+  label: string
+  description: string | null
+}
+
+/** Per principle: which situations it has examples for, its goals, and extra searchable text. */
+export interface PrincipleFacets {
+  situations: { id: string; scenario: string }[]
+  goals: string[]
+  text: string
+}
+
+export interface LibraryTaxonomy {
+  groups: SituationGroup[]
+  situations: Situation[]
+  goals: Goal[]
+  /** Keyed by principle id. */
+  facets: Record<string, PrincipleFacets>
+}
