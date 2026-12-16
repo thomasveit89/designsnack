@@ -76,7 +76,8 @@ export function PrinciplesLibrary({
 }) {
   const searchParams = useSearchParams()
   const [filters, setFilters] = useState<Filters>(() => readFilters(new URLSearchParams(searchParams.toString())))
-  const [panel, setPanel] = useState<'situations' | 'goals'>(filters.goal && !filters.situation ? 'goals' : 'situations')
+  // Situation starts open; the others open by themselves when the URL already sets them.
+  const [open, setOpen] = useState({ situation: true, goal: !!filters.goal, type: filters.type !== 'all' })
   const [sheetOpen, setSheetOpen] = useState(false)
   const resultsRef = useRef<HTMLDivElement>(null)
   const filtersRef = useRef(filters)
@@ -192,31 +193,14 @@ export function PrinciplesLibrary({
 
   const situation = taxonomy.situations.find((s) => s.id === filters.situation) ?? null
   const goal = taxonomy.goals.find((g) => g.id === filters.goal) ?? null
-  const activeCount = [filters.situation, filters.goal, filters.tag].filter(Boolean).length
-  const anyActive = activeCount > 0 || filters.type !== 'all' || filters.q.trim() !== ''
+  const anyActive =
+    !!filters.situation || !!filters.goal || !!filters.tag || filters.type !== 'all' || filters.q.trim() !== ''
+  // Badge on the mobile Filters button: everything set inside the sheet (search lives outside it).
+  const sheetCount = [filters.situation, filters.goal, filters.tag, filters.type !== 'all' ? filters.type : null].filter(
+    Boolean,
+  ).length
 
-  const heading = situation
-    ? { eyebrow: 'Situation', title: situation.label, text: situation.description }
-    : goal
-      ? { eyebrow: 'Goal', title: goal.label, text: goal.description }
-      : filters.tag
-        ? { eyebrow: 'Topic', title: filters.tag, text: null }
-        : filters.q.trim()
-          ? { eyebrow: 'Search', title: `“${filters.q.trim()}”`, text: null }
-          : {
-              eyebrow: 'Library',
-              title: 'All principles',
-              text: hasTaxonomy
-                ? 'Pick the situation you’re in, or what you want to achieve, to see which principles matter and how they apply.'
-                : null,
-            }
-
-  // Secondary chips for filters that aren't already the heading.
-  const chips: Array<{ label: string; clear: Partial<Filters> }> = []
-  if (situation && goal) chips.push({ label: goal.label, clear: { goal: null } })
-  if (filters.tag && (situation || goal)) chips.push({ label: `Topic: ${filters.tag}`, clear: { tag: null } })
-  if (filters.q.trim() && (situation || goal || filters.tag))
-    chips.push({ label: `“${filters.q.trim()}”`, clear: { q: '' } })
+  const reset = () => select({ situation: null, goal: null, type: 'all', tag: null, q: '' })
 
   const searchField = (
     <div className="relative">
@@ -254,165 +238,270 @@ export function PrinciplesLibrary({
     </div>
   )
 
-  const optionList = (
-    items: Array<{ id: string; label: string }>,
-    key: 'situation' | 'goal',
-  ) => (
-    <ul className="border-l border-white/[0.08]">
-      {items.map((item) => {
-        const active = filters[key] === item.id
-        const count = countFor({ [key]: item.id })
-        return (
-          <li key={item.id}>
-            <button
-              onClick={() => select({ [key]: active ? null : item.id })}
-              aria-pressed={active}
-              className={`-ml-px flex w-full items-baseline justify-between gap-3 border-l-2 py-[7px] pl-4 text-left text-[16px] leading-[1.35] transition-colors ${
-                active
-                  ? 'border-steel-mist font-semibold text-white'
-                  : count === 0
-                    ? 'border-transparent text-white/25 hover:text-white/50'
-                    : 'border-transparent text-white/55 hover:text-white'
-              }`}
-            >
-              <span>{item.label}</span>
-              <span className={`shrink-0 text-[13px] tabular-nums ${active ? 'text-white/60' : 'text-white/25'}`}>
-                {count}
-              </span>
-            </button>
-          </li>
-        )
-      })}
-    </ul>
+  const radio = (props: {
+    key: string
+    label: string
+    count: number
+    checked: boolean
+    onSelect: () => void
+    description?: string | null
+  }) => (
+    <li key={props.key}>
+      <button
+        role="radio"
+        aria-checked={props.checked}
+        onClick={props.onSelect}
+        className={`group flex w-full items-start gap-3 rounded-lg px-2 py-[7px] text-left transition-colors ${
+          props.checked ? 'bg-white/[0.05]' : 'hover:bg-white/[0.03]'
+        }`}
+      >
+        <span
+          aria-hidden="true"
+          className={`mt-[3px] flex h-4 w-4 shrink-0 items-center justify-center rounded-full border transition-colors ${
+            props.checked ? 'border-white' : 'border-white/25 group-hover:border-white/50'
+          }`}
+        >
+          {props.checked && <span className="h-2 w-2 rounded-full bg-white" />}
+        </span>
+        <span className="min-w-0 flex-1">
+          <span
+            className={`block text-[16px] leading-[1.35] ${
+              props.checked
+                ? 'font-semibold text-white'
+                : props.count === 0
+                  ? 'text-white/25'
+                  : 'text-white/60 group-hover:text-white'
+            }`}
+          >
+            {props.label}
+          </span>
+          {props.checked && props.description && (
+            <span className="mt-1 block text-[14px] leading-[1.45] text-white/45">{props.description}</span>
+          )}
+        </span>
+        <span
+          className={`mt-[2px] shrink-0 text-[13px] tabular-nums ${props.checked ? 'text-white/60' : 'text-white/25'}`}
+          aria-label={`${props.count} principles`}
+        >
+          {props.count}
+        </span>
+      </button>
+    </li>
   )
 
-  const browse = hasTaxonomy && (
-    <div>
-      <div className="mb-6 flex items-center justify-between gap-3">
-        <span className="text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist">Browse by</span>
-        <div className="flex rounded-full border border-white/8 bg-white/[0.04] p-1" role="tablist">
-          {(['situations', 'goals'] as const).map((tab) => (
-            <button
-              key={tab}
-              role="tab"
-              aria-selected={panel === tab}
-              onClick={() => setPanel(tab)}
-              className={`rounded-full px-3 py-1 text-[14px] font-semibold capitalize transition-colors ${
-                panel === tab ? 'bg-white text-black' : 'text-white/50 hover:text-white'
-              }`}
+  // A collapsible filter group. The header always shows the current choice, so nothing hides behind a fold.
+  const section = (props: {
+    id: 'situation' | 'goal' | 'type'
+    title: string
+    value: string | null
+    onClear: () => void
+    children: React.ReactNode
+  }) => {
+    const isOpen = open[props.id]
+    return (
+      <div className="border-t border-white/[0.08] py-4">
+        <div className="flex items-center gap-2">
+          <button
+            onClick={() => setOpen((o) => ({ ...o, [props.id]: !o[props.id] }))}
+            aria-expanded={isOpen}
+            className="flex min-w-0 flex-1 items-center gap-2 py-1 text-left"
+          >
+            <svg
+              className={`h-3 w-3 shrink-0 text-white/40 transition-transform ${isOpen ? 'rotate-90' : ''}`}
+              viewBox="0 0 12 12"
+              fill="none"
+              aria-hidden="true"
             >
-              {tab === 'situations' ? 'Situation' : 'Goal'}
+              <path d="M4.5 2.5L8 6L4.5 9.5" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+            <span className="text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist">{props.title}</span>
+            <span className={`truncate text-[14px] ${props.value ? 'font-semibold text-white' : 'text-white/35'}`}>
+              {props.value ?? 'Any'}
+            </span>
+          </button>
+          {props.value && (
+            <button
+              onClick={props.onClear}
+              aria-label={`Clear ${props.title.toLowerCase()} filter`}
+              className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[16px] text-white/40 hover:bg-white/10 hover:text-white"
+            >
+              ×
             </button>
-          ))}
+          )}
         </div>
+        {isOpen && (
+          <div role="radiogroup" aria-label={props.title} className="mt-3">
+            {props.children}
+          </div>
+        )}
       </div>
+    )
+  }
 
-      {panel === 'situations' ? (
-        <div className="space-y-7">
-          {taxonomy.groups.map((group) => (
-            <div key={group.id}>
-              <p className="mb-2 text-[12px] font-semibold uppercase tracking-[0.12em] text-white/30">{group.label}</p>
-              {optionList(
-                taxonomy.situations.filter((s) => s.groupId === group.id),
-                'situation',
-              )}
-            </div>
-          ))}
-        </div>
-      ) : (
-        optionList(taxonomy.goals, 'goal')
+  const filterGroups = (
+    <>
+      {hasTaxonomy && (
+        <>
+          {section({
+            id: 'situation',
+            title: 'Situation',
+            value: situation?.label ?? null,
+            onClear: () => select({ situation: null }),
+            children: (
+              <>
+                <ul>
+                  {radio({
+                    key: 'any',
+                    label: 'Any situation',
+                    count: countFor({ situation: null }),
+                    checked: !filters.situation,
+                    onSelect: () => select({ situation: null }),
+                  })}
+                </ul>
+                {taxonomy.groups.map((group) => (
+                  <div key={group.id} className="mt-4">
+                    <p className="mb-1 px-2 text-[12px] font-semibold uppercase tracking-[0.12em] text-white/30">
+                      {group.label}
+                    </p>
+                    <ul>
+                      {taxonomy.situations
+                        .filter((s) => s.groupId === group.id)
+                        .map((s) =>
+                          radio({
+                            key: s.id,
+                            label: s.label,
+                            count: countFor({ situation: s.id }),
+                            checked: filters.situation === s.id,
+                            description: s.description,
+                            onSelect: () => select({ situation: filters.situation === s.id ? null : s.id }),
+                          }),
+                        )}
+                    </ul>
+                  </div>
+                ))}
+              </>
+            ),
+          })}
+          {section({
+            id: 'goal',
+            title: 'Goal',
+            value: goal?.label ?? null,
+            onClear: () => select({ goal: null }),
+            children: (
+              <ul>
+                {radio({
+                  key: 'any',
+                  label: 'Any goal',
+                  count: countFor({ goal: null }),
+                  checked: !filters.goal,
+                  onSelect: () => select({ goal: null }),
+                })}
+                {taxonomy.goals.map((g) =>
+                  radio({
+                    key: g.id,
+                    label: g.label,
+                    count: countFor({ goal: g.id }),
+                    checked: filters.goal === g.id,
+                    description: g.description,
+                    onSelect: () => select({ goal: filters.goal === g.id ? null : g.id }),
+                  }),
+                )}
+              </ul>
+            ),
+          })}
+        </>
       )}
-    </div>
+      {section({
+        id: 'type',
+        title: 'Type',
+        value: filters.type === 'all' ? null : TYPE_LABELS[filters.type],
+        onClear: () => select({ type: 'all' }),
+        children: (
+          <ul>
+            {TYPE_FILTERS.map(({ key, label }) =>
+              radio({
+                key,
+                label: key === 'all' ? 'Any type' : label,
+                count: countFor({ type: key }),
+                checked: filters.type === key,
+                onSelect: () => select({ type: key }),
+              }),
+            )}
+          </ul>
+        ),
+      })}
+      {filters.tag && (
+        <div className="flex items-center gap-2 border-t border-white/[0.08] py-4">
+          <span className="text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist">Topic</span>
+          <span className="truncate text-[14px] font-semibold text-white">{filters.tag}</span>
+          <button
+            onClick={() => select({ tag: null })}
+            aria-label="Clear topic filter"
+            className="ml-auto flex h-6 w-6 shrink-0 items-center justify-center rounded-full text-[16px] text-white/40 hover:bg-white/10 hover:text-white"
+          >
+            ×
+          </button>
+        </div>
+      )}
+    </>
   )
+
+  const resetButton = (
+    <button
+      onClick={reset}
+      disabled={!anyActive}
+      className="text-[15px] font-semibold text-white/70 underline-offset-4 transition-opacity hover:text-white hover:underline disabled:pointer-events-none disabled:opacity-0"
+    >
+      Reset all
+    </button>
+  )
+
+  // One quiet line above the grid replaces the old results heading.
+  const summary = [situation?.label, goal?.label, filters.type !== 'all' ? TYPE_LABELS[filters.type] : null, filters.tag, filters.q.trim() ? `“${filters.q.trim()}”` : null].filter(Boolean)
 
   return (
-    <div className="lg:grid lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-14 xl:grid-cols-[280px_minmax(0,1fr)] xl:gap-20">
-      {/* Sidebar (desktop) */}
+    <div className="lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-14 xl:grid-cols-[300px_minmax(0,1fr)] xl:gap-20">
+      {/* Filter panel (desktop) */}
       <aside className="hidden lg:block" aria-label="Filter principles">
         <div className="sticky top-8 -mr-4 max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain pb-10 pr-4 [scrollbar-color:rgba(255,255,255,0.12)_transparent] [scrollbar-width:thin]">
-          <div className="mb-8">{searchField}</div>
-          {browse}
+          <div className="mb-4 flex h-8 items-center justify-between">
+            <h2 className="text-[18px] font-bold text-white">Filters</h2>
+            {resetButton}
+          </div>
+          <div className="mb-4">{searchField}</div>
+          {filterGroups}
         </div>
       </aside>
 
       {/* Search + filters button (mobile) */}
-      <div className="mb-10 flex gap-2 lg:hidden">
+      <div className="mb-6 flex gap-2 lg:hidden">
         <div className="flex-1">{searchField}</div>
-        {hasTaxonomy && (
-          <button
-            onClick={() => setSheetOpen(true)}
-            className="flex h-12 shrink-0 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 text-[16px] font-semibold text-white/80"
-          >
-            Filters
-            {activeCount > 0 && (
-              <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-white px-1.5 text-[12px] text-black">
-                {activeCount}
-              </span>
-            )}
-          </button>
-        )}
+        <button
+          onClick={() => setSheetOpen(true)}
+          className="flex h-12 shrink-0 items-center gap-2 rounded-xl border border-white/10 bg-white/[0.04] px-4 text-[16px] font-semibold text-white/80"
+        >
+          Filters
+          {sheetCount > 0 && (
+            <span className="flex h-5 min-w-5 items-center justify-center rounded-full bg-white px-1.5 text-[12px] text-black">
+              {sheetCount}
+            </span>
+          )}
+        </button>
       </div>
 
       {/* Results */}
       <div ref={resultsRef} className="scroll-mt-8">
-        <div className="mb-8 md:mb-10">
-          <p className="mb-3 text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist">{heading.eyebrow}</p>
-          <h2
-            className="font-black leading-[1.02] text-white"
-            style={{ fontSize: 'clamp(30px, 3.2vw, 48px)', letterSpacing: '-0.03em' }}
-          >
-            {heading.title}
-          </h2>
-          {heading.text && (
-            <p className="mt-4 max-w-[60ch] text-[18px] leading-[1.55] text-white/50">{heading.text}</p>
-          )}
-
-          {chips.length > 0 && (
-            <div className="mt-5 flex flex-wrap gap-2">
-              {chips.map((chip) => (
-                <button
-                  key={chip.label}
-                  onClick={() => select(chip.clear)}
-                  className="flex items-center gap-2 rounded-full border border-white/10 bg-white/[0.06] px-3.5 py-1.5 text-[15px] font-semibold text-white/80 hover:bg-white/10"
-                  aria-label={`Remove filter ${chip.label}`}
-                >
-                  {chip.label}
-                  <span className="text-white/40">×</span>
-                </button>
-              ))}
-            </div>
-          )}
-
-          <div className="mt-8 flex flex-wrap items-center gap-2">
-            {TYPE_FILTERS.map(({ key, label }) => {
-              const count = countFor({ type: key })
-              const isActive = filters.type === key
-              return (
-                <button
-                  key={key}
-                  onClick={() => select({ type: key })}
-                  aria-pressed={isActive}
-                  className={`cursor-pointer rounded-full px-4 py-2 text-[16px] font-semibold transition-all duration-200 ${
-                    isActive
-                      ? 'bg-white text-black'
-                      : 'border border-white/8 bg-white/[0.06] text-white/50 hover:bg-white/10 hover:text-white/80'
-                  }`}
-                >
-                  {label}
-                  <span className={`ml-1.5 ${isActive ? 'text-black/50' : 'text-white/30'}`}>{count}</span>
-                </button>
-              )
-            })}
-            {anyActive && (
-              <button
-                onClick={() => select({ situation: null, goal: null, type: 'all', tag: null, q: '' })}
-                className="ml-auto text-[15px] font-semibold text-white/40 underline-offset-4 hover:text-white hover:underline"
-              >
-                Clear all
-              </button>
-            )}
-          </div>
-        </div>
+        <p className="mb-5 flex min-h-8 flex-wrap items-center gap-x-2 text-[16px] text-white/45" aria-live="polite">
+          <span className="font-semibold text-white">
+            {results.length} {results.length === 1 ? 'principle' : 'principles'}
+          </span>
+          {summary.map((s) => (
+            <span key={s} className="flex items-center gap-2">
+              <span aria-hidden="true">·</span>
+              {s}
+            </span>
+          ))}
+        </p>
 
         {results.length > 0 ? (
           <motion.div
@@ -443,11 +532,8 @@ export function PrinciplesLibrary({
         ) : (
           <div className="rounded-xl border border-white/8 px-6 py-16 text-center">
             <p className="text-[18px] text-white/60">No principles match these filters.</p>
-            <button
-              onClick={() => select({ situation: null, goal: null, type: 'all', tag: null, q: '' })}
-              className="mt-4 text-[16px] font-semibold text-white underline underline-offset-4"
-            >
-              Clear all filters
+            <button onClick={reset} className="mt-4 text-[16px] font-semibold text-white underline underline-offset-4">
+              Reset all filters
             </button>
           </div>
         )}
@@ -456,8 +542,9 @@ export function PrinciplesLibrary({
       {/* Filter sheet (mobile) */}
       {sheetOpen && (
         <div className="fixed inset-0 z-50 flex flex-col bg-[#06080E] lg:hidden" role="dialog" aria-modal="true" aria-label="Filters">
-          <div className="flex items-center justify-between border-b border-white/8 px-5 py-4">
-            <span className="text-[18px] font-bold text-white">Filters</span>
+          <div className="flex items-center gap-4 border-b border-white/8 px-5 py-3">
+            <span className="flex-1 text-[18px] font-bold text-white">Filters</span>
+            {resetButton}
             <button
               onClick={() => setSheetOpen(false)}
               aria-label="Close filters"
@@ -466,12 +553,9 @@ export function PrinciplesLibrary({
               ×
             </button>
           </div>
-          <div className="flex-1 overflow-y-auto overscroll-contain px-5 py-6">{browse}</div>
+          <div className="flex-1 overflow-y-auto overscroll-contain px-5 pb-6">{filterGroups}</div>
           <div className="border-t border-white/8 p-4">
-            <button
-              onClick={() => setSheetOpen(false)}
-              className="h-12 w-full rounded-xl bg-white text-[16px] font-bold text-black"
-            >
+            <button onClick={() => setSheetOpen(false)} className="h-12 w-full rounded-xl bg-white text-[16px] font-bold text-black">
               Show {results.length} {results.length === 1 ? 'principle' : 'principles'}
             </button>
           </div>
