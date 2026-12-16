@@ -51,8 +51,7 @@
           "scenario": "Your desktop app puts frequent tools in small icons scattered around the canvas.",
           "guidance": "Screen edges and corners are the fastest targets with a mouse, because the cursor stops there. Context menus that open at the cursor are faster still: the distance is zero.",
           "basis": "research",
-          "source": "Fitts (1954); Walker & Smelcer (1990)",
-          "verify": true
+          "source": "Fitts (1954); Walker & Smelcer (1990)"
         }
       ]
     },
@@ -167,8 +166,7 @@
           "scenario": "In a planning meeting, someone says 'this should take about two weeks' before anyone else has estimated.",
           "guidance": "The first number anchors everyone else's estimate. Have people estimate independently first, for example with planning poker, then discuss.",
           "basis": "research",
-          "source": "Studies on anchoring in software estimation (e.g. Jørgensen & Sjøberg)",
-          "verify": true
+          "source": "Jørgensen & Sjøberg (2001, 2004)"
         },
         {
           "situation": "presenting",

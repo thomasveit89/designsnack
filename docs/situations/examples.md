@@ -76,7 +76,7 @@ You decide the order of plans on the pricing page.
 **Planning, estimation and prioritization**  
 In a planning meeting, someone says 'this should take about two weeks' before anyone else has estimated.  
 → The first number anchors everyone else's estimate. Have people estimate independently first, for example with planning poker, then discuss.  
-<sub>research · Studies on anchoring in software estimation (e.g. Jørgensen & Sjøberg) ⚠︎</sub>
+<sub>research · Jørgensen & Sjøberg (2001, 2004)</sub>
 
 **Design reviews and presenting to stakeholders**  
 You present three design options to stakeholders.  
@@ -714,7 +714,7 @@ On mobile, the 'Place order' button sits at the top right of a long checkout scr
 **Complex tools and dense information**  
 Your desktop app puts frequent tools in small icons scattered around the canvas.  
 → Screen edges and corners are the fastest targets with a mouse, because the cursor stops there. Context menus that open at the cursor are faster still: the distance is zero.  
-<sub>research · Fitts (1954); Walker & Smelcer (1990) ⚠︎</sub>
+<sub>research · Fitts (1954); Walker & Smelcer (1990)</sub>
 
 ---
 
