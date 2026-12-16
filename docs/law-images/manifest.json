@@ -4,9 +4,9 @@
     "title": "Aesthetic-Usability Effect",
     "type": "cognitive_bias",
     "oneLiner": "Designs that are aesthetically pleasing are perceived as more usable by users.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "Two rounded control panels side by side, each with the same three buttons. The left panel is crude, lumpy and uneven, near-black. The right panel, THE ACCENT, is the same layout but beautifully smooth, precise and refined. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -14,9 +14,9 @@
     "title": "Affect Heuristic",
     "type": "cognitive_bias",
     "oneLiner": "Emotional states strongly influence judgments and decision-making.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "Two identical rounded buttons side by side. The left one sits in cold shadow under a small near-black storm-cloud shape. Above the right one floats a small softly glowing disc like a sun, which bathes it in light; the disc and the right button are THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -34,9 +34,9 @@
     "title": "Anchoring Bias",
     "type": "cognitive_bias",
     "oneLiner": "First impressions heavily influence all subsequent judgments",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "On the left stands one very tall rounded column, THE ACCENT, the first thing the eye sees. To its right stands a row of five shorter near-black columns that all lean slightly toward the tall one, as if pulled by it. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -44,9 +44,9 @@
     "title": "Attentional Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users naturally gravitate towards information that matches their current mindset.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A small near-black pawn-like figure holds a sphere in front of it and looks over a field of mixed scattered shapes: cubes, cones, rings and spheres. The sphere it holds and every sphere in the field are THE ACCENT; all other shapes stay near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -54,9 +54,9 @@
     "title": "Authority Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to trust and follow advice from perceived experts more than others.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A crowd of small near-black pawn-like figures all face one taller figure standing on a rounded podium, THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -64,9 +64,9 @@
     "title": "Availability Heuristic",
     "type": "cognitive_bias",
     "oneLiner": "People judge likelihood by how easily examples come to mind",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A large near-black rounded cabinet with many identical closed drawers. One drawer at the front, THE ACCENT, already stands open and within easy reach, and a small near-black pointer cursor reaches into it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -74,9 +74,9 @@
     "title": "Backfire Effect",
     "type": "cognitive_bias",
     "oneLiner": "Contradictory information can reinforce existing beliefs instead of challenging them.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A near-black rounded block is pushed hard against a soft rounded wall, THE ACCENT; instead of breaking, the wall bulges back toward the block and grows thicker exactly where it is pushed. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -84,9 +84,9 @@
     "title": "Barnum-Forer Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users often perceive generic information as uniquely applicable to them.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A row of five very different near-black pawn-like figures, tall, short, round and thin, each wearing exactly the same small rounded badge on its chest; the five badges are THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -94,9 +94,9 @@
     "title": "Cashless Effect",
     "type": "cognitive_bias",
     "oneLiner": "Digital payments reduce the psychological discomfort linked to spending money.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "On the left, a tall heavy stack of near-black rounded coins pressing down on the surface. On the right, a single thin rounded card, THE ACCENT, floating weightlessly above the surface. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -104,9 +104,9 @@
     "title": "Centre-Stage Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users often prefer options placed in the middle of a set when choices seem equivalent",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "Five identical rounded tiles in a row. The middle tile, THE ACCENT, is slightly lifted, the one that gets picked. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -114,9 +114,9 @@
     "title": "Cheerleader Effect",
     "type": "cognitive_bias",
     "oneLiner": "Individual items appear more attractive when displayed alongside similar items.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "On the left, one lone near-black pawn-like figure standing by itself. On the right, a tight group of five identical figures standing together, softly lit; the group of five is THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -124,19 +124,19 @@
     "title": "Choice Overload",
     "type": "cognitive_bias",
     "oneLiner": "Too many options can paralyze decision-making",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
-    "notes": ""
+    "batch": 7,
+    "concept": "A small pointer cursor, THE ACCENT, stands frozen in the foreground, facing a vast field of hundreds of tiny identical near-black rounded tiles stretching away into the distance. No large objects in the foreground. Nothing else.",
+    "status": "concept",
+    "notes": "v1 had a big tile in the foreground."
   },
   {
     "slug": "chunking",
     "title": "Chunking",
     "type": "cognitive_bias",
     "oneLiner": "Divide and conquer information overload by grouping related data into smaller, digestible chunks.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "On the left, sixteen small near-black beads in one long unbroken line. On the right, the same sixteen beads sorted into four small rounded trays of four beads each; the four trays are THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -144,9 +144,9 @@
     "title": "Cognitive Dissonance",
     "type": "cognitive_bias",
     "oneLiner": "Avoid conflicting beliefs or information to prevent mental discomfort for users.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A square rounded peg, THE ACCENT, pressed down onto a near-black block that has only a round hole; the two shapes clearly do not fit and the peg is stuck halfway. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -164,9 +164,9 @@
     "title": "Commitment and Consistency Principle",
     "type": "cognitive_bias",
     "oneLiner": "Users prefer to stay consistent with their previous actions and commitments.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A row of six rounded domino-like tiles growing from tiny to large. The tiny first tile, THE ACCENT, has tipped over into the second, and the rest are about to follow. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -174,9 +174,9 @@
     "title": "Confirmation Bias",
     "type": "cognitive_bias",
     "oneLiner": "People seek information that confirms their existing beliefs",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A large rounded magnifying lens hovers over a mixed field of near-black cubes and spheres. Only the spheres seen through the lens are THE ACCENT; everything outside the lens and every cube stays near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -184,9 +184,9 @@
     "title": "Consistency & Standards",
     "type": "heuristic",
     "oneLiner": "Similar things should look and behave the same way",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "Three identical near-black rounded app-window cards standing in a row. Each card has exactly the same small rounded button in exactly the same position at its bottom right; those three buttons are THE ACCENT. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -204,9 +204,9 @@
     "title": "Curiosity Gap",
     "type": "cognitive_bias",
     "oneLiner": "Leverage the user's innate desire to fill information gaps to drive engagement and exploration.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A near-black rounded box with its lid lifted just a crack. A thin line of soft steel blue light, THE ACCENT, leaks out through the narrow gap. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -214,9 +214,9 @@
     "title": "Curse of Knowledge",
     "type": "cognitive_bias",
     "oneLiner": "Avoid assuming users know as much about your product as you do.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A tall rounded platform with one figure standing on top, THE ACCENT. Below, a small near-black figure faces the platform's sheer smooth wall, with no steps or ladder to climb up. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -224,9 +224,9 @@
     "title": "Decision Fatigue",
     "type": "cognitive_bias",
     "oneLiner": "Too many choices exhaust mental energy and impair decision quality.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A long path in the floor that splits into forks again and again, branching into many directions. At the end of the many forks a small pawn-like figure, THE ACCENT, slumps tiredly. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -234,9 +234,9 @@
     "title": "Decoy Effect",
     "type": "cognitive_bias",
     "oneLiner": "Make your preferred choice more attractive by introducing an obviously inferior option.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "Three rounded cups in a row: a small near-black cup on the left, a large cup on the right, THE ACCENT, and in the middle an almost-as-large near-black cup that is visibly dented and cracked, which makes the large cup look like the clear choice. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -244,9 +244,9 @@
     "title": "Default Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to stick with the default rather than make a change.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A row of three rounded toggle switches. The first switch, THE ACCENT, is already switched on; the other two are off and near-black. No cursor anywhere. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -274,9 +274,9 @@
     "title": "Dunning-Kruger Effect",
     "type": "cognitive_bias",
     "oneLiner": "People with low ability overestimate their competence",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "A small pawn-like figure, THE ACCENT, casts a huge, tall shadow on the wall behind it. Next to it, a larger near-black figure casts only a small, modest shadow. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -284,9 +284,9 @@
     "title": "Empathy Gap",
     "type": "cognitive_bias",
     "oneLiner": "Don't underestimate the role of emotions in user decisions.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 5,
+    "concept": "Two pawn-like figures face each other across a wide gap in the floor. The left figure, THE ACCENT, stands in warm soft light; the right figure stands in cold shadow. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -294,9 +294,9 @@
     "title": "Endowment Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users value what they own more than what they don't.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "Two identical rounded mugs. One stands on a small pedestal under a clear glass dome, treasured, THE ACCENT. The other lies plainly on the floor, near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -304,9 +304,9 @@
     "title": "Error Prevention",
     "type": "heuristic",
     "oneLiner": "Prevent problems before they occur",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "A raised near-black rounded platform with a sheer edge. A small near-black sphere rolls toward the edge, and a low rounded guard rail along the edge, THE ACCENT, stops it from falling off. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -314,9 +314,9 @@
     "title": "Expectations Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users interpret and engage with designs based on their pre-existing beliefs and assumptions.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A small pawn-like figure looks through a rounded frame, THE ACCENT. Inside the frame, the blocks behind it appear neatly arranged in a perfect grid; outside the frame, the same near-black blocks lie in a random mess. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -334,9 +334,9 @@
     "title": "False Consensus Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to overestimate the number of people who share their opinions and preferences.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "One figure, THE ACCENT, stands in front of a tall rounded mirror-like panel that reflects it many times as a crowd of identical copies. Beside the mirror stand the real people: a few small near-black figures of very different shapes. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -344,9 +344,9 @@
     "title": "Familiarity Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users gravitate towards interfaces that mirror their past experiences.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A cluster of unusual, strangely shaped near-black objects. Among them stands one ordinary, classic rounded mug, THE ACCENT, and a small near-black pointer cursor picks it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -394,9 +394,9 @@
     "title": "Framing Principle",
     "type": "cognitive_bias",
     "oneLiner": "The way information is presented significantly affects how users perceive and interpret it.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "Two identical near-black spheres. The left sphere sits in a thin, cheap, chipped frame. The right sphere sits in a thick, elegant raised frame, THE ACCENT. Same object, different presentation. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -404,9 +404,9 @@
     "title": "Fresh Start Effect",
     "type": "cognitive_bias",
     "oneLiner": "New beginnings and temporal landmarks boost motivation for change.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A grid of rounded calendar-like tiles, all near-black with small worn marks. At the start of a new row, one clean blank tile, THE ACCENT, softly lit. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -414,9 +414,9 @@
     "title": "Goal Gradient Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users are more motivated as they see progress towards a goal.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A long rounded track ending in a finish notch. A sphere, THE ACCENT, near the end of the track speeds up with a slight motion blur as it approaches the finish. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -424,9 +424,9 @@
     "title": "Halo Effect",
     "type": "cognitive_bias",
     "oneLiner": "First impressions count, as they influence perception of subsequent unrelated features.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A row of identical plain near-black cubes. Above one of them hovers a soft glowing ring like a halo, THE ACCENT, which makes that cube look special. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -444,9 +444,9 @@
     "title": "Hindsight Bias",
     "type": "cognitive_bias",
     "oneLiner": "Avoid designing on the assumption that users knew the outcome all along",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A completed rounded tile puzzle panel with a pawn-like figure, THE ACCENT, standing proudly beside it. Behind the figure, many discarded wrong near-black pieces lie scattered in shadow, out of its view. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -454,9 +454,9 @@
     "title": "Hyperbolic Discounting",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to overvalue immediate benefits over larger future rewards.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A small pawn-like figure in the foreground. Right in front of it sits a small sphere, THE ACCENT, close and lit. Far away in the distance sits a much larger near-black sphere in shadow. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -464,9 +464,9 @@
     "title": "IKEA Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users value products more if they have contributed to their creation or customization.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "Two rounded stools side by side. The left one, THE ACCENT, is slightly imperfect and clearly assembled by hand, with a few leftover pegs and a small tool on the floor beside it. The right one is perfect, store-bought and near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -474,9 +474,9 @@
     "title": "Internal Trigger",
     "type": "cognitive_bias",
     "oneLiner": "Leverage users' emotional states and memories to engage them with your product.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A pawn-like figure with a small rounded window in its head, inside which glows a small sphere, THE ACCENT. No outside signals, devices or objects around it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -484,9 +484,9 @@
     "title": "Investment Loops",
     "type": "cognitive_bias",
     "oneLiner": "Users who invest efforts into a product are more likely to return.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A rounded loop track. A sphere, THE ACCENT, travels around it; beside the track stand near-black stacks of blocks that grow taller with every lap. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -504,9 +504,9 @@
     "title": "Labor Illusion",
     "type": "cognitive_bias",
     "oneLiner": "Users perceive more value when they see the work put into a product or service.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A rounded box with a clear front window showing tiny near-black blocks being sorted by small mechanical arms inside. At its side, a neat finished stack of blocks, THE ACCENT, emerges. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -514,9 +514,9 @@
     "title": "Law of Prägnanz",
     "type": "cognitive_bias",
     "oneLiner": "Users simplify complex visuals to the most organized form possible",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "Three simple flat shapes, a circle, a square and a triangle, overlapping each other in a tangle of outlines. The circle, THE ACCENT, reads as one clean simple form; the square and triangle stay near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -544,9 +544,9 @@
     "title": "Law of the Instrument",
     "type": "cognitive_bias",
     "oneLiner": "Overuse of a familiar tool can stifle creative problem-solving.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A big rounded hammer, THE ACCENT, lies in the middle, surrounded by different near-black objects, rings, spheres and screws, every one of them hammered flat. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -564,9 +564,9 @@
     "title": "Mental Model Principle",
     "type": "cognitive_bias",
     "oneLiner": "Users bring past experiences to new interfaces, influencing their expectations and interactions.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A pawn-like figure with a rounded thought cloud above its head containing a tiny toggle switch, THE ACCENT. In front of the figure, a real large near-black toggle switch with exactly the same shape. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -574,9 +574,9 @@
     "title": "Method of Loci",
     "type": "cognitive_bias",
     "oneLiner": "Improve user recall and learning retention by associating information with specific locations.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A simple miniature floor plan of a rounded house seen from above with low walls and several rooms. In each room sits one small near-black object; in one room the object is a sphere, THE ACCENT, softly lit. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -594,9 +594,9 @@
     "title": "Negativity Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to remember and give more weight to negative experiences.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "Ten identical smooth near-black spheres in a neat row. One sphere in the middle, THE ACCENT, is cracked and dented, drawing all the attention. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -604,9 +604,9 @@
     "title": "Noble Edge Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users are more attracted to brands that showcase social responsibility and ethical values.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "Two identical rounded product boxes. The right one, THE ACCENT, has a small leaf emblem embossed on its front and a tiny sapling growing beside it; the left one is plain and near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -614,9 +614,9 @@
     "title": "Nudging Principle",
     "type": "heuristic",
     "oneLiner": "Influencing user behavior subtly to guide decision-making.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "A small near-black sphere sits at the start of a shallow groove in the surface that forks into two paths. One path, THE ACCENT, is slightly wider, smoother and gently sloping downhill, so the sphere will naturally roll into it; the other path stays flat and near-black. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -624,9 +624,9 @@
     "title": "Observer-Expectancy Effect",
     "type": "cognitive_bias",
     "oneLiner": "Researcher's expectations can subconsciously shape participant behavior.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 6,
+    "concept": "A tall near-black figure watches a small figure, and a soft beam of light from the tall figure's gaze, THE ACCENT, falls on the small figure, which leans toward the beam as if bending to it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -634,9 +634,9 @@
     "title": "Occam's Razor",
     "type": "heuristic",
     "oneLiner": "The simplest solution is often the best.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "Two small near-black posts stand apart. Between them on the left side, a convoluted tangle of near-black rounded pipes loops and twists to connect them; on the right side, a single straight rounded rod, THE ACCENT, connects the same two posts directly. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -664,9 +664,9 @@
     "title": "Picture Superiority Effect",
     "type": "cognitive_bias",
     "oneLiner": "Images are processed faster and remembered better than text.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Two rounded cards side by side. The left card is near-black and covered with many thin flat text-like lines. The right card, THE ACCENT, shows a single raised simple picture: a mountain shape with a sun disc. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -674,9 +674,9 @@
     "title": "Planning Fallacy",
     "type": "cognitive_bias",
     "oneLiner": "People underestimate the time, resources, and effort needed to complete tasks.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Two small posts, start and finish. Above, a short straight near-black bar connects them: the plan. Below, the real path, THE ACCENT, is a much longer track winding and looping between the same two posts. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -684,9 +684,9 @@
     "title": "Priming",
     "type": "cognitive_bias",
     "oneLiner": "Priming leverages users' past experiences to influence their interaction with a design.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Three small spheres, THE ACCENT, in a line lead toward one ambiguous rounded object that could be a cube or a sphere; it also catches the same steel blue-grey tint. Everything else near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -694,9 +694,9 @@
     "title": "Principle of Reciprocity",
     "type": "cognitive_bias",
     "oneLiner": "Users are more likely to return favors and respond positively to gifts or helpful gestures.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Two pawn-like figures face each other, each holding out a small sphere to the other; both small spheres are THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -724,9 +724,9 @@
     "title": "Pseudo-Set Framing",
     "type": "cognitive_bias",
     "oneLiner": "Tasks in a collection seem more compelling and worth completing.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A neat rounded display stand with five round medallion slots. Four hold raised near-black medallions; the fifth slot is an empty glowing outline, THE ACCENT, waiting to be filled. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -734,9 +734,9 @@
     "title": "Reactance Principle",
     "type": "cognitive_bias",
     "oneLiner": "Users resist when they feel their freedom of choice is threatened",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A pawn-like figure, THE ACCENT, pushes back hard against two rounded near-black walls closing in on it from both sides. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -744,9 +744,9 @@
     "title": "Recognition over Recall",
     "type": "heuristic",
     "oneLiner": "It's easier to recognize things than to remember them",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "A row of five rounded tiles, each embossed with a different simple shape: circle, triangle, square, star, ring. The ring tile, THE ACCENT, is slightly lifted as a small near-black pointer cursor picks it. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -754,9 +754,9 @@
     "title": "Scarcity Principle",
     "type": "cognitive_bias",
     "oneLiner": "Users value and desire items more when they are perceived as rare or limited.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A long rounded near-black shelf with many empty round slots. Only one last sphere, THE ACCENT, remains in a single slot. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -764,9 +764,9 @@
     "title": "Selective Attention",
     "type": "cognitive_bias",
     "oneLiner": "Users naturally filter information, focusing only on elements relevant to their current goals.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A busy surface covered with many scattered near-black shapes, all softly out of focus. Only one rounded button, THE ACCENT, is sharp and in focus, with a small near-black pointer cursor beside it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -784,9 +784,9 @@
     "title": "Self-serving Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to credit their successes to their abilities and blame their failures on external factors.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A pawn-like figure, THE ACCENT, stands proudly next to a tall neat stack of blocks it built, while behind it a toppled near-black stack lies scattered and the figure turns away from it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -794,9 +794,9 @@
     "title": "Sensory Adaptation",
     "type": "cognitive_bias",
     "oneLiner": "People's perception adjusts to constant, unchanging stimuli over time.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A row of seven identical rounded tiles. The first tile on the left, THE ACCENT, is bright steel; each following tile fades a bit more until the last ones are fully near-black. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -854,9 +854,9 @@
     "title": "Social Desirability Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users may alter their responses to present themselves in a more favorable light.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A pawn-like figure holds a smooth, idealized rounded mask, THE ACCENT, in front of its face while standing in front of a small rounded camera-like device. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -864,9 +864,9 @@
     "title": "Social Proof",
     "type": "cognitive_bias",
     "oneLiner": "Users often rely on the decisions and behaviors of others to inform their own actions.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Two identical rounded doors standing side by side. A long queue of small near-black pawn-like figures lines up in front of the left door, THE ACCENT. The right door has nobody in front of it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -874,9 +874,9 @@
     "title": "Spacing Effect",
     "type": "cognitive_bias",
     "oneLiner": "Spread learning and practice sessions over time for better retention and understanding.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "On the left, many blocks piled hastily at once into a collapsed, messy near-black heap. On the right, five blocks placed at even intervals along a long rail, each standing firm; those five are THE ACCENT. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -884,9 +884,9 @@
     "title": "Spark Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to complete tasks more swiftly when perceived effort is minimal.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A large, heavy near-black block like a big task. In front of it sits one tiny rounded step, THE ACCENT, that makes it easy to begin, and a small near-black pointer cursor taps that step. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -904,9 +904,9 @@
     "title": "Storytelling Effect",
     "type": "cognitive_bias",
     "oneLiner": "Narratives make information more engaging and memorable than standalone facts.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Five rounded tiles laid out along a gently curving path like panels of a story. Each tile carries a raised simple shape that grows step by step from a dot into a full sphere; the last tile, THE ACCENT, holds the full sphere. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -914,9 +914,9 @@
     "title": "Sunk Cost Fallacy",
     "type": "cognitive_bias",
     "oneLiner": "People continue bad decisions because they've already invested",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A deep rounded pit in the floor, already half filled with many near-black blocks. A pawn-like figure, THE ACCENT, stands at the edge, still pushing one more block in. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -924,9 +924,9 @@
     "title": "Survivorship Bias",
     "type": "cognitive_bias",
     "oneLiner": "Don't just focus on successful outcomes, failures are equally informative.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A rounded sieve plate with holes, raised on short legs. On top of it rest only a few large spheres, THE ACCENT. Underneath, in shadow, lie many fallen near-black spheres that nobody sees. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -934,9 +934,9 @@
     "title": "Temptation Coupling",
     "type": "heuristic",
     "oneLiner": "Difficult tasks become easier when paired with something pleasurable.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 4,
+    "concept": "A heavy near-black rounded weight block joined by a short rounded link to a small glossy sphere, THE ACCENT, like a treat attached to a chore; the two rest side by side as one pair. Nothing else.",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -954,9 +954,9 @@
     "title": "Unit Bias",
     "type": "cognitive_bias",
     "oneLiner": "Users perceive single servings or portions as the natural and appropriate amount",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "Two rounded plates. One plate holds a single neat sphere, THE ACCENT, one complete portion. The other plate holds the same amount broken into many tiny near-black crumbs. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -964,9 +964,9 @@
     "title": "Variable Reward Principle",
     "type": "cognitive_bias",
     "oneLiner": "Unpredictable rewards spark stronger user motivation than consistent ones.",
-    "batch": null,
-    "concept": "",
-    "status": "todo",
+    "batch": 7,
+    "concept": "A rounded box with a lever on its side and a chute in front. Out of the chute has just dropped a single sphere, THE ACCENT, into a small tray; a few empty near-black capsules lie beside it. Nothing else.",
+    "status": "concept",
     "notes": ""
   },
   {
@@ -974,10 +974,10 @@
     "title": "Visual Anchors",
     "type": "ux_law",
     "oneLiner": "Use visual elements to guide user attention and enhance navigation.",
-    "batch": 3,
-    "concept": "A large near-black rounded page-like card covered with many low, flat near-black rows. In its top left corner sits one bold, raised rounded block, THE ACCENT, the point where the eye lands first. Nothing else.",
-    "status": "concept",
-    "notes": ""
+    "batch": 4,
+    "concept": "The background is the same slate near-black as the reference, not pure black. A large near-black rounded page-like card covered with many low, flat near-black rows. In its top left corner sits one bold, raised rounded block, THE ACCENT, the point where the eye lands first. Nothing else.",
+    "status": "approved",
+    "notes": "v1 background was pure black."
   },
   {
     "slug": "visual-hierarchy",
@@ -1004,10 +1004,10 @@
     "title": "Weber's Law",
     "type": "ux_law",
     "oneLiner": "Users find it easier to adapt to gradual changes rather than sudden, dramatic modifications in the interface.",
-    "batch": 3,
-    "concept": "A row of nine rounded bars that increase in height from left to right in tiny, equal, gradual steps, a smooth even staircase. The last and tallest bar on the right is THE ACCENT. Nothing else.",
-    "status": "concept",
-    "notes": ""
+    "batch": 4,
+    "concept": "A row of nine rounded bars that are almost the same height; each bar is only a hair taller than the one before it, so the change is barely noticeable, a nearly flat, very gently rising line. The last bar on the right is THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": "v1 steps too big, read like a growth chart."
   },
   {
     "slug": "zeigarnik-effect",
