@@ -20,3 +20,6 @@ build/
 *.tsbuildinfo
 next-env.d.ts
 .vercel
+
+# Law image generation work files (finals live in public/assets/laws)
+docs/law-images/candidates/

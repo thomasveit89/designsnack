@@ -1,4 +1,10 @@
+import Image from 'next/image'
 import { getArtData, type ArtShape } from '@/lib/generative-art'
+import { LAW_IMAGE_SLUGS } from '@/data/law-images'
+
+export function hasPrincipleImage(slug: string) {
+  return LAW_IMAGE_SLUGS.has(slug)
+}
 
 function renderShape(s: ArtShape, i: number) {
   if (s.t === 'circle') {
@@ -71,9 +77,28 @@ interface PrincipleArtProps {
   slug: string
   category: string
   className?: string
+  /** Passed to next/image when a rendered image exists for this slug. */
+  sizes?: string
+  priority?: boolean
 }
 
-export function PrincipleArt({ slug, category, className }: PrincipleArtProps) {
+export function PrincipleArt({ slug, category, className, sizes, priority }: PrincipleArtProps) {
+  if (LAW_IMAGE_SLUGS.has(slug)) {
+    return (
+      <div className={`relative bg-[#06080E] ${className ?? ''}`}>
+        <Image
+          src={`/assets/laws/${slug}.webp`}
+          alt=""
+          fill
+          sizes={sizes ?? '100vw'}
+          priority={priority}
+          unoptimized
+          className="object-cover"
+        />
+      </div>
+    )
+  }
+
   const data = getArtData(slug, category)
   return (
     <svg

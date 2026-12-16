@@ -1,0 +1,1022 @@
+[
+  {
+    "slug": "aesthetic-usability-effect",
+    "title": "Aesthetic-Usability Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Designs that are aesthetically pleasing are perceived as more usable by users.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "affect-heuristic",
+    "title": "Affect Heuristic",
+    "type": "cognitive_bias",
+    "oneLiner": "Emotional states strongly influence judgments and decision-making.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "aha-moment",
+    "title": "Aha! Moment",
+    "type": "ux_law",
+    "oneLiner": "The moment users comprehend and appreciate the core value of a product.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "anchoring-bias",
+    "title": "Anchoring Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "First impressions heavily influence all subsequent judgments",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "attentional-bias",
+    "title": "Attentional Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users naturally gravitate towards information that matches their current mindset.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "authority-bias",
+    "title": "Authority Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to trust and follow advice from perceived experts more than others.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "availability-heuristic",
+    "title": "Availability Heuristic",
+    "type": "cognitive_bias",
+    "oneLiner": "People judge likelihood by how easily examples come to mind",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "backfire-effect",
+    "title": "Backfire Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Contradictory information can reinforce existing beliefs instead of challenging them.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "barnum-forer-effect",
+    "title": "Barnum-Forer Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users often perceive generic information as uniquely applicable to them.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "cashless-effect",
+    "title": "Cashless Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Digital payments reduce the psychological discomfort linked to spending money.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "centre-stage-effect",
+    "title": "Centre-Stage Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users often prefer options placed in the middle of a set when choices seem equivalent",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "cheerleader-effect",
+    "title": "Cheerleader Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Individual items appear more attractive when displayed alongside similar items.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "choice-overload",
+    "title": "Choice Overload",
+    "type": "cognitive_bias",
+    "oneLiner": "Too many options can paralyze decision-making",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "chunking",
+    "title": "Chunking",
+    "type": "cognitive_bias",
+    "oneLiner": "Divide and conquer information overload by grouping related data into smaller, digestible chunks.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "cognitive-dissonance",
+    "title": "Cognitive Dissonance",
+    "type": "cognitive_bias",
+    "oneLiner": "Avoid conflicting beliefs or information to prevent mental discomfort for users.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "cognitive-load",
+    "title": "Cognitive Load",
+    "type": "ux_law",
+    "oneLiner": "Minimize mental effort to enhance user engagement and comprehension.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "commitment-and-consistency-principle",
+    "title": "Commitment and Consistency Principle",
+    "type": "cognitive_bias",
+    "oneLiner": "Users prefer to stay consistent with their previous actions and commitments.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "confirmation-bias",
+    "title": "Confirmation Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "People seek information that confirms their existing beliefs",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "consistency-standards",
+    "title": "Consistency & Standards",
+    "type": "heuristic",
+    "oneLiner": "Similar things should look and behave the same way",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "contrast-principle",
+    "title": "Contrast Principle",
+    "type": "ux_law",
+    "oneLiner": "Use high contrast to draw user attention and emphasize key elements.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "curiosity-gap",
+    "title": "Curiosity Gap",
+    "type": "cognitive_bias",
+    "oneLiner": "Leverage the user's innate desire to fill information gaps to drive engagement and exploration.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "curse-of-knowledge",
+    "title": "Curse of Knowledge",
+    "type": "cognitive_bias",
+    "oneLiner": "Avoid assuming users know as much about your product as you do.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "decision-fatigue",
+    "title": "Decision Fatigue",
+    "type": "cognitive_bias",
+    "oneLiner": "Too many choices exhaust mental energy and impair decision quality.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "decoy-effect",
+    "title": "Decoy Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Make your preferred choice more attractive by introducing an obviously inferior option.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "default-bias",
+    "title": "Default Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to stick with the default rather than make a change.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "delighters-principle",
+    "title": "Delighters Principle",
+    "type": "ux_law",
+    "oneLiner": "Exceed user expectations with unexpected positive experiences for memorable moments.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "discoverability",
+    "title": "Discoverability",
+    "type": "ux_law",
+    "oneLiner": "Design for users to swiftly find and access key features in your interface",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "dunning-kruger-effect",
+    "title": "Dunning-Kruger Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "People with low ability overestimate their competence",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "empathy-gap",
+    "title": "Empathy Gap",
+    "type": "cognitive_bias",
+    "oneLiner": "Don't underestimate the role of emotions in user decisions.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "endowment-effect",
+    "title": "Endowment Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users value what they own more than what they don't.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "error-prevention",
+    "title": "Error Prevention",
+    "type": "heuristic",
+    "oneLiner": "Prevent problems before they occur",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "expectations-bias",
+    "title": "Expectations Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users interpret and engage with designs based on their pre-existing beliefs and assumptions.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "external-trigger",
+    "title": "External Trigger",
+    "type": "ux_law",
+    "oneLiner": "Use environmental cues to prompt users towards specific actions.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "false-consensus-effect",
+    "title": "False Consensus Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to overestimate the number of people who share their opinions and preferences.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "familiarity-bias",
+    "title": "Familiarity Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users gravitate towards interfaces that mirror their past experiences.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "feedback-loop-principle",
+    "title": "Feedback Loop Principle",
+    "type": "ux_law",
+    "oneLiner": "Immediate system responses clarify user action outcomes",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "feedforward",
+    "title": "Feedforward",
+    "type": "ux_law",
+    "oneLiner": "Give users a preview of the outcome before they commit to an action.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "fittss-law",
+    "title": "Fitts's Law",
+    "type": "ux_law",
+    "oneLiner": "Larger, closer targets are faster to reach",
+    "batch": 0,
+    "concept": "A small pointer cursor in the lower left. Close to the cursor sits one large rounded button, THE ACCENT. Far away in the upper right corner sits one tiny near-black rounded button. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "flow-state",
+    "title": "Flow State",
+    "type": "ux_law",
+    "oneLiner": "Design for an immersive, engaging experience where users are fully absorbed in task completion.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "framing-principle",
+    "title": "Framing Principle",
+    "type": "cognitive_bias",
+    "oneLiner": "The way information is presented significantly affects how users perceive and interpret it.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "fresh-start-effect",
+    "title": "Fresh Start Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "New beginnings and temporal landmarks boost motivation for change.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "goal-gradient-effect",
+    "title": "Goal Gradient Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users are more motivated as they see progress towards a goal.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "halo-effect",
+    "title": "Halo Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "First impressions count, as they influence perception of subsequent unrelated features.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "hicks-law",
+    "title": "Hick's Law",
+    "type": "ux_law",
+    "oneLiner": "More options → slower decisions",
+    "batch": 1,
+    "concept": "On the left, one large rounded button, THE ACCENT, resting alone. On the right, a tight grid of exactly twenty small near-black rounded buttons (4 rows of 5). A small near-black pointer cursor sits between them. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "hindsight-bias",
+    "title": "Hindsight Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Avoid designing on the assumption that users knew the outcome all along",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "hyperbolic-discounting",
+    "title": "Hyperbolic Discounting",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to overvalue immediate benefits over larger future rewards.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "ikea-effect",
+    "title": "IKEA Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users value products more if they have contributed to their creation or customization.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "internal-trigger",
+    "title": "Internal Trigger",
+    "type": "cognitive_bias",
+    "oneLiner": "Leverage users' emotional states and memories to engage them with your product.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "investment-loops",
+    "title": "Investment Loops",
+    "type": "cognitive_bias",
+    "oneLiner": "Users who invest efforts into a product are more likely to return.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "jakobs-law",
+    "title": "Jakob's Law",
+    "type": "ux_law",
+    "oneLiner": "Users expect your site to work like other sites they know",
+    "batch": 1,
+    "concept": "Four identical near-black rounded app-window cards standing in a row, each with exactly the same simple layout: a top bar, a small circle at top left, a large block below. In front of them stands a fifth card with exactly the same layout, THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "labor-illusion",
+    "title": "Labor Illusion",
+    "type": "cognitive_bias",
+    "oneLiner": "Users perceive more value when they see the work put into a product or service.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "law-of-pr-gnanz",
+    "title": "Law of Prägnanz",
+    "type": "cognitive_bias",
+    "oneLiner": "Users simplify complex visuals to the most organized form possible",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "law-of-proximity",
+    "title": "Law of Proximity",
+    "type": "ux_law",
+    "oneLiner": "Objects close together are perceived as related",
+    "batch": 1,
+    "concept": "Exactly eighteen identical small rounded square tiles, all the same shape and size, arranged as three separate groups of six (each group 2 rows of 3) with wide empty gaps between the groups. All six tiles of the middle group are THE ACCENT; the other twelve are near-black. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "law-of-similarity",
+    "title": "Law of Similarity",
+    "type": "ux_law",
+    "oneLiner": "Design elements that share visual characteristics are perceived to be more related by users.",
+    "batch": 1,
+    "concept": "A perfectly evenly spaced grid of 5 columns and 4 rows. Every shape in the second and fourth columns is a smooth sphere in THE ACCENT color; every other shape is a near-black rounded cube. The spacing is identical everywhere, so only shape and color form the groups. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "law-of-the-instrument",
+    "title": "Law of the Instrument",
+    "type": "cognitive_bias",
+    "oneLiner": "Overuse of a familiar tool can stifle creative problem-solving.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "loss-aversion",
+    "title": "Loss Aversion",
+    "type": "cognitive_bias",
+    "oneLiner": "People fear losing something more than gaining equivalent value",
+    "batch": 0,
+    "concept": "A horizontal row of seven rounded near-black tiles forming a streak. The seventh tile at the right end, THE ACCENT, is cracked through the middle and splitting into two pieces, a small fragment falling away. The broken tile is the clear focal point. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "mental-model-principle",
+    "title": "Mental Model Principle",
+    "type": "cognitive_bias",
+    "oneLiner": "Users bring past experiences to new interfaces, influencing their expectations and interactions.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "method-of-loci",
+    "title": "Method of Loci",
+    "type": "cognitive_bias",
+    "oneLiner": "Improve user recall and learning retention by associating information with specific locations.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "millers-rule",
+    "title": "Miller's Rule",
+    "type": "ux_law",
+    "oneLiner": "People can only hold 7±2 items in working memory",
+    "batch": 1,
+    "concept": "A long rounded near-black tray with exactly seven slots, each holding one near-black rounded tile, completely full. An eighth tile, THE ACCENT, balances on the rim at the end of the full tray, tipping and about to fall off. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "negativity-bias",
+    "title": "Negativity Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to remember and give more weight to negative experiences.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "noble-edge-effect",
+    "title": "Noble Edge Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users are more attracted to brands that showcase social responsibility and ethical values.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "nudging-principle",
+    "title": "Nudging Principle",
+    "type": "heuristic",
+    "oneLiner": "Influencing user behavior subtly to guide decision-making.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "observer-expectancy-effect",
+    "title": "Observer-Expectancy Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Researcher's expectations can subconsciously shape participant behavior.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "occams-razor",
+    "title": "Occam's Razor",
+    "type": "heuristic",
+    "oneLiner": "The simplest solution is often the best.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "pareto-principle",
+    "title": "Pareto Principle",
+    "type": "ux_law",
+    "oneLiner": "80% of effects come from 20% of causes",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "peak-end-rule",
+    "title": "Peak-End Rule",
+    "type": "ux_law",
+    "oneLiner": "People judge experiences by their peak moment and how they end",
+    "batch": 1,
+    "concept": "A row of eleven rounded vertical bars of varying height, like a calm low skyline from left to right, mostly short and near-black. One bar slightly left of center is much taller than all others and the final bar on the far right is also tall; these two bars are THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "picture-superiority-effect",
+    "title": "Picture Superiority Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Images are processed faster and remembered better than text.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "planning-fallacy",
+    "title": "Planning Fallacy",
+    "type": "cognitive_bias",
+    "oneLiner": "People underestimate the time, resources, and effort needed to complete tasks.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "priming",
+    "title": "Priming",
+    "type": "cognitive_bias",
+    "oneLiner": "Priming leverages users' past experiences to influence their interaction with a design.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "principle-of-reciprocity",
+    "title": "Principle of Reciprocity",
+    "type": "cognitive_bias",
+    "oneLiner": "Users are more likely to return favors and respond positively to gifts or helpful gestures.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "progressive-disclosure",
+    "title": "Progressive Disclosure",
+    "type": "ux_law",
+    "oneLiner": "Reveal information as users need it, not all at once.",
+    "batch": 1,
+    "concept": "A vertical stack of four rounded horizontal panels like an accordion. Three panels are closed, flat near-black bars. One panel, the second from the top, is opened downward like a drawer, revealing three small tiles inside; that open panel and its tiles are THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "provide-exit-points",
+    "title": "Provide Exit Points",
+    "type": "ux_law",
+    "oneLiner": "Always give users a clear and easy way out",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "pseudo-set-framing",
+    "title": "Pseudo-Set Framing",
+    "type": "cognitive_bias",
+    "oneLiner": "Tasks in a collection seem more compelling and worth completing.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "reactance-principle",
+    "title": "Reactance Principle",
+    "type": "cognitive_bias",
+    "oneLiner": "Users resist when they feel their freedom of choice is threatened",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "recognition-over-recall",
+    "title": "Recognition over Recall",
+    "type": "heuristic",
+    "oneLiner": "It's easier to recognize things than to remember them",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "scarcity-principle",
+    "title": "Scarcity Principle",
+    "type": "cognitive_bias",
+    "oneLiner": "Users value and desire items more when they are perceived as rare or limited.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "selective-attention",
+    "title": "Selective Attention",
+    "type": "cognitive_bias",
+    "oneLiner": "Users naturally filter information, focusing only on elements relevant to their current goals.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "self-initiated-triggers-principle",
+    "title": "Self-Initiated Triggers Principle",
+    "type": "ux_law",
+    "oneLiner": "Empower users with self-controlled prompts, not system-generated ones.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "self-serving-bias",
+    "title": "Self-serving Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to credit their successes to their abilities and blame their failures on external factors.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "sensory-adaptation",
+    "title": "Sensory Adaptation",
+    "type": "cognitive_bias",
+    "oneLiner": "People's perception adjusts to constant, unchanging stimuli over time.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "sensory-appeal",
+    "title": "Sensory Appeal",
+    "type": "ux_law",
+    "oneLiner": "Engage multiple senses to forge stronger emotional connections with users.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "serial-position-effect",
+    "title": "Serial Position Effect",
+    "type": "ux_law",
+    "oneLiner": "Users remember first and last items best",
+    "batch": 1,
+    "concept": "A horizontal row of nine rounded tiles. The first tile on the left and the last tile on the right are THE ACCENT, raised slightly higher and catching the light. The seven tiles in between are near-black, slightly sunken and fading into shadow toward the middle. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "shaping",
+    "title": "Shaping",
+    "type": "ux_law",
+    "oneLiner": "Guide users towards desired actions through progressive reinforcement.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "signifiers",
+    "title": "Signifiers",
+    "type": "ux_law",
+    "oneLiner": "Guide users with visual or textual cues to interact with interface elements effectively.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "skeuomorphism",
+    "title": "Skeuomorphism",
+    "type": "ux_law",
+    "oneLiner": "Mimicking real-world objects in digital interfaces enhances user understanding",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "social-desirability-bias",
+    "title": "Social Desirability Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users may alter their responses to present themselves in a more favorable light.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "social-proof",
+    "title": "Social Proof",
+    "type": "cognitive_bias",
+    "oneLiner": "Users often rely on the decisions and behaviors of others to inform their own actions.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "spacing-effect",
+    "title": "Spacing Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Spread learning and practice sessions over time for better retention and understanding.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "spark-effect",
+    "title": "Spark Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users tend to complete tasks more swiftly when perceived effort is minimal.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "spotlight-effect",
+    "title": "Spotlight Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Users often believe they are under more scrutiny than they actually are.",
+    "batch": 0,
+    "concept": "About thirty identical small near-black pawn-like figures standing in a loose crowd, none looking at the center. In the middle stands one identical figure, THE ACCENT, under a soft circular pool of light on the floor. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "storytelling-effect",
+    "title": "Storytelling Effect",
+    "type": "cognitive_bias",
+    "oneLiner": "Narratives make information more engaging and memorable than standalone facts.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "sunk-cost-fallacy",
+    "title": "Sunk Cost Fallacy",
+    "type": "cognitive_bias",
+    "oneLiner": "People continue bad decisions because they've already invested",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "survivorship-bias",
+    "title": "Survivorship Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Don't just focus on successful outcomes, failures are equally informative.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "temptation-coupling",
+    "title": "Temptation Coupling",
+    "type": "heuristic",
+    "oneLiner": "Difficult tasks become easier when paired with something pleasurable.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "teslers-law",
+    "title": "Tesler's Law",
+    "type": "ux_law",
+    "oneLiner": "Complexity can't be eliminated, only relocated within the system.",
+    "batch": 1,
+    "concept": "A large rounded near-black box with a single simple round button on its front face. One corner of the box is cut away like a cross-section, revealing a dense intricate mechanism of small interlocking gears and blocks inside, THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "unit-bias",
+    "title": "Unit Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "Users perceive single servings or portions as the natural and appropriate amount",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "variable-reward-principle",
+    "title": "Variable Reward Principle",
+    "type": "cognitive_bias",
+    "oneLiner": "Unpredictable rewards spark stronger user motivation than consistent ones.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "visual-anchors",
+    "title": "Visual Anchors",
+    "type": "ux_law",
+    "oneLiner": "Use visual elements to guide user attention and enhance navigation.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "visual-hierarchy",
+    "title": "Visual Hierarchy",
+    "type": "ux_law",
+    "oneLiner": "Design in a way that guides the eye, communicating the order and importance of information.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "von-restorff-effect",
+    "title": "Von Restorff Effect",
+    "type": "ux_law",
+    "oneLiner": "Different things stand out and are remembered better",
+    "batch": 1,
+    "concept": "A neat, evenly spaced grid of 6 columns and 4 rows of identical near-black rounded cubes. Exactly one position in the grid holds a smooth sphere instead, THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "webers-law",
+    "title": "Weber's Law",
+    "type": "ux_law",
+    "oneLiner": "Users find it easier to adapt to gradual changes rather than sudden, dramatic modifications in the interface.",
+    "batch": null,
+    "concept": "",
+    "status": "todo",
+    "notes": ""
+  },
+  {
+    "slug": "zeigarnik-effect",
+    "title": "Zeigarnik Effect",
+    "type": "ux_law",
+    "oneLiner": "People remember interrupted tasks better than completed ones",
+    "batch": 0,
+    "concept": "A square tray holding a 3 by 3 grid of rounded near-black tiles; eight slots are filled, the center slot is empty and visibly hollow. The missing tile, THE ACCENT, lies just beside the tray, not yet placed. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  }
+]

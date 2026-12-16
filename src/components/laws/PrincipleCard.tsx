@@ -26,6 +26,7 @@ export function PrincipleCard({ principle }: { principle: PrincipleWithSlug }) {
           slug={principle.slug}
           category={principle.category}
           className="w-full h-full"
+          sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
         />
       </div>
 

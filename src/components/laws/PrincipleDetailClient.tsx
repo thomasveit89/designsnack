@@ -7,7 +7,7 @@ import {
   type PrincipleWithSlug,
   type PrincipleType,
 } from '@/lib/principles-types'
-import { PrincipleArt } from './PrincipleArt'
+import { PrincipleArt, hasPrincipleImage } from './PrincipleArt'
 import { PrincipleCard } from './PrincipleCard'
 
 const ease = [0.22, 1, 0.36, 1] as const
@@ -90,11 +90,16 @@ export function PrincipleDetailClient({
         </motion.p>
 
         {/* Generative art */}
-        <motion.div {...fadeUp(0.22)} className="w-full rounded-[16px] overflow-hidden">
+        <motion.div
+          {...fadeUp(0.22)}
+          className={`w-full rounded-[16px] overflow-hidden ${hasPrincipleImage(principle.slug) ? 'max-w-[960px]' : ''}`}
+        >
           <PrincipleArt
             slug={principle.slug}
             category={principle.category}
-            className="w-full aspect-[16/4]"
+            className={`w-full ${hasPrincipleImage(principle.slug) ? 'aspect-[3/2]' : 'aspect-[16/4]'}`}
+            sizes="(min-width: 1024px) 960px, 100vw"
+            priority
           />
         </motion.div>
       </section>
