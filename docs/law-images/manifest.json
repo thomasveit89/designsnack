@@ -6,7 +6,7 @@
     "oneLiner": "Designs that are aesthetically pleasing are perceived as more usable by users.",
     "batch": 7,
     "concept": "Two rounded control panels side by side with the same three buttons each. The left panel is near-black, crude and rough: a lumpy uneven surface and crooked, misaligned buttons of different sizes. The right panel, THE ACCENT, is perfectly smooth and precise, with evenly aligned buttons and a soft sheen. Both panels on the same slate background. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": "v1 only differed by color."
   },
   {
@@ -74,10 +74,10 @@
     "title": "Backfire Effect",
     "type": "cognitive_bias",
     "oneLiner": "Contradictory information can reinforce existing beliefs instead of challenging them.",
-    "batch": 7,
-    "concept": "A near-black rounded block bounces off a mid-sized sphere, THE ACCENT, flying back the way it came along a curved rebound trail; the sphere stays untouched. Both objects fully in frame and centered, with generous space around them. Nothing else.",
+    "batch": 8,
+    "concept": "A small pawn-like figure, THE ACCENT, stands in the center. Several near-black blocks have been thrown at it from the left, but instead of knocking it over they have landed around it and stacked up into a low protective wall that now surrounds it. All objects fully in frame, centered, generous space around. Nothing else.",
     "status": "concept",
-    "notes": "v1 sphere filled half the frame, concept did not read."
+    "notes": "v1/v2 did not read (sphere too big; no rebound)."
   },
   {
     "slug": "barnum-forer-effect",
@@ -126,7 +126,7 @@
     "oneLiner": "Too many options can paralyze decision-making",
     "batch": 7,
     "concept": "A small pointer cursor, THE ACCENT, stands frozen in the foreground, facing a vast field of hundreds of tiny identical near-black rounded tiles stretching away into the distance. No large objects in the foreground. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": "v1 had a big tile in the foreground."
   },
   {
@@ -336,7 +336,7 @@
     "oneLiner": "Users tend to overestimate the number of people who share their opinions and preferences.",
     "batch": 7,
     "concept": "One small pawn-like figure stands in front of a large rounded mirror panel. In the mirror it sees a whole crowd of identical copies of itself. The figure and all its reflected copies are THE ACCENT. No other figures. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": "v1 too busy, key figure tiny."
   },
   {
@@ -406,7 +406,7 @@
     "oneLiner": "New beginnings and temporal landmarks boost motivation for change.",
     "batch": 7,
     "concept": "A thick stack of rounded near-black calendar sheets, the top ones worn and scratched. The top sheet is being peeled away, revealing a perfectly clean, smooth fresh sheet beneath, THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": "v1 read like von-restorff (odd tile in a grid)."
   },
   {
@@ -666,7 +666,7 @@
     "oneLiner": "Images are processed faster and remembered better than text.",
     "batch": 7,
     "concept": "Two rounded cards side by side. The left card is near-black and covered with many thin flat text-like lines. The right card, THE ACCENT, shows a single raised simple picture: a mountain shape with a sun disc. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -676,7 +676,7 @@
     "oneLiner": "People underestimate the time, resources, and effort needed to complete tasks.",
     "batch": 7,
     "concept": "Two small posts, start and finish. Above, a short straight near-black bar connects them: the plan. Below, the real path, THE ACCENT, is a much longer track winding and looping between the same two posts. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -686,7 +686,7 @@
     "oneLiner": "Priming leverages users' past experiences to influence their interaction with a design.",
     "batch": 7,
     "concept": "Three small spheres, THE ACCENT, in a line lead toward one ambiguous rounded object that could be a cube or a sphere; it also catches the same steel blue-grey tint. Everything else near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -696,7 +696,7 @@
     "oneLiner": "Users are more likely to return favors and respond positively to gifts or helpful gestures.",
     "batch": 7,
     "concept": "Two pawn-like figures face each other, each holding out a small sphere to the other; both small spheres are THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -726,7 +726,7 @@
     "oneLiner": "Tasks in a collection seem more compelling and worth completing.",
     "batch": 7,
     "concept": "A neat rounded display stand with five round medallion slots. Four hold raised near-black medallions; the fifth slot is an empty glowing outline, THE ACCENT, waiting to be filled. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -736,7 +736,7 @@
     "oneLiner": "Users resist when they feel their freedom of choice is threatened",
     "batch": 7,
     "concept": "A pawn-like figure, THE ACCENT, pushes back hard against two rounded near-black walls closing in on it from both sides. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -756,7 +756,7 @@
     "oneLiner": "Users value and desire items more when they are perceived as rare or limited.",
     "batch": 7,
     "concept": "A long rounded near-black shelf with many empty round slots. Only one last sphere, THE ACCENT, remains in a single slot. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -766,7 +766,7 @@
     "oneLiner": "Users naturally filter information, focusing only on elements relevant to their current goals.",
     "batch": 7,
     "concept": "A busy surface covered with many scattered near-black shapes, all softly out of focus. Only one rounded button, THE ACCENT, is sharp and in focus, with a small near-black pointer cursor beside it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -786,7 +786,7 @@
     "oneLiner": "Users tend to credit their successes to their abilities and blame their failures on external factors.",
     "batch": 7,
     "concept": "A pawn-like figure, THE ACCENT, stands proudly next to a tall neat stack of blocks it built, while behind it a toppled near-black stack lies scattered and the figure turns away from it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -796,7 +796,7 @@
     "oneLiner": "People's perception adjusts to constant, unchanging stimuli over time.",
     "batch": 7,
     "concept": "A row of seven identical rounded tiles. The first tile on the left, THE ACCENT, is bright steel; each following tile fades a bit more until the last ones are fully near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -856,7 +856,7 @@
     "oneLiner": "Users may alter their responses to present themselves in a more favorable light.",
     "batch": 7,
     "concept": "A pawn-like figure holds a smooth, idealized rounded mask, THE ACCENT, in front of its face while standing in front of a small rounded camera-like device. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -866,7 +866,7 @@
     "oneLiner": "Users often rely on the decisions and behaviors of others to inform their own actions.",
     "batch": 7,
     "concept": "Two identical rounded doors standing side by side. A long queue of small near-black pawn-like figures lines up in front of the left door, THE ACCENT. The right door has nobody in front of it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -876,7 +876,7 @@
     "oneLiner": "Spread learning and practice sessions over time for better retention and understanding.",
     "batch": 7,
     "concept": "On the left, many blocks piled hastily at once into a collapsed, messy near-black heap. On the right, five blocks placed at even intervals along a long rail, each standing firm; those five are THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -886,7 +886,7 @@
     "oneLiner": "Users tend to complete tasks more swiftly when perceived effort is minimal.",
     "batch": 7,
     "concept": "A large, heavy near-black block like a big task. In front of it sits one tiny rounded step, THE ACCENT, that makes it easy to begin, and a small near-black pointer cursor taps that step. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -906,7 +906,7 @@
     "oneLiner": "Narratives make information more engaging and memorable than standalone facts.",
     "batch": 7,
     "concept": "Five rounded tiles laid out along a gently curving path like panels of a story. Each tile carries a raised simple shape that grows step by step from a dot into a full sphere; the last tile, THE ACCENT, holds the full sphere. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -916,7 +916,7 @@
     "oneLiner": "People continue bad decisions because they've already invested",
     "batch": 7,
     "concept": "A deep rounded pit in the floor, already half filled with many near-black blocks. A pawn-like figure, THE ACCENT, stands at the edge, still pushing one more block in. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -926,7 +926,7 @@
     "oneLiner": "Don't just focus on successful outcomes, failures are equally informative.",
     "batch": 7,
     "concept": "A rounded sieve plate with holes, raised on short legs. On top of it rest only a few large spheres, THE ACCENT. Underneath, in shadow, lie many fallen near-black spheres that nobody sees. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -956,7 +956,7 @@
     "oneLiner": "Users perceive single servings or portions as the natural and appropriate amount",
     "batch": 7,
     "concept": "Two rounded plates. One plate holds a single neat sphere, THE ACCENT, one complete portion. The other plate holds the same amount broken into many tiny near-black crumbs. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -966,7 +966,7 @@
     "oneLiner": "Unpredictable rewards spark stronger user motivation than consistent ones.",
     "batch": 7,
     "concept": "A rounded box with a lever on its side and a chute in front. Out of the chute has just dropped a single sphere, THE ACCENT, into a small tray; a few empty near-black capsules lie beside it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
