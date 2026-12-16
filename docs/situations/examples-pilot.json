@@ -27,12 +27,6 @@
           "guidance": "Hick's Law is about unfamiliar, equally likely options. A long but predictable list is fine when you add type-ahead search and preselect the likely country. Don't split it into steps just to shorten it.",
           "basis": "practice",
           "note": "Nuance: the law describes reaction time for equally likely choices; ordered, familiar lists scan much faster."
-        },
-        {
-          "situation": "presenting",
-          "scenario": "A stakeholder asks why the settings page shows only the essentials.",
-          "guidance": "Every extra option adds decision time for everyone, including the 90% who never need it. Point to Hick's Law and show where the advanced options still live.",
-          "basis": "practice"
         }
       ]
     },
@@ -69,15 +63,13 @@
           "situation": "experiments",
           "scenario": "You A/B test a redesigned page against the current one.",
           "guidance": "The more polished variant can win on looks alone, hiding whether the actual change helped. Keep visual polish equal across variants, or test the functional change in isolation.",
-          "basis": "practice",
-          "author": "tommy"
+          "basis": "practice"
         },
         {
           "situation": "presenting",
           "scenario": "You show an early, unpolished prototype to stakeholders.",
           "guidance": "People judge usability by polish, so a rough prototype can be dismissed and a slick one approved too early. Say what kind of feedback you need, and match the fidelity to it.",
-          "basis": "practice",
-          "author": "tommy"
+          "basis": "practice"
         },
         {
           "situation": "research",
@@ -257,5 +249,7 @@
         }
       ]
     }
-  ]
+  ],
+  "voice": "One voice: no per-example attribution.",
+  "perPrinciple": 3
 }

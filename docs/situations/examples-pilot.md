@@ -25,10 +25,6 @@ A form asks people to pick their country from a list of 195.
 → Hick's Law is about unfamiliar, equally likely options. A long but predictable list is fine when you add type-ahead search and preselect the likely country. Don't split it into steps just to shorten it.  
 <sub>practice · Nuance: the law describes reaction time for equally likely choices; ordered, familiar lists scan much faster.</sub>
 
-**Design reviews and presenting to stakeholders**  
-A stakeholder asks why the settings page shows only the essentials.  
-→ Every extra option adds decision time for everyone, including the 90% who never need it. Point to Hick's Law and show where the advanced options still live.  
-<sub>practice</sub>
 
 > **Your experience:** 
 
@@ -57,12 +53,12 @@ Your desktop app puts frequent tools in small icons scattered around the canvas.
 
 ## Aesthetic-Usability Effect
 
-**A/B tests, analytics and metrics** · *from you*  
+**A/B tests, analytics and metrics**  
 You A/B test a redesigned page against the current one.  
 → The more polished variant can win on looks alone, hiding whether the actual change helped. Keep visual polish equal across variants, or test the functional change in isolation.  
 <sub>practice</sub>
 
-**Design reviews and presenting to stakeholders** · *from you*  
+**Design reviews and presenting to stakeholders**  
 You show an early, unpolished prototype to stakeholders.  
 → People judge usability by polish, so a rough prototype can be dismissed and a slick one approved too early. Say what kind of feedback you need, and match the fidelity to it.  
 <sub>practice</sub>
@@ -225,5 +221,5 @@ A sign-up form has fields that only apply to some people, like company details.
 
 ## Stats
 
-- **Examples:** 31 (21 practice, 10 research)
+- **Examples:** 30 (20 practice, 10 research)
 - **Situations used:** 17 of 25. Design reviews and presenting to stakeholders 5 · Pricing and plans 3 · User research and usability testing 3 · Forms and data entry 2 · Checkout and payments 2 · Planning, estimation and prioritization 2 · Redesigns and changing existing products 2 · Content, copy and messaging 2 · Onboarding and first use 2 · Navigation and information architecture 1 · Errors, warnings and destructive actions 1 · Complex tools and dense information 1 · A/B tests, analytics and metrics 1 · Cancellation, downgrades and offboarding 1 · Landing pages and marketing 1 · Product listings and comparisons 1 · Settings and personalization 1
