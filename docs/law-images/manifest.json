@@ -4,10 +4,10 @@
     "title": "Aesthetic-Usability Effect",
     "type": "cognitive_bias",
     "oneLiner": "Designs that are aesthetically pleasing are perceived as more usable by users.",
-    "batch": 5,
-    "concept": "Two rounded control panels side by side, each with the same three buttons. The left panel is crude, lumpy and uneven, near-black. The right panel, THE ACCENT, is the same layout but beautifully smooth, precise and refined. Nothing else.",
+    "batch": 7,
+    "concept": "Two rounded control panels side by side with the same three buttons each. The left panel is near-black, crude and rough: a lumpy uneven surface and crooked, misaligned buttons of different sizes. The right panel, THE ACCENT, is perfectly smooth and precise, with evenly aligned buttons and a soft sheen. Both panels on the same slate background. Nothing else.",
     "status": "concept",
-    "notes": ""
+    "notes": "v1 only differed by color."
   },
   {
     "slug": "affect-heuristic",
@@ -16,7 +16,7 @@
     "oneLiner": "Emotional states strongly influence judgments and decision-making.",
     "batch": 5,
     "concept": "Two identical rounded buttons side by side. The left one sits in cold shadow under a small near-black storm-cloud shape. Above the right one floats a small softly glowing disc like a sun, which bathes it in light; the disc and the right button are THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -46,7 +46,7 @@
     "oneLiner": "Users naturally gravitate towards information that matches their current mindset.",
     "batch": 5,
     "concept": "A small near-black pawn-like figure holds a sphere in front of it and looks over a field of mixed scattered shapes: cubes, cones, rings and spheres. The sphere it holds and every sphere in the field are THE ACCENT; all other shapes stay near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -56,7 +56,7 @@
     "oneLiner": "Users tend to trust and follow advice from perceived experts more than others.",
     "batch": 5,
     "concept": "A crowd of small near-black pawn-like figures all face one taller figure standing on a rounded podium, THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -66,7 +66,7 @@
     "oneLiner": "People judge likelihood by how easily examples come to mind",
     "batch": 5,
     "concept": "A large near-black rounded cabinet with many identical closed drawers. One drawer at the front, THE ACCENT, already stands open and within easy reach, and a small near-black pointer cursor reaches into it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -74,10 +74,10 @@
     "title": "Backfire Effect",
     "type": "cognitive_bias",
     "oneLiner": "Contradictory information can reinforce existing beliefs instead of challenging them.",
-    "batch": 5,
-    "concept": "A near-black rounded block is pushed hard against a soft rounded wall, THE ACCENT; instead of breaking, the wall bulges back toward the block and grows thicker exactly where it is pushed. Nothing else.",
+    "batch": 7,
+    "concept": "A near-black rounded block bounces off a mid-sized sphere, THE ACCENT, flying back the way it came along a curved rebound trail; the sphere stays untouched. Both objects fully in frame and centered, with generous space around them. Nothing else.",
     "status": "concept",
-    "notes": ""
+    "notes": "v1 sphere filled half the frame, concept did not read."
   },
   {
     "slug": "barnum-forer-effect",
@@ -86,7 +86,7 @@
     "oneLiner": "Users often perceive generic information as uniquely applicable to them.",
     "batch": 5,
     "concept": "A row of five very different near-black pawn-like figures, tall, short, round and thin, each wearing exactly the same small rounded badge on its chest; the five badges are THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -96,7 +96,7 @@
     "oneLiner": "Digital payments reduce the psychological discomfort linked to spending money.",
     "batch": 5,
     "concept": "On the left, a tall heavy stack of near-black rounded coins pressing down on the surface. On the right, a single thin rounded card, THE ACCENT, floating weightlessly above the surface. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -106,7 +106,7 @@
     "oneLiner": "Users often prefer options placed in the middle of a set when choices seem equivalent",
     "batch": 5,
     "concept": "Five identical rounded tiles in a row. The middle tile, THE ACCENT, is slightly lifted, the one that gets picked. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -116,7 +116,7 @@
     "oneLiner": "Individual items appear more attractive when displayed alongside similar items.",
     "batch": 5,
     "concept": "On the left, one lone near-black pawn-like figure standing by itself. On the right, a tight group of five identical figures standing together, softly lit; the group of five is THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -136,7 +136,7 @@
     "oneLiner": "Divide and conquer information overload by grouping related data into smaller, digestible chunks.",
     "batch": 5,
     "concept": "On the left, sixteen small near-black beads in one long unbroken line. On the right, the same sixteen beads sorted into four small rounded trays of four beads each; the four trays are THE ACCENT. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -146,7 +146,7 @@
     "oneLiner": "Avoid conflicting beliefs or information to prevent mental discomfort for users.",
     "batch": 5,
     "concept": "A square rounded peg, THE ACCENT, pressed down onto a near-black block that has only a round hole; the two shapes clearly do not fit and the peg is stuck halfway. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -166,7 +166,7 @@
     "oneLiner": "Users prefer to stay consistent with their previous actions and commitments.",
     "batch": 5,
     "concept": "A row of six rounded domino-like tiles growing from tiny to large. The tiny first tile, THE ACCENT, has tipped over into the second, and the rest are about to follow. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -176,7 +176,7 @@
     "oneLiner": "People seek information that confirms their existing beliefs",
     "batch": 5,
     "concept": "A large rounded magnifying lens hovers over a mixed field of near-black cubes and spheres. Only the spheres seen through the lens are THE ACCENT; everything outside the lens and every cube stays near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -206,7 +206,7 @@
     "oneLiner": "Leverage the user's innate desire to fill information gaps to drive engagement and exploration.",
     "batch": 5,
     "concept": "A near-black rounded box with its lid lifted just a crack. A thin line of soft steel blue light, THE ACCENT, leaks out through the narrow gap. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -216,7 +216,7 @@
     "oneLiner": "Avoid assuming users know as much about your product as you do.",
     "batch": 5,
     "concept": "A tall rounded platform with one figure standing on top, THE ACCENT. Below, a small near-black figure faces the platform's sheer smooth wall, with no steps or ladder to climb up. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -226,7 +226,7 @@
     "oneLiner": "Too many choices exhaust mental energy and impair decision quality.",
     "batch": 5,
     "concept": "A long path in the floor that splits into forks again and again, branching into many directions. At the end of the many forks a small pawn-like figure, THE ACCENT, slumps tiredly. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -236,7 +236,7 @@
     "oneLiner": "Make your preferred choice more attractive by introducing an obviously inferior option.",
     "batch": 5,
     "concept": "Three rounded cups in a row: a small near-black cup on the left, a large cup on the right, THE ACCENT, and in the middle an almost-as-large near-black cup that is visibly dented and cracked, which makes the large cup look like the clear choice. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -246,7 +246,7 @@
     "oneLiner": "Users tend to stick with the default rather than make a change.",
     "batch": 5,
     "concept": "A row of three rounded toggle switches. The first switch, THE ACCENT, is already switched on; the other two are off and near-black. No cursor anywhere. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -276,7 +276,7 @@
     "oneLiner": "People with low ability overestimate their competence",
     "batch": 5,
     "concept": "A small pawn-like figure, THE ACCENT, casts a huge, tall shadow on the wall behind it. Next to it, a larger near-black figure casts only a small, modest shadow. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -286,7 +286,7 @@
     "oneLiner": "Don't underestimate the role of emotions in user decisions.",
     "batch": 5,
     "concept": "Two pawn-like figures face each other across a wide gap in the floor. The left figure, THE ACCENT, stands in warm soft light; the right figure stands in cold shadow. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
