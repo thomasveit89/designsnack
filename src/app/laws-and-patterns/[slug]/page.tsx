@@ -36,7 +36,8 @@ export async function generateMetadata({
       title,
       description,
       url: `https://designsnack.ch/laws-and-patterns/${slug}`,
-      images: [{ url: `/api/og/laws/${slug}`, width: 1200, height: 630 }],
+      // ?v= bumps the URL so WhatsApp, LinkedIn & co. fetch the new design instead of a cached one.
+      images: [{ url: `/api/og/laws/${slug}?v=2`, width: 1200, height: 630, alt: principle.title }],
     },
     alternates: {
       canonical: `https://designsnack.ch/laws-and-patterns/${slug}`,

@@ -1,6 +1,6 @@
 // Converts approved law images to webp and writes the slug list PrincipleArt reads.
 // Usage: node scripts/publish-law-images.mjs [--preview]   (--preview also publishes status "generated")
-import { readFileSync, writeFileSync, existsSync, readdirSync, rmSync } from 'node:fs'
+import { readFileSync, writeFileSync, existsSync, readdirSync, rmSync, mkdirSync, statSync } from 'node:fs'
 import sharp from 'sharp'
 
 const preview = process.argv.includes('--preview')
@@ -24,6 +24,19 @@ for (const e of manifest) {
 
 for (const f of readdirSync('public/assets/laws')) {
   if (!slugs.includes(f.replace(/\.webp$/, ''))) rmSync(`public/assets/laws/${f}`)
+}
+
+// Share previews (WhatsApp, LinkedIn, …): the OG renderer can't read webp, so keep a JPG per image.
+mkdirSync('public/assets/laws-og', { recursive: true })
+for (const slug of slugs) {
+  const src = `public/assets/laws/${slug}.webp`
+  const out = `public/assets/laws-og/${slug}.jpg`
+  if (!existsSync(out) || statSync(src).mtimeMs > statSync(out).mtimeMs) {
+    await sharp(src).resize(1200).jpeg({ quality: 88, mozjpeg: true }).toFile(out)
+  }
+}
+for (const f of readdirSync('public/assets/laws-og')) {
+  if (!slugs.includes(f.replace(/\.jpg$/, ''))) rmSync(`public/assets/laws-og/${f}`)
 }
 
 slugs.sort()
