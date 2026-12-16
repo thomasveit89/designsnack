@@ -7,6 +7,7 @@ export const LAW_IMAGE_SLUGS: ReadonlySet<string> = new Set([
   'attentional-bias',
   'authority-bias',
   'availability-heuristic',
+  'backfire-effect',
   'barnum-forer-effect',
   'cashless-effect',
   'centre-stage-effect',
