@@ -220,25 +220,35 @@ export function PrincipleDetailClient({
           )
         )}
 
-        {/* Tags */}
-        {principle.tags.length > 0 && (
-          <motion.section {...fadeInView} className="mb-12 md:mb-16">
-            <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
-              Related topics
-            </h2>
-            <div className="flex flex-wrap gap-2">
-              {principle.tags.map((tag, i) => (
-                <Link
-                  key={i}
-                  href={`/laws-and-patterns?tag=${encodeURIComponent(tag)}`}
-                  className="px-3 py-1.5 rounded-full border border-white/8 bg-white/[0.03] text-white/40 text-[15px] font-medium tracking-[0.04em] hover:border-white/20 hover:text-white/70 transition-colors"
-                >
-                  {tag}
-                </Link>
-              ))}
-            </div>
-          </motion.section>
-        )}
+        {/* Situations (from the examples), linking into the filtered library. Tags are the fallback. */}
+        {(() => {
+          const situations = [...new Map(examples.map((e) => [e.situation.id, e.situation])).values()]
+          const links = situations.length
+            ? situations.map((s) => ({ key: s.id, label: s.label, href: `/laws-and-patterns?situation=${s.id}` }))
+            : principle.tags.map((t) => ({ key: t, label: t, href: `/laws-and-patterns?tag=${encodeURIComponent(t)}` }))
+          if (!links.length) return null
+          return (
+            <motion.section {...fadeInView} className="mb-12 md:mb-16">
+              <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
+                {situations.length ? 'More for these situations' : 'Related topics'}
+              </h2>
+              <div className="flex flex-wrap gap-2">
+                {links.map((l) => (
+                  <Link
+                    key={l.key}
+                    href={l.href}
+                    className="group inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/[0.03] text-white/60 text-[15px] font-medium hover:border-white/25 hover:text-white transition-colors"
+                  >
+                    {l.label}
+                    <span aria-hidden="true" className="text-white/30 transition-transform group-hover:translate-x-0.5 group-hover:text-white/70">
+                      →
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </motion.section>
+          )
+        })()}
 
         {/* Similar principles */}
         {similarPrinciples.length > 0 && (
