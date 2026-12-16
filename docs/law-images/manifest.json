@@ -296,7 +296,7 @@
     "oneLiner": "Users value what they own more than what they don't.",
     "batch": 6,
     "concept": "Two identical rounded mugs. One stands on a small pedestal under a clear glass dome, treasured, THE ACCENT. The other lies plainly on the floor, near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -316,7 +316,7 @@
     "oneLiner": "Users interpret and engage with designs based on their pre-existing beliefs and assumptions.",
     "batch": 6,
     "concept": "A small pawn-like figure looks through a rounded frame, THE ACCENT. Inside the frame, the blocks behind it appear neatly arranged in a perfect grid; outside the frame, the same near-black blocks lie in a random mess. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -334,10 +334,10 @@
     "title": "False Consensus Effect",
     "type": "cognitive_bias",
     "oneLiner": "Users tend to overestimate the number of people who share their opinions and preferences.",
-    "batch": 6,
-    "concept": "One figure, THE ACCENT, stands in front of a tall rounded mirror-like panel that reflects it many times as a crowd of identical copies. Beside the mirror stand the real people: a few small near-black figures of very different shapes. Nothing else.",
+    "batch": 7,
+    "concept": "One small pawn-like figure stands in front of a large rounded mirror panel. In the mirror it sees a whole crowd of identical copies of itself. The figure and all its reflected copies are THE ACCENT. No other figures. Nothing else.",
     "status": "concept",
-    "notes": ""
+    "notes": "v1 too busy, key figure tiny."
   },
   {
     "slug": "familiarity-bias",
@@ -346,7 +346,7 @@
     "oneLiner": "Users gravitate towards interfaces that mirror their past experiences.",
     "batch": 6,
     "concept": "A cluster of unusual, strangely shaped near-black objects. Among them stands one ordinary, classic rounded mug, THE ACCENT, and a small near-black pointer cursor picks it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -396,7 +396,7 @@
     "oneLiner": "The way information is presented significantly affects how users perceive and interpret it.",
     "batch": 6,
     "concept": "Two identical near-black spheres. The left sphere sits in a thin, cheap, chipped frame. The right sphere sits in a thick, elegant raised frame, THE ACCENT. Same object, different presentation. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -404,10 +404,10 @@
     "title": "Fresh Start Effect",
     "type": "cognitive_bias",
     "oneLiner": "New beginnings and temporal landmarks boost motivation for change.",
-    "batch": 6,
-    "concept": "A grid of rounded calendar-like tiles, all near-black with small worn marks. At the start of a new row, one clean blank tile, THE ACCENT, softly lit. Nothing else.",
+    "batch": 7,
+    "concept": "A thick stack of rounded near-black calendar sheets, the top ones worn and scratched. The top sheet is being peeled away, revealing a perfectly clean, smooth fresh sheet beneath, THE ACCENT. Nothing else.",
     "status": "concept",
-    "notes": ""
+    "notes": "v1 read like von-restorff (odd tile in a grid)."
   },
   {
     "slug": "goal-gradient-effect",
@@ -416,7 +416,7 @@
     "oneLiner": "Users are more motivated as they see progress towards a goal.",
     "batch": 6,
     "concept": "A long rounded track ending in a finish notch. A sphere, THE ACCENT, near the end of the track speeds up with a slight motion blur as it approaches the finish. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -426,7 +426,7 @@
     "oneLiner": "First impressions count, as they influence perception of subsequent unrelated features.",
     "batch": 6,
     "concept": "A row of identical plain near-black cubes. Above one of them hovers a soft glowing ring like a halo, THE ACCENT, which makes that cube look special. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -446,7 +446,7 @@
     "oneLiner": "Avoid designing on the assumption that users knew the outcome all along",
     "batch": 6,
     "concept": "A completed rounded tile puzzle panel with a pawn-like figure, THE ACCENT, standing proudly beside it. Behind the figure, many discarded wrong near-black pieces lie scattered in shadow, out of its view. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -456,7 +456,7 @@
     "oneLiner": "Users tend to overvalue immediate benefits over larger future rewards.",
     "batch": 6,
     "concept": "A small pawn-like figure in the foreground. Right in front of it sits a small sphere, THE ACCENT, close and lit. Far away in the distance sits a much larger near-black sphere in shadow. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -466,7 +466,7 @@
     "oneLiner": "Users value products more if they have contributed to their creation or customization.",
     "batch": 6,
     "concept": "Two rounded stools side by side. The left one, THE ACCENT, is slightly imperfect and clearly assembled by hand, with a few leftover pegs and a small tool on the floor beside it. The right one is perfect, store-bought and near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -476,7 +476,7 @@
     "oneLiner": "Leverage users' emotional states and memories to engage them with your product.",
     "batch": 6,
     "concept": "A pawn-like figure with a small rounded window in its head, inside which glows a small sphere, THE ACCENT. No outside signals, devices or objects around it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -486,7 +486,7 @@
     "oneLiner": "Users who invest efforts into a product are more likely to return.",
     "batch": 6,
     "concept": "A rounded loop track. A sphere, THE ACCENT, travels around it; beside the track stand near-black stacks of blocks that grow taller with every lap. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -506,7 +506,7 @@
     "oneLiner": "Users perceive more value when they see the work put into a product or service.",
     "batch": 6,
     "concept": "A rounded box with a clear front window showing tiny near-black blocks being sorted by small mechanical arms inside. At its side, a neat finished stack of blocks, THE ACCENT, emerges. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -516,7 +516,7 @@
     "oneLiner": "Users simplify complex visuals to the most organized form possible",
     "batch": 6,
     "concept": "Three simple flat shapes, a circle, a square and a triangle, overlapping each other in a tangle of outlines. The circle, THE ACCENT, reads as one clean simple form; the square and triangle stay near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -546,7 +546,7 @@
     "oneLiner": "Overuse of a familiar tool can stifle creative problem-solving.",
     "batch": 6,
     "concept": "A big rounded hammer, THE ACCENT, lies in the middle, surrounded by different near-black objects, rings, spheres and screws, every one of them hammered flat. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -566,7 +566,7 @@
     "oneLiner": "Users bring past experiences to new interfaces, influencing their expectations and interactions.",
     "batch": 6,
     "concept": "A pawn-like figure with a rounded thought cloud above its head containing a tiny toggle switch, THE ACCENT. In front of the figure, a real large near-black toggle switch with exactly the same shape. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -576,7 +576,7 @@
     "oneLiner": "Improve user recall and learning retention by associating information with specific locations.",
     "batch": 6,
     "concept": "A simple miniature floor plan of a rounded house seen from above with low walls and several rooms. In each room sits one small near-black object; in one room the object is a sphere, THE ACCENT, softly lit. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -596,7 +596,7 @@
     "oneLiner": "Users tend to remember and give more weight to negative experiences.",
     "batch": 6,
     "concept": "Ten identical smooth near-black spheres in a neat row. One sphere in the middle, THE ACCENT, is cracked and dented, drawing all the attention. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -606,7 +606,7 @@
     "oneLiner": "Users are more attracted to brands that showcase social responsibility and ethical values.",
     "batch": 6,
     "concept": "Two identical rounded product boxes. The right one, THE ACCENT, has a small leaf emblem embossed on its front and a tiny sapling growing beside it; the left one is plain and near-black. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
@@ -626,7 +626,7 @@
     "oneLiner": "Researcher's expectations can subconsciously shape participant behavior.",
     "batch": 6,
     "concept": "A tall near-black figure watches a small figure, and a soft beam of light from the tall figure's gaze, THE ACCENT, falls on the small figure, which leans toward the beam as if bending to it. Nothing else.",
-    "status": "concept",
+    "status": "approved",
     "notes": ""
   },
   {
