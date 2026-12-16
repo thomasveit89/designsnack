@@ -129,7 +129,7 @@ export function PrincipleDetailClient({
                   <ul className="space-y-4">
                     {principle.do.map((item, i) => (
                       <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                        <span className="text-[#72b494] mt-[3px] shrink-0">
+                        <span className="text-[#72b494] shrink-0 flex items-center h-[1lh]">
                           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                             <path d="M2.5 8.5L6 12L13.5 4" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
                           </svg>
@@ -148,7 +148,7 @@ export function PrincipleDetailClient({
                   <ul className="space-y-4">
                     {principle.dont.map((item, i) => (
                       <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                        <span className="text-[#d47a7a] mt-[3px] shrink-0">
+                        <span className="text-[#d47a7a] shrink-0 flex items-center h-[1lh]">
                           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
                             <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
                           </svg>
@@ -172,7 +172,7 @@ export function PrincipleDetailClient({
             <ul className="space-y-3">
               {principle.appliesWhen.map((item, i) => (
                 <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                  <span className="text-steel-mist mt-[4px] shrink-0">
+                  <span className="text-steel-mist shrink-0 flex items-center h-[1lh]">
                     <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
                       <path d="M4 3L9 7L4 11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
