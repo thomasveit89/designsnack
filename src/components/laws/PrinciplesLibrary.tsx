@@ -83,8 +83,12 @@ export function PrinciplesLibrary({
 }) {
   const searchParams = useSearchParams()
   const [filters, setFilters] = useState<Filters>(() => readFilters(new URLSearchParams(searchParams.toString())))
-  // Situation starts open; the others open by themselves when the URL already sets them.
-  const [open, setOpen] = useState({ situation: true, goal: !!filters.goal, type: filters.type !== 'all' })
+  // Sections start collapsed; one opens by itself when the URL already sets it.
+  const [open, setOpen] = useState({
+    situation: !!filters.situation,
+    goal: !!filters.goal,
+    type: filters.type !== 'all',
+  })
   const [sheetOpen, setSheetOpen] = useState(false)
   const resultsRef = useRef<HTMLDivElement>(null)
   const filtersRef = useRef(filters)
