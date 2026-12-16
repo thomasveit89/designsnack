@@ -13,6 +13,7 @@ export const metadata: Metadata = {
     description:
       'A reference tool for UX designers, PMs, and developers. 100+ UX laws, cognitive biases, and design heuristics.',
     url: 'https://designsnack.ch/laws-and-patterns',
+    images: [{ url: '/api/og/laws?v=1', width: 1200, height: 630, alt: 'Laws & Patterns' }],
   },
   alternates: {
     canonical: 'https://designsnack.ch/laws-and-patterns',
