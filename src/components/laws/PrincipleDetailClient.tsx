@@ -2,39 +2,17 @@
 
 import Link from 'next/link'
 import { motion } from 'framer-motion'
-import {
-  TYPE_LABELS,
-  type PrincipleWithSlug,
-  type PrincipleType,
-  type PrincipleExample,
-} from '@/lib/principles-types'
-import { PrincipleArt, hasPrincipleImage } from './PrincipleArt'
+import type { PrincipleWithSlug, PrincipleExample } from '@/lib/principles-types'
+import { PrincipleArticle } from './PrincipleArticle'
 import { PrincipleCard } from './PrincipleCard'
 
 const ease = [0.22, 1, 0.36, 1] as const
-
-const fadeUp = (delay = 0) => ({
-  initial: { opacity: 0, y: 20 },
-  animate: { opacity: 1, y: 0 },
-  transition: { duration: 0.55, delay, ease },
-})
 
 const fadeInView = {
   initial: { opacity: 0, y: 20 },
   whileInView: { opacity: 1, y: 0 },
   viewport: { once: true, margin: '-40px' },
   transition: { duration: 0.5, ease },
-}
-
-function typeBadgeClass(type: PrincipleType) {
-  switch (type) {
-    case 'ux_law':
-      return 'bg-[#0d1e2e] text-[#7ab3d0] border-[#1a3a52]'
-    case 'cognitive_bias':
-      return 'bg-[#15102a] text-[#a890d0] border-[#2a1e50]'
-    case 'heuristic':
-      return 'bg-[#0d1e16] text-[#72b494] border-[#1a3a28]'
-  }
 }
 
 export function PrincipleDetailClient({
@@ -63,196 +41,13 @@ export function PrincipleDetailClient({
         </Link>
       </div>
 
-      {/* Hero */}
-      <section className="px-5 pt-4 pb-16 md:px-10 md:pt-6 md:pb-20 lg:px-[84px] lg:pt-8 lg:pb-24">
-        {/* Badge */}
-        <motion.div {...fadeUp(0)} className="flex flex-wrap gap-2 mb-6">
-          <span
-            className={`inline-block px-3 py-1.5 text-[11px] font-semibold uppercase tracking-[0.12em] rounded-full border ${typeBadgeClass(principle.type)}`}
-          >
-            {TYPE_LABELS[principle.type]}
-          </span>
-        </motion.div>
-
-        {/* Title */}
-        <motion.h1
-          {...fadeUp(0.06)}
-          className="font-black text-white leading-[0.86] mb-8"
-          style={{ fontSize: 'clamp(44px, 8vw, 120px)', letterSpacing: '-0.05em' }}
-        >
-          {principle.title}
-        </motion.h1>
-
-        {/* One-liner */}
-        <motion.p
-          {...fadeUp(0.14)}
-          className="font-medium text-white/60 leading-[1.55] max-w-2xl mb-12"
-          style={{ fontSize: 'clamp(18px, 2vw, 26px)' }}
-        >
-          {principle.oneLiner}
-        </motion.p>
-
-        {/* Generative art */}
-        <motion.div
-          {...fadeUp(0.22)}
-          className={`w-full rounded-[16px] overflow-hidden ${hasPrincipleImage(principle.slug) ? 'max-w-[960px]' : ''}`}
-        >
-          <PrincipleArt
-            slug={principle.slug}
-            category={principle.category}
-            className={`w-full ${hasPrincipleImage(principle.slug) ? 'aspect-[3/2]' : 'aspect-[16/4]'}`}
-            sizes="(min-width: 1024px) 960px, 100vw"
-            priority
-          />
-        </motion.div>
-      </section>
-
-      {/* Body */}
       <div className="px-5 pb-24 md:px-10 md:pb-32 lg:px-[84px] lg:pb-40">
-
-        {/* Definition */}
-        <motion.section {...fadeInView} className="mb-12 md:mb-16">
-          <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
-            Definition
-          </h2>
-          <p className="text-white/70 leading-[1.65] max-w-[68ch]" style={{ fontSize: 'clamp(18px, 1.5vw, 22px)' }}>
-            {principle.definition}
-          </p>
-        </motion.section>
-
-        {/* Do / Don't */}
-        {(principle.do.length > 0 || principle.dont.length > 0) && (
-          <motion.section {...fadeInView} className="mb-12 md:mb-16">
-            <div className="grid md:grid-cols-2 gap-10 md:gap-16">
-              {principle.do.length > 0 && (
-                <div>
-                  <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-[#72b494] mb-5">
-                    Do
-                  </h2>
-                  <ul className="space-y-4">
-                    {principle.do.map((item, i) => (
-                      <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                        <span className="text-[#72b494] shrink-0 flex items-center h-[1lh]">
-                          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <path d="M2.5 8.5L6 12L13.5 4" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" strokeLinejoin="round" />
-                          </svg>
-                        </span>
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-              {principle.dont.length > 0 && (
-                <div className="md:border-l md:border-white/[0.06] md:pl-12">
-                  <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-[#d47a7a] mb-5">
-                    Avoid
-                  </h2>
-                  <ul className="space-y-4">
-                    {principle.dont.map((item, i) => (
-                      <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                        <span className="text-[#d47a7a] shrink-0 flex items-center h-[1lh]">
-                          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
-                            <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
-                          </svg>
-                        </span>
-                        {item}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </div>
-          </motion.section>
-        )}
-
-        {/* In practice: situation-based examples, with the old list as fallback */}
-        {examples.length > 0 ? (
-          <motion.section {...fadeInView} id="in-practice" className="mb-12 scroll-mt-10 md:mb-16">
-            <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
-              In practice
-            </h2>
-            <ol className="border-t border-white/[0.06]">
-              {examples.map((ex, i) => (
-                <li
-                  key={i}
-                  className="grid gap-3 border-b border-white/[0.06] py-7 md:grid-cols-[minmax(0,240px)_minmax(0,1fr)] md:gap-12 md:py-9"
-                >
-                  <p className="text-[13px] font-semibold uppercase tracking-[0.1em] leading-[1.5] text-steel-mist md:pt-[5px]">
-                    {ex.situation.label}
-                  </p>
-                  <div className="max-w-[68ch]">
-                    <p className="text-[18px] leading-[1.55] text-white/90 md:text-[20px]">
-                      {ex.scenario}
-                    </p>
-                    <p className="mt-3 text-[17px] leading-[1.65] text-white/60 md:text-[18px]">
-                      {ex.guidance}
-                    </p>
-                    {ex.basis === 'research' && ex.source && (
-                      <p className="mt-4 text-[14px] leading-[1.5] text-white/35">
-                        Research: {ex.source}
-                      </p>
-                    )}
-                  </div>
-                </li>
-              ))}
-            </ol>
-          </motion.section>
-        ) : (
-          principle.appliesWhen.length > 0 && (
-            <motion.section {...fadeInView} className="mb-12 md:mb-16">
-              <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
-                When to apply
-              </h2>
-              <ul className="space-y-3">
-                {principle.appliesWhen.map((item, i) => (
-                  <li key={i} className="flex items-start gap-3 text-[18px] text-white/70 leading-[1.6]">
-                    <span className="text-steel-mist shrink-0 flex items-center h-[1lh]">
-                      <svg width="14" height="14" viewBox="0 0 14 14" fill="none" aria-hidden="true">
-                        <path d="M4 3L9 7L4 11" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-                      </svg>
-                    </span>
-                    <span>{item.charAt(0).toUpperCase() + item.slice(1)}</span>
-                  </li>
-                ))}
-              </ul>
-            </motion.section>
-          )
-        )}
-
-        {/* Situations (from the examples), linking into the filtered library. Tags are the fallback. */}
-        {(() => {
-          const situations = [...new Map(examples.map((e) => [e.situation.id, e.situation])).values()]
-          const links = situations.length
-            ? situations.map((s) => ({ key: s.id, label: s.label, href: `/laws-and-patterns?situation=${s.id}` }))
-            : principle.tags.map((t) => ({ key: t, label: t, href: `/laws-and-patterns?tag=${encodeURIComponent(t)}` }))
-          if (!links.length) return null
-          return (
-            <motion.section {...fadeInView} className="mb-12 md:mb-16">
-              <h2 className="text-[15px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-5">
-                {situations.length ? 'More for these situations' : 'Related topics'}
-              </h2>
-              <div className="flex flex-wrap gap-2">
-                {links.map((l) => (
-                  <Link
-                    key={l.key}
-                    href={l.href}
-                    className="group inline-flex items-center gap-2 px-4 py-2 rounded-full border border-white/10 bg-white/[0.03] text-white/60 text-[15px] font-medium hover:border-white/25 hover:text-white transition-colors"
-                  >
-                    {l.label}
-                    <span aria-hidden="true" className="text-white/30 transition-transform group-hover:translate-x-0.5 group-hover:text-white/70">
-                      →
-                    </span>
-                  </Link>
-                ))}
-              </div>
-            </motion.section>
-          )
-        })()}
+        <div className="max-w-[1240px]">
+          <PrincipleArticle principle={principle} examples={examples} />
 
         {/* Similar principles */}
         {similarPrinciples.length > 0 && (
-          <motion.section {...fadeInView} className="pt-8 border-t border-white/8">
+          <motion.section {...fadeInView} className="pt-16 pb-16 md:pt-20">
             <h2 className="text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist mb-8">
               Similar principles
             </h2>
@@ -279,6 +74,7 @@ export function PrincipleDetailClient({
             Download on the App Store
           </a>
         </motion.div>
+        </div>
       </div>
 
       {/* Next principle */}

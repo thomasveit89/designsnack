@@ -1,9 +1,10 @@
 'use client'
 
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
-import { useSearchParams } from 'next/navigation'
+import { usePathname, useSearchParams } from 'next/navigation'
 import { motion } from 'framer-motion'
 import { PrincipleCard } from './PrincipleCard'
+import { RESULTS_KEY } from './PrincipleModal'
 import {
   TYPE_LABELS,
   type LibraryTaxonomy,
@@ -89,12 +90,16 @@ export function PrinciplesLibrary({
   const filtersRef = useRef(filters)
 
   // Follow in-app navigation to a new query string (e.g. a tag link from a detail page).
+  // While a principle is open over the list, the URL belongs to the modal: keep the list as it was.
+  const pathname = usePathname()
+  const onList = pathname === '/laws-and-patterns'
   const paramString = searchParams.toString()
   useEffect(() => {
+    if (!onList) return
     const next = readFilters(new URLSearchParams(paramString))
     filtersRef.current = next
     setFilters(next)
-  }, [paramString])
+  }, [paramString, onList])
 
   const hasTaxonomy = taxonomy.situations.length > 0
 
@@ -149,6 +154,11 @@ export function PrinciplesLibrary({
     return [...list.filter(inTitle), ...list.filter((p) => !inTitle(p))]
   }, [principles, filters, matches])
 
+  // The modal steps through exactly what the list shows.
+  useEffect(() => {
+    sessionStorage.setItem(RESULTS_KEY, JSON.stringify(results.map((p) => p.slug)))
+  }, [results])
+
   // Counts for each option, given all the other active filters.
   const countFor = useCallback(
     (patch: Partial<Filters>) => principles.filter((p) => matches(p, { ...filters, ...patch })).length,
@@ -174,7 +184,8 @@ export function PrinciplesLibrary({
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       const el = e.target as HTMLElement
-      if (e.key !== '/' || el.closest('input, textarea, [contenteditable]')) return
+      if (e.key !== '/' || (el instanceof Element && el.closest('input, textarea, [contenteditable]'))) return
+      if (document.querySelector('[role="dialog"][aria-modal="true"]')) return
       // The field exists twice (sidebar and mobile bar); focus the visible one.
       const field = [...document.querySelectorAll<HTMLInputElement>('input[data-library-search]')].find(
         (input) => input.offsetParent !== null,
@@ -525,6 +536,7 @@ export function PrinciplesLibrary({
                 transition={{ duration: 0.4, ease, delay: Math.min(i * 0.03, 0.3) }}
               >
                 <PrincipleCard
+                  keepScroll
                   principle={principle}
                   context={
                     filters.situation

@@ -17,14 +17,18 @@ function typeBadge(type: PrincipleType) {
 export function PrincipleCard({
   principle,
   context,
+  keepScroll = false,
 }: {
   principle: PrincipleWithSlug
+  /** Opening from the library shows a modal over the list, so the list must not jump to the top. */
+  keepScroll?: boolean
   /** Shown instead of the one-liner, e.g. the principle's scenario for the selected situation. */
   context?: string
 }) {
   return (
     <Link
       href={`/laws-and-patterns/${principle.slug}${context ? '#in-practice' : ''}`}
+      scroll={!keepScroll}
       className="group flex h-full flex-col rounded-xl border border-white/8 bg-white/[0.025] hover:bg-white/[0.05] hover:border-white/15 transition-all duration-200 overflow-hidden"
     >
       {/* Generative art thumbnail */}
