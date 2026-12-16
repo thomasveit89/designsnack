@@ -75,15 +75,7 @@ colors: {
 
 Avoid: nested cards, standard hero+grid layouts, predictable section structures, Inter font, purple gradients, generic hover effects, anything that looks like a Tailwind UI template.
 
-The goal is to design in the browser — iterate visually, push beyond the first obvious solution, use Impeccable commands liberally (`/audit`, `/polish`, `/overdrive`) to challenge every design decision.
-
-### Impeccable Setup
-Install the Impeccable design skill before starting:
-```
-cp -r dist/claude-code/.claude your-project/
-```
-Or install globally. Use `/audit` frequently, `/overdrive` when something feels too safe.
-Full docs: https://github.com/pbakaus/impeccable
+The goal is to design in the browser — iterate visually, push beyond the first obvious solution, and challenge every design decision.
 
 ### Section-specific creative direction
 
