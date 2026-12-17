@@ -102,7 +102,7 @@
         {
           "situation": "copy",
           "scenario": "You need to correct a common misconception about your product.",
-          "guidance": "Lead with the correct fact and why it's true, not with the myth. Repeating the myth, even to debunk it, makes it more familiar.",
+          "guidance": "Lead with the correct fact and why it's true. If you need to mention the myth, do it once and clearly mark it as wrong.",
           "basis": "research",
           "source": "Lewandowsky et al. (2012)"
         },
@@ -200,7 +200,7 @@
           "scenario": "Your pricing page offers eight plans plus add-ons.",
           "guidance": "Cut it down to a few plans and recommend one. Too many similar options make people put off the decision.",
           "basis": "research",
-          "source": "Iyengar & Lepper (2000); Scheibehenne et al. (2010)"
+          "source": "Iyengar & Lepper (2000); Chernev et al. (2015)"
         },
         {
           "situation": "onboarding",
@@ -364,7 +364,7 @@
         {
           "situation": "checkout",
           "scenario": "Your checkout ends with five upsell decisions.",
-          "guidance": "Every extra decision makes the next one harder and abandoning more likely. Offer one relevant add-on at most.",
+          "guidance": "Every extra decision stands between people and what they came for. Offer one relevant add-on at most.",
           "basis": "practice"
         },
         {
@@ -387,7 +387,7 @@
         {
           "situation": "pricing",
           "scenario": "You want more people to choose the annual plan.",
-          "guidance": "A clearly weaker option next to it makes it look better. If you use one, keep it a real, honest option, or simply make the annual plan's value obvious.",
+          "guidance": "A clearly weaker option next to it can make it look better, but the effect is unreliable. Making the annual plan's value obvious is the safer and more honest way.",
           "basis": "research",
           "source": "Huber, Payne & Puto (1982)"
         },

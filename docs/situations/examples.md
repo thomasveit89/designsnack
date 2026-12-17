@@ -164,7 +164,7 @@ You're explaining the risk of not backing up data.
 
 **Content, copy and messaging**  
 You need to correct a common misconception about your product.  
-→ Lead with the correct fact and why it's true, not with the myth. Repeating the myth, even to debunk it, makes it more familiar.  
+→ Lead with the correct fact and why it's true. If you need to mention the myth, do it once and clearly mark it as wrong.  
 <sub>research · Lewandowsky et al. (2012)</sub>
 
 **Design reviews and presenting to stakeholders**  
@@ -279,7 +279,7 @@ Your features page presents each feature in isolation, far apart.
 **Pricing and plans**  
 Your pricing page offers eight plans plus add-ons.  
 → Cut it down to a few plans and recommend one. Too many similar options make people put off the decision.  
-<sub>research · Iyengar & Lepper (2000); Scheibehenne et al. (2010)</sub>
+<sub>research · Iyengar & Lepper (2000); Chernev et al. (2015)</sub>
 
 **Onboarding and first use**  
 New users have to choose from 40 templates before they can start.  
@@ -482,7 +482,7 @@ You present a design to executives using design jargon.
 
 **Checkout and payments**  
 Your checkout ends with five upsell decisions.  
-→ Every extra decision makes the next one harder and abandoning more likely. Offer one relevant add-on at most.
+→ Every extra decision stands between people and what they came for. Offer one relevant add-on at most.
 
 **Settings and personalization**  
 Your setup asks for 15 preferences before people can begin.  
@@ -500,7 +500,7 @@ Your team reviews 30 design decisions in one long meeting.
 
 **Pricing and plans**  
 You want more people to choose the annual plan.  
-→ A clearly weaker option next to it makes it look better. If you use one, keep it a real, honest option, or simply make the annual plan's value obvious.  
+→ A clearly weaker option next to it can make it look better, but the effect is unreliable. Making the annual plan's value obvious is the safer and more honest way.  
 <sub>research · Huber, Payne & Puto (1982)</sub>
 
 **Product listings and comparisons**  
@@ -2044,7 +2044,7 @@ Your progress bar moves in steps too small to notice.
 
 **Onboarding and first use**  
 Users fill in half their profile and stop.  
-→ Show the profile as unfinished, with a progress ring and the next step. Open tasks are more likely to stay on people's minds.
+→ Show the profile as unfinished, with a progress ring and the next step. People tend to finish what they've started, if it's easy to pick up again.
 
 **Notifications and re-engagement**  
 A user left a draft halfway done.  

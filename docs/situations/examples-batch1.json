@@ -757,7 +757,7 @@
         {
           "situation": "onboarding",
           "scenario": "Users fill in half their profile and stop.",
-          "guidance": "Show the profile as unfinished, with a progress ring and the next step. Open tasks are more likely to stay on people's minds.",
+          "guidance": "Show the profile as unfinished, with a progress ring and the next step. People tend to finish what they've started, if it's easy to pick up again.",
           "basis": "practice"
         },
         {
