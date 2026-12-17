@@ -18,7 +18,10 @@ for (const e of manifest) {
     continue
   }
   // Lossless: these are dark, smooth gradients that band badly under lossy compression.
-  await sharp(src).webp({ lossless: true, effort: 6 }).toFile(out)
+  // Encoding is slow, so images that are already up to date are skipped.
+  if (!existsSync(out) || statSync(src).mtimeMs > statSync(out).mtimeMs) {
+    await sharp(src).webp({ lossless: true, effort: 6 }).toFile(out)
+  }
   slugs.push(e.slug)
 }
 

@@ -7,7 +7,7 @@ const goalLabel = Object.fromEntries(s.goals.map((x) => [x.id, x.label]))
 const goals = JSON.parse(readFileSync('docs/situations/goals.json', 'utf8')).goals
 const manifest = JSON.parse(readFileSync('docs/law-images/manifest.json', 'utf8'))
 const meta = Object.fromEntries(manifest.map((e) => [e.slug, e]))
-const files = ['examples-pilot', 'examples-batch1', 'examples-batch2']
+const files = ['examples-pilot', 'examples-batch1', 'examples-batch2', 'principles-batch3']
 const principles = files
   .flatMap((f) => JSON.parse(readFileSync(`docs/situations/${f}.json`, 'utf8')).principles)
   .sort((a, b) => meta[a.slug].title.localeCompare(meta[b.slug].title))

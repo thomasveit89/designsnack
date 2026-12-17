@@ -1018,5 +1018,85 @@
     "concept": "A square tray holding a 3 by 3 grid of rounded near-black tiles; eight slots are filled, the center slot is empty and visibly hollow. The missing tile, THE ACCENT, lies just beside the tray, not yet placed. Nothing else.",
     "status": "approved",
     "notes": ""
+  },
+  {
+    "slug": "doherty-threshold",
+    "title": "Doherty Threshold",
+    "type": "ux_law",
+    "oneLiner": "When a system responds in under about 400 ms, people stay in the flow.",
+    "batch": 9,
+    "concept": "One large rounded near-black button in the center-left, pressed down by a near-black pointer cursor. Immediately to its right, with only a hairline gap, a rounded response tile, THE ACCENT, pops up out of the ground, tilted slightly as if it just sprang up. No dots, no spheres, no second button. Nothing else.",
+    "status": "approved",
+    "notes": "v1 had stray dots between the buttons."
+  },
+  {
+    "slug": "automation-bias",
+    "title": "Automation Bias",
+    "type": "cognitive_bias",
+    "oneLiner": "People trust automated suggestions too easily, even when they're wrong.",
+    "batch": 9,
+    "concept": "Side view of a raised near-black walkway, a thick slab that ends abruptly in a clean vertical edge at the center of the image; to the right of the edge there is only empty dark space. Four small near-black pawn-like figures stand in a line on the slab, walking right, the first one right at the edge. Floating above the empty space on the right, a bold rounded arrow, THE ACCENT, points to the right, away from the slab. Nothing else.",
+    "status": "approved",
+    "notes": "v1 showed no visible gap."
+  },
+  {
+    "slug": "paradox-of-the-active-user",
+    "title": "Paradox of the Active User",
+    "type": "ux_law",
+    "oneLiner": "People start using a product right away instead of learning it first, even when learning would save time.",
+    "batch": 9,
+    "concept": "A thick closed book lies untouched on the left, near-black. On the right, a pointer cursor, THE ACCENT, is already pressing one button on a rounded control panel with several near-black buttons. Nothing else. No text on the book.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "change-blindness",
+    "title": "Change Blindness",
+    "type": "cognitive_bias",
+    "oneLiner": "People miss even large changes when they're looking elsewhere or the view is interrupted.",
+    "batch": 9,
+    "concept": "Two identical near-black trays side by side, each holding a three by three grid of near-black rounded tiles. In the right tray, the tile in the TOP RIGHT corner is replaced by a sphere, THE ACCENT; the other eight are tiles. A near-black pointer cursor rests on the BOTTOM LEFT tile of the LEFT tray, as far as possible from the sphere. Nothing else.",
+    "status": "approved",
+    "notes": "v1 had the cursor next to the change."
+  },
+  {
+    "slug": "postels-law",
+    "title": "Postel's Law",
+    "type": "ux_law",
+    "oneLiner": "Be flexible in what you accept from people, and clear in what you give back.",
+    "batch": 9,
+    "concept": "Centered composition with wide empty margins on all four sides, nothing touching or cropped by the image edges. A near-black funnel lies on its side in the center, its wide opening to the left. In front of the opening are exactly three different near-black shapes: a sphere, a cube and a lumpy pebble. Out of the narrow end on the right come exactly three identical small rounded tiles in a neat row, together THE ACCENT. Nothing else.",
+    "status": "approved",
+    "notes": "v1 was 16:9 and cropped at the edges."
+  },
+  {
+    "slug": "goodharts-law",
+    "title": "Goodhart's Law",
+    "type": "heuristic",
+    "oneLiner": "When a measure becomes a target, it stops being a good measure.",
+    "batch": 9,
+    "concept": "A near-black pawn-like figure stands at an upright near-black panel with a round target ring, THE ACCENT, and simply places a near-black arrow into the center of the ring by hand instead of shooting it. Nothing else.",
+    "status": "approved",
+    "notes": "Concept updated to match the approved render: the target is hit without earning it."
+  },
+  {
+    "slug": "law-of-common-region",
+    "title": "Law of Common Region",
+    "type": "ux_law",
+    "oneLiner": "Things inside the same boundary are perceived as a group.",
+    "batch": 9,
+    "concept": "Eight identical near-black spheres in one evenly spaced horizontal row. A shallow rounded tray, THE ACCENT, holds the middle four, making them one group although every gap is equal. The outer spheres lie directly on the ground. Nothing else.",
+    "status": "approved",
+    "notes": ""
+  },
+  {
+    "slug": "curb-cut-effect",
+    "title": "Curb-Cut Effect",
+    "type": "heuristic",
+    "oneLiner": "Designing for people with disabilities often makes things better for everyone.",
+    "batch": 9,
+    "concept": "A raised near-black sidewalk edge with one smooth ramp cut into it, THE ACCENT. On the ramp, a wheelchair leads, followed by a stroller and a small rolling suitcase, all simplified near-black clay shapes. Nothing else.",
+    "status": "approved",
+    "notes": ""
   }
 ]

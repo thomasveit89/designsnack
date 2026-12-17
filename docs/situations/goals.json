@@ -102,6 +102,14 @@
     "visual-hierarchy": ["guide-attention"],
     "von-restorff-effect": ["guide-attention", "help-learn"],
     "webers-law": ["build-trust"],
-    "zeigarnik-effect": ["drive-action", "keep-coming-back"]
+    "zeigarnik-effect": ["drive-action", "keep-coming-back"],
+    "doherty-threshold": ["reduce-effort", "keep-coming-back"],
+    "automation-bias": ["prevent-mistakes", "see-blind-spots"],
+    "paradox-of-the-active-user": ["help-learn", "drive-action"],
+    "change-blindness": ["guide-attention", "prevent-mistakes"],
+    "postels-law": ["reduce-effort", "prevent-mistakes"],
+    "goodharts-law": ["see-blind-spots"],
+    "law-of-common-region": ["guide-attention", "reduce-effort"],
+    "curb-cut-effect": ["reduce-effort", "build-trust"]
   }
 }
