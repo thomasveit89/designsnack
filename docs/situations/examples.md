@@ -260,7 +260,7 @@ Your live dashboard refreshes every 30 seconds, and people miss important jumps.
 
 **Product listings and comparisons**  
 Your shop shows every product alone on a white background.  
-→ Items can look more appealing in a group. Show products in a set or styled with related items, as long as it's clear what's included.
+→ Try showing products in a set or styled with related items, as long as it's clear what's included. The effect was found for faces, so test whether it helps your products.
 
 **Design reviews and presenting to stakeholders**  
 Stakeholders review a whole flow at once.  
@@ -268,7 +268,7 @@ Stakeholders review a whole flow at once.
 
 **Landing pages and marketing**  
 Your features page presents each feature in isolation, far apart.  
-→ Grouping related features into one clear package makes the whole offer feel stronger than the parts.
+→ Group features that belong together, so people understand the offer faster. Don't count on the group to make weak features look strong.
 
 ---
 
@@ -669,7 +669,7 @@ A search for 'iphnoe case' returns nothing because of a typo.
 
 **User research and usability testing**  
 You tell test participants the new design is 'much faster'.  
-→ They'll experience it as faster. Keep task instructions neutral, and measure speed instead of asking about it.
+→ Many will rate it as faster, whether it is or not. Keep task instructions neutral, and measure speed instead of asking about it.
 
 **A/B tests, analytics and metrics**  
 Users in a beta know they're trying something new.  
@@ -677,7 +677,7 @@ Users in a beta know they're trying something new.
 
 **Launching new features**  
 You announce a new feature as 'magic'.  
-→ High expectations make a good feature feel like a letdown. Describe plainly what it does.
+→ High expectations can make a good feature feel like a letdown. Describe plainly what it does.
 
 ---
 
@@ -893,7 +893,7 @@ Users of your learning app do the easiest lesson every day just to keep their st
 
 **Landing pages and marketing**  
 Your landing page looks dated, though the product itself is great.  
-→ People form an impression of a site within a fraction of a second, and it spills over onto everything else. The first screen matters.  
+→ People judge how a site looks within a fraction of a second, and that impression can color what they think of the rest. The first screen matters.  
 <sub>research · Lindgaard et al. (2006)</sub>
 
 **User research and usability testing**  
@@ -1229,7 +1229,7 @@ One confusing error message spoils an otherwise smooth experience.
 
 **User research and usability testing**  
 Your feedback widget collects mostly complaints.  
-→ Negative experiences are reported far more often. Weigh feedback by how many people it affects, and ask satisfied users too.  
+→ Bad experiences weigh more, for the people who report them and for the team reading them. Weigh feedback by how many people it affects, and ask satisfied users too.  
 <sub>research · Baumeister et al. (2001)</sub>
 
 **Community and social features**  
@@ -1248,7 +1248,7 @@ Your brand wants to highlight its sustainability work.
 
 **Checkout and payments**  
 You offer to round up the total for charity at checkout.  
-→ Make it opt-in, and show where the money goes. A pre-selected donation costs more goodwill than it raises.
+→ Make it opt-in, and show where the money goes. A pre-selected donation can cost you goodwill.
 
 **Content, copy and messaging**  
 Marketing wants a 'we care' message right after a price increase.  
@@ -1359,7 +1359,7 @@ Your checkout ends on a plain 'Order #48213 received' page.
 
 **User research and usability testing**  
 In interviews, people describe their experience with your product.  
-→ People remember peaks and endings, not averages, so their summary skips the middle. Ask them to walk through specific recent moments, or use diaries, to capture the full picture.  
+→ Peaks and endings stand out in memory, so a summary can skip the middle. Ask them to walk through specific recent moments, or use diaries, to capture the full picture.  
 <sub>research · Kahneman et al. (1993); Redelmeier & Kahneman (1996)</sub>
 
 **Design reviews and presenting to stakeholders**  

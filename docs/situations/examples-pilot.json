@@ -212,7 +212,7 @@
         {
           "situation": "research",
           "scenario": "In interviews, people describe their experience with your product.",
-          "guidance": "People remember peaks and endings, not averages, so their summary skips the middle. Ask them to walk through specific recent moments, or use diaries, to capture the full picture.",
+          "guidance": "Peaks and endings stand out in memory, so a summary can skip the middle. Ask them to walk through specific recent moments, or use diaries, to capture the full picture.",
           "basis": "research",
           "source": "Kahneman et al. (1993); Redelmeier & Kahneman (1996)"
         },
