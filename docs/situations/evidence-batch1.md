@@ -99,6 +99,10 @@ Seeing one thing does make related things come to mind faster. But famous claims
 - *Now:* Never overlook the significant impact of a user's past experiences on their interactions with your design.
 - *New:* Expect a color, word or image to steer behavior on its own.
 
+**Source**
+- *Now:* https://www.creativebloq.com/advice/the-power-of-priming-in-web-design
+- *New:* Dai, W., et al. (2023). Priming behavior: A meta-analysis of the effects of behavioral and nonbehavioral primes on overt behavioral outcomes
+
 **Sources:** Doyen et al. (2012), Behavioral Priming: It's All in the Mind, but Whose Mind? · Dai et al. (2023), Priming Behavior: A Meta-Analysis
 
 ---
@@ -118,6 +122,10 @@ One meta-analysis found an average effect near zero. A later one found the effec
 **Example source**
 - *Now:* Iyengar & Lepper (2000); Scheibehenne et al. (2010)
 - *New:* Iyengar & Lepper (2000); Chernev et al. (2015)
+
+**Source**
+- *Now:* https://www.nngroup.com/articles/tyranny-of-small-decisions/
+- *New:* Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta-analysis
 
 **Sources:** Iyengar & Lepper (2000), When Choice is Demotivating · Scheibehenne, Greifeneder & Todd (2010), Can There Ever Be Too Many Options? · Chernev, Böckenholt & Goodman (2015), Choice overload: A conceptual review and meta-analysis
 

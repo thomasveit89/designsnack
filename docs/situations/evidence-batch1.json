@@ -34,7 +34,8 @@
       "changes": [
         ["oneLiner", "Priming leverages users' past experiences to influence their interaction with a design.", "What people have just seen shapes how they understand what comes next."],
         ["definition", "Priming, a cognitive bias in UX design, is the principle where a user's exposure to one stimulus influences their response to a subsequent stimulus. This is often leveraged in UX design to guide user behavior and interactions based on their past experiences or pre-existing knowledge.", "Seeing one thing makes related ideas come to mind more easily: after the word 'doctor', people recognize 'nurse' faster. In design, the words, images and questions people see first affect how they read what follows. Don't expect more than that: a subtle cue won't reliably change what people do."],
-        ["dont", "Never overlook the significant impact of a user's past experiences on their interactions with your design.", "Expect a color, word or image to steer behavior on its own."]
+        ["dont", "Never overlook the significant impact of a user's past experiences on their interactions with your design.", "Expect a color, word or image to steer behavior on its own."],
+        ["source", "https://www.creativebloq.com/advice/the-power-of-priming-in-web-design", "Dai, W., et al. (2023). Priming behavior: A meta-analysis of the effects of behavioral and nonbehavioral primes on overt behavioral outcomes"]
       ] },
     { "slug": "choice-overload", "rating": "mixed",
       "why": "One meta-analysis found an average effect near zero. A later one found the effect is real under certain conditions, such as hard comparisons or unclear preferences.",
@@ -42,7 +43,8 @@
       "changes": [
         ["oneLiner", "Too many options can paralyze decision-making", "Too many options can make choosing harder, mostly when they're difficult to compare"],
         ["definition", "When faced with too many choices, people often experience decision paralysis, make poorer choices, or avoid deciding altogether. The paradox of choice suggests that while some choice is good, too much choice can be overwhelming.", "With too many options, people may put off the decision or feel less happy with it. But the number alone isn't the problem. It happens mainly when options are hard to compare, the decision is difficult, or people don't know what they want. A large selection works fine when it's easy to narrow down."],
-        ["exampleSource", "Iyengar & Lepper (2000); Scheibehenne et al. (2010)", "Iyengar & Lepper (2000); Chernev et al. (2015)"]
+        ["exampleSource", "Iyengar & Lepper (2000); Scheibehenne et al. (2010)", "Iyengar & Lepper (2000); Chernev et al. (2015)"],
+        ["source", "https://www.nngroup.com/articles/tyranny-of-small-decisions/", "Chernev, A., Böckenholt, U., & Goodman, J. (2015). Choice overload: A conceptual review and meta-analysis"]
       ] },
     { "slug": "dunning-kruger-effect", "rating": "mixed",
       "why": "People do misjudge their own skill, but much of the famous pattern can be explained by statistics. Researchers still disagree about what remains.",
