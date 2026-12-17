@@ -75,7 +75,7 @@
         ["do", "Introduce an option that is clearly inferior to make your preferred choice stand out", "Check whether a weak option in your lineup is shifting choices by accident"],
         ["example", "A clearly weaker option next to it makes it look better. If you use one, keep it a real, honest option, or simply make the annual plan's value obvious.", "A clearly weaker option next to it can make it look better, but the effect is unreliable. Making the annual plan's value obvious is the safer and more honest way."]
       ] },
-    { "slug": "unit-bias", "rating": "mixed",
+    { "slug": "unit-bias", "rating": "limited",
       "why": "Based on a few food studies from 2006. Later researchers questioned the explanation, and it's barely tested in digital products.",
       "sources": ["Geier, Rozin & Doros (2006), Unit Bias", "Kerameas et al. (2015)"],
       "changes": [

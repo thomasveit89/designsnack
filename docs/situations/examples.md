@@ -203,7 +203,7 @@ An onboarding quiz ends with a 'your profile' result.
 
 **Checkout and payments**  
 You're adding one-tap payments to your app.  
-→ Paying without visible cash feels less painful, which raises conversion and also regret. Show the total clearly before confirming, and make receipts easy to find.  
+→ Paying without cash makes it easier to lose track of spending. Show the total clearly before confirming, and make receipts easy to find.  
 <sub>research · Prelec & Simester (2001)</sub>
 
 **Progress, habits and gamification**  
@@ -352,7 +352,7 @@ Your error messages are full of technical terms.
 
 **Onboarding and first use**  
 You want new users to complete a full profile.  
-→ Start with a small, easy step, like picking interests. People who take a small step are more likely to take the next, bigger one.  
+→ Start with a small, easy step, like picking interests. People who take a small step are somewhat more likely to take the next one, especially if the first was useful.  
 <sub>research · Freedman & Fraser (1966)</sub>
 
 **Progress, habits and gamification**  
@@ -637,7 +637,7 @@ You're designing a free trial.
 
 **Redesigns and changing existing products**  
 You plan to remove a setting people have customized.  
-→ People value what they've made their own far beyond its actual use. Carry their choices over, or give them a clear alternative.
+→ People value what they've made their own more than you'd expect from how often they use it. Carry their choices over, or give them a clear alternative.
 
 **Checkout and payments**  
 Customers configure a product before buying it.  
@@ -1449,7 +1449,7 @@ Your onboarding asks people what they want to achieve before showing any feature
 
 **Landing pages and marketing**  
 You ask visitors for their email before showing anything useful.  
-→ Give first: a free tool, a useful guide, a real preview. People are much more willing to give back once they've received something.  
+→ Give first: a free tool, a useful guide, a real preview. People are often more willing to give back once they've received something, and they can see whether you're worth it.  
 <sub>research · Regan (1971)</sub>
 
 **Notifications and re-engagement**  
@@ -1765,7 +1765,7 @@ Surveys say customers want healthier options, but sales don't change.
 
 **Content, copy and messaging**  
 You want more people to do something, like turning on two-factor authentication.  
-→ 'Most people in your team have enabled 2FA' works better than a generic plea. Never say 'many people don't do this'. That spreads the norm you want to avoid.  
+→ 'Most people in your team have enabled 2FA' often works better than a generic plea, if it's true. Never say 'many people don't do this'. That spreads the norm you want to avoid.  
 <sub>research · Goldstein, Cialdini & Griskevicius (2008); Cialdini (2003)</sub>
 
 **Landing pages and marketing**  

@@ -5,8 +5,8 @@ import { readFileSync } from 'node:fs'
 import { createHash } from 'node:crypto'
 
 const titles = Object.fromEntries(JSON.parse(readFileSync('docs/law-images/manifest.json', 'utf8')).map((e) => [e.slug, e.title]))
-const ratings = ['established', 'mixed', 'contested', 'rule-of-thumb']
-const fields = ['oneLiner', 'definition', 'do', 'dont', 'example', 'exampleSource']
+const ratings = ['established', 'mixed', 'limited', 'contested', 'rule-of-thumb']
+const fields = ['oneLiner', 'definition', 'do', 'dont', 'example', 'exampleSource', 'source']
 const md5 = (s) => createHash('md5').update(s).digest('hex')
 
 const rows = process.argv.slice(2).flatMap((f) => JSON.parse(readFileSync(f, 'utf8')).principles).map((p) => {
@@ -33,6 +33,8 @@ begin
         where id = pid and (select count(*) from jsonb_array_elements_text(do_items) as a(x) where md5(x) = h) = 1;
       elsif f = 'dont' then update principles set dont_items = (select jsonb_agg(case when md5(x) = h then v else x end order by o) from jsonb_array_elements_text(dont_items) with ordinality as a(x, o))
         where id = pid and (select count(*) from jsonb_array_elements_text(dont_items) as a(x) where md5(x) = h) = 1;
+      elsif f = 'source' then update principles set sources = (select jsonb_agg(case when md5(x) = h then v else x end order by o) from jsonb_array_elements_text(sources) with ordinality as a(x, o))
+        where id = pid and (select count(*) from jsonb_array_elements_text(sources) as a(x) where md5(x) = h) = 1;
       elsif f = 'example' then update principle_examples set guidance = v where principle_id = pid and md5(guidance) = h;
       elsif f = 'exampleSource' then update principle_examples set source = v where principle_id = pid and md5(source) = h;
       end if;

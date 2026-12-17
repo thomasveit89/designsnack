@@ -182,7 +182,7 @@
         {
           "situation": "copy",
           "scenario": "You want more people to do something, like turning on two-factor authentication.",
-          "guidance": "'Most people in your team have enabled 2FA' works better than a generic plea. Never say 'many people don't do this'. That spreads the norm you want to avoid.",
+          "guidance": "'Most people in your team have enabled 2FA' often works better than a generic plea, if it's true. Never say 'many people don't do this'. That spreads the norm you want to avoid.",
           "basis": "research",
           "source": "Goldstein, Cialdini & Griskevicius (2008); Cialdini (2003)"
         },

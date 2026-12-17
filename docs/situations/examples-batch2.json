@@ -127,7 +127,7 @@
         {
           "situation": "checkout",
           "scenario": "You're adding one-tap payments to your app.",
-          "guidance": "Paying without visible cash feels less painful, which raises conversion and also regret. Show the total clearly before confirming, and make receipts easy to find.",
+          "guidance": "Paying without cash makes it easier to lose track of spending. Show the total clearly before confirming, and make receipts easy to find.",
           "basis": "research",
           "source": "Prelec & Simester (2001)"
         },
@@ -269,7 +269,7 @@
         {
           "situation": "onboarding",
           "scenario": "You want new users to complete a full profile.",
-          "guidance": "Start with a small, easy step, like picking interests. People who take a small step are more likely to take the next, bigger one.",
+          "guidance": "Start with a small, easy step, like picking interests. People who take a small step are somewhat more likely to take the next one, especially if the first was useful.",
           "basis": "research",
           "source": "Freedman & Fraser (1966)"
         },
@@ -490,7 +490,7 @@
         {
           "situation": "redesign",
           "scenario": "You plan to remove a setting people have customized.",
-          "guidance": "People value what they've made their own far beyond its actual use. Carry their choices over, or give them a clear alternative.",
+          "guidance": "People value what they've made their own more than you'd expect from how often they use it. Carry their choices over, or give them a clear alternative.",
           "basis": "practice"
         },
         {
@@ -1050,7 +1050,7 @@
         {
           "situation": "landing-pages",
           "scenario": "You ask visitors for their email before showing anything useful.",
-          "guidance": "Give first: a free tool, a useful guide, a real preview. People are much more willing to give back once they've received something.",
+          "guidance": "Give first: a free tool, a useful guide, a real preview. People are often more willing to give back once they've received something, and they can see whether you're worth it.",
           "basis": "research",
           "source": "Regan (1971)"
         },

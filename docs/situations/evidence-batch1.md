@@ -13,7 +13,7 @@ From `evidence-batch1.json`. Saved to the database on 2026-12-17.
 | Nudging Principle | **mixed** | Defaults work well on average. Other nudges tend to have small effects in real life, and published studies overstate them. |
 | Miller's Rule | **mixed** | Working memory really is limited, but the number seven is outdated. Newer research suggests about four items. |
 | Decoy Effect | **mixed** | It works in studies where options are described in numbers. With realistic products, 19 experiments found no sign of it. |
-| Unit Bias | **mixed** | Based on a few food studies from 2006. Later researchers questioned the explanation, and it's barely tested in digital products. |
+| Unit Bias | **limited** | Based on a few food studies from 2006. Later researchers questioned the explanation, and it's barely tested in digital products. |
 | Loss Aversion | **established** | A review of 607 estimates found that losses weigh about twice as much as gains on average, and the theory behind it replicated in 19 countries. The strength varies by situation. |
 | Picture Superiority Effect | **established** | That pictures are remembered better than words is well supported. Why it happens is still debated, and the claim that images are processed '60,000 times faster' has no scientific source. |
 
@@ -199,7 +199,7 @@ It works in studies where options are described in numbers. With realistic produ
 
 ---
 
-## Unit Bias: mixed
+## Unit Bias: limited
 
 Based on a few food studies from 2006. Later researchers questioned the explanation, and it's barely tested in digital products.
 

@@ -5,7 +5,7 @@ import { readFileSync } from 'node:fs'
 
 const s = JSON.parse(readFileSync('docs/situations/situations.json', 'utf8'))
 const goalIds = new Set(s.goals.map((g) => g.id))
-const ratings = ['established', 'mixed', 'contested', 'rule-of-thumb']
+const ratings = ['established', 'mixed', 'limited', 'contested', 'rule-of-thumb']
 const principles = process.argv.slice(2).flatMap((f) => JSON.parse(readFileSync(f, 'utf8')).principles)
 
 const rows = principles.map((p) => {
