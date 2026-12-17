@@ -9,6 +9,7 @@ import {
   type PrincipleType,
   type PrincipleExample,
 } from '@/lib/principles-types'
+import { EvidenceNote } from './EvidenceLabel'
 import { PrincipleArt, hasPrincipleImage } from './PrincipleArt'
 
 const ease = [0.22, 1, 0.36, 1] as const
@@ -82,6 +83,25 @@ function Checklist({ items, tone }: { items: string[]; tone: 'do' | 'avoid' }) {
   )
 }
 
+/** A source as text, with any web address in it as a short link. */
+function Source({ text }: { text: string }) {
+  return text.split(/(https?:\/\/\S+)/).map((part, i) =>
+    /^https?:/.test(part) ? (
+      <a
+        key={i}
+        href={part}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="underline decoration-white/25 underline-offset-4 transition-colors hover:text-white"
+      >
+        {part.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, '')}
+      </a>
+    ) : (
+      part
+    ),
+  )
+}
+
 /** The principle itself: shared by the full page and the modal over the library. */
 export function PrincipleArticle({
   principle,
@@ -120,6 +140,11 @@ export function PrincipleArticle({
         >
           {principle.oneLiner}
         </motion.p>
+        {principle.evidence && (
+          <motion.div {...fadeUp(0.12)} className="mt-6">
+            <EvidenceNote evidence={principle.evidence} />
+          </motion.div>
+        )}
       </header>
 
       {/* Image beside the definition, so the idea reads in one view */}
@@ -208,6 +233,18 @@ export function PrincipleArticle({
                 </Link>
               ))}
             </div>
+          </Row>
+        )}
+
+        {principle.sources.length > 0 && (
+          <Row label="Sources">
+            <ul className="max-w-[68ch] space-y-2.5 text-[16px] leading-[1.55] text-white/60 [overflow-wrap:anywhere]">
+              {principle.sources.map((s) => (
+                <li key={s}>
+                  <Source text={s} />
+                </li>
+              ))}
+            </ul>
           </Row>
         )}
       </div>

@@ -6,7 +6,10 @@ import { motion } from 'framer-motion'
 import { PrincipleCard } from './PrincipleCard'
 import { RESULTS_KEY } from './PrincipleModal'
 import {
+  EVIDENCE,
+  EVIDENCE_RATINGS,
   TYPE_LABELS,
+  type EvidenceRating,
   type LibraryTaxonomy,
   type PrincipleType,
   type PrincipleWithSlug,
@@ -20,6 +23,7 @@ interface Filters {
   situation: string | null
   goal: string | null
   type: TypeFilter
+  evidence: EvidenceRating | null
   tag: string | null
   q: string
 }
@@ -54,10 +58,12 @@ const termPatterns = (q: string) => {
 
 function readFilters(params: URLSearchParams): Filters {
   const type = params.get('type')
+  const evidence = params.get('evidence')
   return {
     situation: params.get('situation'),
     goal: params.get('goal'),
     type: type === 'ux_law' || type === 'cognitive_bias' || type === 'heuristic' ? type : 'all',
+    evidence: EVIDENCE_RATINGS.find((r) => r === evidence) ?? null,
     tag: params.get('tag'),
     q: params.get('q') ?? '',
   }
@@ -68,6 +74,7 @@ function writeUrl(f: Filters) {
   if (f.situation) params.set('situation', f.situation)
   if (f.goal) params.set('goal', f.goal)
   if (f.type !== 'all') params.set('type', f.type)
+  if (f.evidence) params.set('evidence', f.evidence)
   if (f.tag) params.set('tag', f.tag)
   if (f.q.trim()) params.set('q', f.q) // untrimmed, so the URL echo never eats a space mid-typing
   const qs = params.toString()
@@ -118,6 +125,7 @@ export function PrinciplesLibrary({
     situation: !!filters.situation,
     goal: !!filters.goal,
     type: filters.type !== 'all',
+    evidence: !!filters.evidence,
   })
   const [sheetOpen, setSheetOpen] = useState(false)
   // The list is already on screen when this component takes over from the fallback, so it only
@@ -139,6 +147,7 @@ export function PrinciplesLibrary({
   }, [paramString, onList])
 
   const hasTaxonomy = taxonomy.situations.length > 0
+  const hasEvidence = principles.some((p) => p.evidence)
 
   // Searchable text per principle, built once.
   const haystacks = useMemo(() => {
@@ -171,6 +180,7 @@ export function PrinciplesLibrary({
       if (f.situation && !facet?.situations.some((s) => s.id === f.situation)) return false
       if (f.goal && !facet?.goals.includes(f.goal)) return false
       if (f.type !== 'all' && p.type !== f.type) return false
+      if (f.evidence && p.evidence?.rating !== f.evidence) return false
       if (f.tag && !p.tags.some((t) => t.toLowerCase() === f.tag!.toLowerCase())) return false
       const terms = termPatterns(f.q)
       if (terms.length) {
@@ -249,13 +259,13 @@ export function PrinciplesLibrary({
   const situation = taxonomy.situations.find((s) => s.id === filters.situation) ?? null
   const goal = taxonomy.goals.find((g) => g.id === filters.goal) ?? null
   const anyActive =
-    !!filters.situation || !!filters.goal || !!filters.tag || filters.type !== 'all' || filters.q.trim() !== ''
+    !!filters.situation || !!filters.goal || !!filters.tag || !!filters.evidence || filters.type !== 'all' || filters.q.trim() !== ''
   // Badge on the mobile Filters button: everything set inside the sheet (search lives outside it).
-  const sheetCount = [filters.situation, filters.goal, filters.tag, filters.type !== 'all' ? filters.type : null].filter(
+  const sheetCount = [filters.situation, filters.goal, filters.tag, filters.evidence, filters.type !== 'all' ? filters.type : null].filter(
     Boolean,
   ).length
 
-  const reset = () => select({ situation: null, goal: null, type: 'all', tag: null, q: '' })
+  const reset = () => select({ situation: null, goal: null, type: 'all', evidence: null, tag: null, q: '' })
 
   const searchField = (
     <div className="relative">
@@ -346,7 +356,7 @@ export function PrinciplesLibrary({
 
   // A collapsible filter group. The header always shows the current choice, so nothing hides behind a fold.
   const section = (props: {
-    id: 'situation' | 'goal' | 'type'
+    id: 'situation' | 'goal' | 'type' | 'evidence'
     title: string
     value: string | null
     onClear: () => void
@@ -485,6 +495,34 @@ export function PrinciplesLibrary({
           </ul>
         ),
       })}
+      {hasEvidence &&
+        section({
+          id: 'evidence',
+          title: 'Evidence',
+          value: filters.evidence ? EVIDENCE[filters.evidence].label : null,
+          onClear: () => select({ evidence: null }),
+          children: (
+            <ul>
+              {radio({
+                key: 'any',
+                label: 'Any evidence',
+                count: countFor({ evidence: null }),
+                checked: !filters.evidence,
+                onSelect: () => select({ evidence: null }),
+              })}
+              {EVIDENCE_RATINGS.map((r) =>
+                radio({
+                  key: r,
+                  label: EVIDENCE[r].label,
+                  count: countFor({ evidence: r }),
+                  checked: filters.evidence === r,
+                  description: EVIDENCE[r].description,
+                  onSelect: () => select({ evidence: filters.evidence === r ? null : r }),
+                }),
+              )}
+            </ul>
+          ),
+        })}
       {filters.tag && (
         <div className="flex items-center gap-2 border-t border-white/[0.08] py-4">
           <span className="text-[13px] font-semibold uppercase tracking-[0.12em] text-steel-mist">Topic</span>
@@ -512,7 +550,7 @@ export function PrinciplesLibrary({
   )
 
   // One quiet line above the grid replaces the old results heading.
-  const summary = [situation?.label, goal?.label, filters.type !== 'all' ? TYPE_LABELS[filters.type] : null, filters.tag, filters.q.trim() ? `“${filters.q.trim()}”` : null].filter(Boolean)
+  const summary = [situation?.label, goal?.label, filters.type !== 'all' ? TYPE_LABELS[filters.type] : null, filters.evidence ? EVIDENCE[filters.evidence].label : null, filters.tag, filters.q.trim() ? `“${filters.q.trim()}”` : null].filter(Boolean)
 
   return (
     <div className={LAYOUT}>
@@ -560,7 +598,7 @@ export function PrinciplesLibrary({
 
         {results.length > 0 ? (
           <motion.div
-            key={`${filters.situation}|${filters.goal}|${filters.type}|${filters.tag}`}
+            key={`${filters.situation}|${filters.goal}|${filters.type}|${filters.evidence}|${filters.tag}`}
             initial={interacted && { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, ease }}

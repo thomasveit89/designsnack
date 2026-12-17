@@ -14,6 +14,15 @@ export interface Principle {
   tags: string[]
   category: string
   sources: string[]
+  /** How well research backs it. Null when it has no rating. */
+  evidence: PrincipleEvidence | null
+}
+
+export type EvidenceRating = 'established' | 'mixed' | 'limited' | 'contested' | 'rule-of-thumb'
+
+export interface PrincipleEvidence {
+  rating: EvidenceRating
+  why: string
 }
 
 export interface PrincipleExample {
@@ -45,6 +54,33 @@ export const TYPE_LABELS: Record<PrincipleType, string> = {
   cognitive_bias: 'Cognitive Bias',
   heuristic: 'Heuristic',
 }
+
+// ─── Evidence ratings ─────────────────────────────────────────────────────────
+
+export const EVIDENCE: Record<EvidenceRating, { label: string; description: string }> = {
+  established: {
+    label: 'Established',
+    description: 'Well supported by research. The effect can still be small or depend on the situation.',
+  },
+  mixed: {
+    label: 'Mixed evidence',
+    description: 'There is real research, but results differ or only support part of the idea.',
+  },
+  limited: {
+    label: 'Limited evidence',
+    description: 'Promising, but based on few studies, often by the same team.',
+  },
+  contested: {
+    label: 'Contested',
+    description: 'Newer or larger studies question the original finding.',
+  },
+  'rule-of-thumb': {
+    label: 'Rule of thumb',
+    description: 'Comes from experience rather than studies. It can still be good advice.',
+  },
+}
+
+export const EVIDENCE_RATINGS = Object.keys(EVIDENCE) as EvidenceRating[]
 
 // ─── Situations & goals (library navigation) ─────────────────────────────────
 

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import type { PrincipleWithSlug, PrincipleType } from '@/lib/principles-types'
 import { TYPE_LABELS } from '@/lib/principles-types'
+import { EvidenceLabel } from './EvidenceLabel'
 import { PrincipleArt } from './PrincipleArt'
 
 function typeBadge(type: PrincipleType) {
@@ -42,12 +43,13 @@ export function PrincipleCard({
       </div>
 
       <div className="flex flex-col gap-4 p-6">
-        <div className="flex items-center gap-2 flex-wrap">
+        <div className="flex flex-wrap items-center gap-x-3 gap-y-2">
           <span
             className={`inline-block px-2.5 py-1 text-[14px] font-semibold uppercase tracking-[0.12em] rounded-full border ${typeBadge(principle.type)}`}
           >
             {TYPE_LABELS[principle.type]}
           </span>
+          {principle.evidence && <EvidenceLabel rating={principle.evidence.rating} />}
         </div>
 
         <div>

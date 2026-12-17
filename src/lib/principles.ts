@@ -5,6 +5,7 @@ import type {
   PrincipleWithSlug,
   PrincipleType,
   PrincipleExample,
+  PrincipleEvidence,
   LibraryTaxonomy,
   PrincipleFacets,
 } from './principles-types'
@@ -74,20 +75,27 @@ function fromDb(db: DbPrinciple): Principle {
     tags: db.tags ?? [],
     category: db.category,
     sources: db.sources ?? [],
+    evidence: null,
   }
 }
 
 // ─── Fetch functions ──────────────────────────────────────────────────────────
 
 export async function fetchAllPrinciples(): Promise<PrincipleWithSlug[]> {
-  const { data, error } = await supabase
-    .from('principles')
-    .select('*')
-    .order('title')
+  const [{ data, error }, ratings] = await Promise.all([
+    supabase.from('principles').select('*').order('title'),
+    supabase.from('principle_evidence').select('principle_id, rating, why'),
+  ])
 
   if (error) throw new Error(`Failed to fetch principles: ${error.message}`)
 
-  return addSlugs((data as DbPrinciple[]).map(fromDb))
+  // Ratings are optional content: without them the page simply shows no label.
+  const evidence = new Map<string, PrincipleEvidence>(
+    (ratings.data ?? []).map((r) => [r.principle_id, { rating: r.rating, why: r.why }]),
+  )
+  return addSlugs(
+    (data as DbPrinciple[]).map((p) => ({ ...fromDb(p), evidence: evidence.get(p.id) ?? null })),
+  )
 }
 
 export async function fetchAllPrinciplesSafe(): Promise<PrincipleWithSlug[]> {
