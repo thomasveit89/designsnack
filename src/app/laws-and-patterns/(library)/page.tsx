@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Suspense } from 'react'
 import { fetchAllPrinciplesSafe, fetchLibraryTaxonomy } from '@/lib/principles'
-import { PrinciplesLibrary } from '@/components/laws/PrinciplesLibrary'
+import { PrinciplesLibrary, PrinciplesLibraryFallback } from '@/components/laws/PrinciplesLibrary'
 
 export const metadata: Metadata = {
   title: 'Laws & Patterns — DESIGNSNACK',
@@ -68,7 +68,7 @@ export default async function LawsAndPatternsPage() {
 
       {/* Principles grid */}
       <section className="px-5 pb-24 md:px-10 md:pb-32 lg:px-[84px] lg:pb-40">
-        <Suspense>
+        <Suspense fallback={<PrinciplesLibraryFallback principles={principles} />}>
           <PrinciplesLibrary principles={principles} taxonomy={taxonomy} />
         </Suspense>
       </section>

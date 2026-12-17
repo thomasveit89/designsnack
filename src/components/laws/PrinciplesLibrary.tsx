@@ -74,6 +74,36 @@ function writeUrl(f: Filters) {
   window.history.replaceState(null, '', qs ? `?${qs}` : window.location.pathname)
 }
 
+const LAYOUT =
+  'lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-14 xl:grid-cols-[300px_minmax(0,1fr)] xl:gap-20'
+const GRID = 'grid gap-4 sm:grid-cols-2 2xl:grid-cols-3'
+
+/**
+ * The full, unfiltered list. The page is prerendered without a query string, so this is what its HTML
+ * contains: every principle link is there for search engines and before JavaScript runs.
+ * Same layout as the library, so nothing jumps when the filters take over.
+ */
+export function PrinciplesLibraryFallback({ principles }: { principles: PrincipleWithSlug[] }) {
+  return (
+    <div className={LAYOUT}>
+      <div className="hidden lg:block" />
+      <div className="mb-6 h-12 lg:hidden" />
+      <div>
+        <p className="mb-5 flex min-h-8 items-center text-[16px] font-semibold text-white">
+          {principles.length} principles
+        </p>
+        <div className={GRID}>
+          {principles.map((principle) => (
+            <div key={principle.id}>
+              <PrincipleCard keepScroll principle={principle} />
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  )
+}
+
 export function PrinciplesLibrary({
   principles,
   taxonomy,
@@ -90,6 +120,9 @@ export function PrinciplesLibrary({
     type: filters.type !== 'all',
   })
   const [sheetOpen, setSheetOpen] = useState(false)
+  // The list is already on screen when this component takes over from the fallback, so it only
+  // fades in after a filter changes.
+  const [interacted, setInteracted] = useState(false)
   const resultsRef = useRef<HTMLDivElement>(null)
   const filtersRef = useRef(filters)
 
@@ -174,6 +207,7 @@ export function PrinciplesLibrary({
     const next = { ...filtersRef.current, ...patch }
     filtersRef.current = next
     setFilters(next)
+    setInteracted(true)
     writeUrl(next)
   }, [])
 
@@ -481,7 +515,7 @@ export function PrinciplesLibrary({
   const summary = [situation?.label, goal?.label, filters.type !== 'all' ? TYPE_LABELS[filters.type] : null, filters.tag, filters.q.trim() ? `“${filters.q.trim()}”` : null].filter(Boolean)
 
   return (
-    <div className="lg:grid lg:grid-cols-[280px_minmax(0,1fr)] lg:gap-14 xl:grid-cols-[300px_minmax(0,1fr)] xl:gap-20">
+    <div className={LAYOUT}>
       {/* Filter panel (desktop) */}
       <aside className="hidden lg:block" aria-label="Filter principles">
         <div className="sticky top-8 -mr-4 max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain pb-10 pr-4 [scrollbar-color:rgba(255,255,255,0.12)_transparent] [scrollbar-width:thin]">
@@ -527,15 +561,15 @@ export function PrinciplesLibrary({
         {results.length > 0 ? (
           <motion.div
             key={`${filters.situation}|${filters.goal}|${filters.type}|${filters.tag}`}
-            initial={{ opacity: 0, y: 12 }}
+            initial={interacted && { opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.35, ease }}
-            className="grid gap-4 sm:grid-cols-2 2xl:grid-cols-3"
+            className={GRID}
           >
             {results.map((principle, i) => (
               <motion.div
                 key={principle.id}
-                initial={{ opacity: 0, y: 16 }}
+                initial={interacted && { opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, ease, delay: Math.min(i * 0.03, 0.3) }}
               >
