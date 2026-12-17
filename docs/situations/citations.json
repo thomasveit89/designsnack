@@ -1,0 +1,482 @@
+{
+  "version": 1,
+  "status": "approved",
+  "note": "Full citations for thin source entries. Saved to the database on 2026-12-17.",
+  "tidy": [
+    {
+      "principle": "Aha! Moment",
+      "now": "Laura Klein (2013) - UX for Lean Startups",
+      "new": [
+        "Klein, L. (2013). UX for Lean Startups"
+      ]
+    },
+    {
+      "principle": "Attentional Bias",
+      "now": "Psychology of Attention (2006)",
+      "new": [
+        "Styles, E. A. (2006). The Psychology of Attention"
+      ]
+    },
+    {
+      "principle": "Authority Bias",
+      "now": "Robert Cialdini (1984)",
+      "new": [
+        "Cialdini, R. B. Influence: The Psychology of Persuasion (first published in 1984)"
+      ]
+    },
+    {
+      "principle": "Authority Bias",
+      "now": "Stanley Milgram (1963)",
+      "new": [
+        "Milgram, S. (1963). Behavioral study of obedience"
+      ]
+    },
+    {
+      "principle": "Automation Bias",
+      "now": "Skitka, Mosier & Burdick (1999), Does automation bias decision-making?",
+      "new": [
+        "Skitka, L. J., Mosier, K. L., & Burdick, M. (1999). Does automation bias decision-making?"
+      ]
+    },
+    {
+      "principle": "Automation Bias",
+      "now": "Goddard, Roudsari & Wyatt (2012), Automation bias: a systematic review",
+      "new": [
+        "Goddard, K., Roudsari, A., & Wyatt, J. C. (2012). Automation bias: A systematic review of frequency, effect mediators, and mitigators"
+      ]
+    },
+    {
+      "principle": "Backfire Effect",
+      "now": "Brendan Nyhan & Jason Reifler (2010) - 'When Corrections Fail: The Persistence of Political Misperceptions'",
+      "new": [
+        "Nyhan, B., & Reifler, J. (2010). When corrections fail: The persistence of political misperceptions"
+      ]
+    },
+    {
+      "principle": "Change Blindness",
+      "now": "Rensink, O'Regan & Clark (1997), To See or Not to See",
+      "new": [
+        "Rensink, R. A., O'Regan, J. K., & Clark, J. J. (1997). To see or not to see: The need for attention to perceive changes in scenes"
+      ]
+    },
+    {
+      "principle": "Change Blindness",
+      "now": "Simons & Levin (1998), Failure to detect changes to people during a real-world interaction",
+      "new": [
+        "Simons, D. J., & Levin, D. T. (1998). Failure to detect changes to people during a real-world interaction"
+      ]
+    },
+    {
+      "principle": "Commitment and Consistency Principle",
+      "now": "Robert B. Cialdini (1984)",
+      "new": [
+        "Cialdini, R. B. Influence: The Psychology of Persuasion (first published in 1984)"
+      ]
+    },
+    {
+      "principle": "Contrast Principle",
+      "now": "Steve Krug (2000)",
+      "new": [
+        "Krug, S. (2000). Don't Make Me Think"
+      ]
+    },
+    {
+      "principle": "Curb-Cut Effect",
+      "now": "Blackwell (2017), The Curb-Cut Effect, Stanford Social Innovation Review",
+      "new": [
+        "Blackwell, A. G. (2017). The Curb-Cut Effect. Stanford Social Innovation Review"
+      ]
+    },
+    {
+      "principle": "Curb-Cut Effect",
+      "now": "Gernsbacher (2015), Video Captions Benefit Everyone",
+      "new": [
+        "Gernsbacher, M. A. (2015). Video captions benefit everyone"
+      ]
+    },
+    {
+      "principle": "Curiosity Gap",
+      "now": "George Loewenstein (1994) - The psychology of curiosity: A review and reinterpretation",
+      "new": [
+        "Loewenstein, G. (1994). The psychology of curiosity: A review and reinterpretation"
+      ]
+    },
+    {
+      "principle": "Curse of Knowledge",
+      "now": "The Design of Everyday Things - Don Norman",
+      "new": [
+        "Norman, D. A. (1988). The Design of Everyday Things"
+      ]
+    },
+    {
+      "principle": "Decision Fatigue",
+      "now": "John Tierney (2011)",
+      "new": [
+        "Tierney, J. (2011). Do You Suffer From Decision Fatigue? The New York Times Magazine"
+      ]
+    },
+    {
+      "principle": "Decision Fatigue",
+      "now": "Ego Depletion by Roy F. Baumeister",
+      "new": [
+        "Baumeister, R. F., Bratslavsky, E., Muraven, M., & Tice, D. M. (1998). Ego depletion: Is the active self a limited resource?"
+      ]
+    },
+    {
+      "principle": "Discoverability",
+      "now": "Don Norman (2013) - The Design of Everyday Things",
+      "new": [
+        "Norman, D. A. (2013). The Design of Everyday Things (revised edition)"
+      ]
+    },
+    {
+      "principle": "Doherty Threshold",
+      "now": "Doherty & Thadani (1982), The Economic Value of Rapid Response Time, IBM",
+      "new": [
+        "Doherty, W. J., & Thadani, A. J. (1982). The Economic Value of Rapid Response Time. IBM"
+      ]
+    },
+    {
+      "principle": "Error Prevention",
+      "now": "https://www.nngroup.com/articles/slips/",
+      "new": [
+        "Laubheimer, P. (2015). Preventing User Errors: Avoiding Unconscious Slips. https://www.nngroup.com/articles/slips/"
+      ]
+    },
+    {
+      "principle": "Expectations Bias",
+      "now": "Norman, D. (1988) - Design of Everyday Things",
+      "new": [
+        "Norman, D. A. (1988). The Design of Everyday Things"
+      ]
+    },
+    {
+      "principle": "Familiarity Bias",
+      "now": "Norman, Donald A. (1988). The Design of Everyday Things",
+      "new": [
+        "Norman, D. A. (1988). The Design of Everyday Things"
+      ]
+    },
+    {
+      "principle": "Feedback Loop Principle",
+      "now": "Donald Norman (1988) - The Design of Everyday Things",
+      "new": [
+        "Norman, D. A. (1988). The Design of Everyday Things"
+      ]
+    },
+    {
+      "principle": "Flow State",
+      "now": "Mihaly Csikszentmihalyi (1990) - Flow: The Psychology of Optimal Experience",
+      "new": [
+        "Csikszentmihalyi, M. (1990). Flow: The Psychology of Optimal Experience"
+      ]
+    },
+    {
+      "principle": "Goodhart's Law",
+      "now": "Goodhart (1975), Problems of Monetary Management: The U.K. Experience",
+      "new": [
+        "Goodhart, C. A. E. (1975). Problems of Monetary Management: The U.K. Experience"
+      ]
+    },
+    {
+      "principle": "Goodhart's Law",
+      "now": "Strathern (1997), 'Improving ratings': audit in the British University system",
+      "new": [
+        "Strathern, M. (1997). 'Improving ratings': Audit in the British University system"
+      ]
+    },
+    {
+      "principle": "Halo Effect",
+      "now": "Edward Thorndike (1920)",
+      "new": [
+        "Thorndike, E. L. (1920). A constant error in psychological ratings"
+      ]
+    },
+    {
+      "principle": "Halo Effect",
+      "now": "The Halo Effect: Evidence for Unconscious Alteration of Judgments (Nisbett and Wilson, 1977)",
+      "new": [
+        "Nisbett, R. E., & Wilson, T. D. (1977). The halo effect: Evidence for unconscious alteration of judgments"
+      ]
+    },
+    {
+      "principle": "Halo Effect",
+      "now": "The Halo Effect: ... and the Eight Other Business Delusions That Deceive Managers (Rosenzweig, 2007)",
+      "new": [
+        "Rosenzweig, P. (2007). The Halo Effect: ... and the Eight Other Business Delusions That Deceive Managers"
+      ]
+    },
+    {
+      "principle": "Hindsight Bias",
+      "now": "Roese NJ, Vohs KD (2012) 'Hindsight Bias', Perspectives on Psychological Science",
+      "new": [
+        "Roese, N. J., & Vohs, K. D. (2012). Hindsight bias. Perspectives on Psychological Science"
+      ]
+    },
+    {
+      "principle": "Hyperbolic Discounting",
+      "now": "Behavioural Economics: A Very Short Introduction by Michelle Baddeley",
+      "new": [
+        "Baddeley, M. (2017). Behavioural Economics: A Very Short Introduction"
+      ]
+    },
+    {
+      "principle": "Hyperbolic Discounting",
+      "now": "Predictably Irrational: The Hidden Forces That Shape Our Decisions by Dan Ariely",
+      "new": [
+        "Ariely, D. (2008). Predictably Irrational: The Hidden Forces That Shape Our Decisions"
+      ]
+    },
+    {
+      "principle": "Internal Trigger",
+      "now": "Nir Eyal (2014), Hooked: How to Build Habit-Forming Products",
+      "new": [
+        "Eyal, N. (2014). Hooked: How to Build Habit-Forming Products"
+      ]
+    },
+    {
+      "principle": "Investment Loops",
+      "now": "Nir Eyal (2014), Hooked: How to Build Habit-Forming Products",
+      "new": [
+        "Eyal, N. (2014). Hooked: How to Build Habit-Forming Products"
+      ]
+    },
+    {
+      "principle": "Variable Reward Principle",
+      "now": "Nir Eyal (2014) - Hooked: How to Build Habit-Forming Products",
+      "new": [
+        "Eyal, N. (2014). Hooked: How to Build Habit-Forming Products"
+      ]
+    },
+    {
+      "principle": "Law of Common Region",
+      "now": "Palmer (1992), Common region: A new principle of perceptual grouping",
+      "new": [
+        "Palmer, S. E. (1992). Common region: A new principle of perceptual grouping"
+      ]
+    },
+    {
+      "principle": "Mental Model Principle",
+      "now": "Steve Krug (2000)",
+      "new": [
+        "Krug, S. (2000). Don't Make Me Think"
+      ]
+    },
+    {
+      "principle": "Nudging Principle",
+      "now": "Nudge by Thaler and Sunstein",
+      "new": [
+        "Thaler, R. H., & Sunstein, C. R. (2008). Nudge: Improving decisions about health, wealth, and happiness"
+      ]
+    },
+    {
+      "principle": "Paradox of the Active User",
+      "now": "Carroll & Rosson (1987), Paradox of the Active User, in Interfacing Thought",
+      "new": [
+        "Carroll, J. M., & Rosson, M. B. (1987). Paradox of the active user. In Interfacing Thought"
+      ]
+    },
+    {
+      "principle": "Paradox of the Active User",
+      "now": "https://www.nngroup.com/articles/paradox-of-the-active-user/",
+      "new": [
+        "Nielsen, J. (1998). Paradox of the Active User. https://www.nngroup.com/articles/paradox-of-the-active-user/"
+      ]
+    },
+    {
+      "principle": "Postel's Law",
+      "now": "Postel (1980), RFC 761: Transmission Control Protocol",
+      "new": [
+        "Postel, J. (1980). RFC 761: Transmission Control Protocol"
+      ]
+    },
+    {
+      "principle": "Postel's Law",
+      "now": "Thomson & Schinazi (2023), RFC 9413: Maintaining Robust Protocols",
+      "new": [
+        "Thomson, M., & Schinazi, D. (2023). RFC 9413: Maintaining Robust Protocols"
+      ]
+    },
+    {
+      "principle": "Principle of Reciprocity",
+      "now": "Robert Cialdini (1984) - Influence: The Psychology of Persuasion",
+      "new": [
+        "Cialdini, R. B. Influence: The Psychology of Persuasion (first published in 1984)"
+      ]
+    },
+    {
+      "principle": "Progressive Disclosure",
+      "now": "https://www.nngroup.com/articles/progressive-disclosure/",
+      "new": [
+        "Nielsen, J. (2006). Progressive Disclosure. https://www.nngroup.com/articles/progressive-disclosure/"
+      ]
+    },
+    {
+      "principle": "Provide Exit Points",
+      "now": "Steve Krug (2000) - Don't Make Me Think",
+      "new": [
+        "Krug, S. (2000). Don't Make Me Think"
+      ]
+    },
+    {
+      "principle": "Recognition over Recall",
+      "now": "https://www.nngroup.com/articles/recognition-and-recall/",
+      "new": [
+        "Budiu, R. Memory Recognition and Recall in User Interfaces. https://www.nngroup.com/articles/recognition-and-recall/"
+      ]
+    },
+    {
+      "principle": "Scarcity Principle",
+      "now": "Robert Cialdini (1984)",
+      "new": [
+        "Cialdini, R. B. Influence: The Psychology of Persuasion (first published in 1984)"
+      ]
+    },
+    {
+      "principle": "Scarcity Principle",
+      "now": "Scarcity Effects on Value: A Quantitative Review of the Commodity Theory Literature by Lynn (1991)",
+      "new": [
+        "Lynn, M. (1991). Scarcity effects on value: A quantitative review of the commodity theory literature"
+      ]
+    },
+    {
+      "principle": "Sensory Adaptation",
+      "now": "Designing with the Mind in Mind by Jeff Johnson",
+      "new": [
+        "Johnson, J. (2010). Designing with the Mind in Mind"
+      ]
+    },
+    {
+      "principle": "Social Proof",
+      "now": "Influence: The Psychology of Persuasion - Robert B. Cialdini",
+      "new": [
+        "Cialdini, R. B. Influence: The Psychology of Persuasion (first published in 1984)"
+      ]
+    },
+    {
+      "principle": "Variable Reward Principle",
+      "now": "B.F. Skinner (1938)",
+      "new": [
+        "Skinner, B. F. (1938). The Behavior of Organisms"
+      ]
+    },
+    {
+      "principle": "Visual Hierarchy",
+      "now": "Research Study - U.S. Department of Health and Human Services: The Research-Based Web Design & Usability Guidelines",
+      "new": [
+        "U.S. Department of Health and Human Services (2006). Research-Based Web Design & Usability Guidelines"
+      ]
+    },
+    {
+      "principle": "Weber's Law",
+      "now": "Ernst Heinrich Weber (1834)",
+      "new": [
+        "Weber, E. H. (1834). De pulsu, resorptione, auditu et tactu"
+      ]
+    }
+  ],
+  "replace": [
+    {
+      "principle": "Anchoring Bias",
+      "now": "https://thedecisionlab.com/biases/anchoring-bias",
+      "new": [
+        "Tversky, A., & Kahneman, D. (1974). Judgment under uncertainty: Heuristics and biases. Science"
+      ],
+      "why": "The original study instead of a web summary."
+    },
+    {
+      "principle": "Backfire Effect",
+      "now": "David McRaney - 'You Are Not So Smart: Why You Have Too Many Friends on Facebook, Why Your Memory Is Mostly Fiction, and 46 Other Ways You're Deluding Yourself'",
+      "new": [
+        "Wood, T., & Porter, E. (2019). The elusive backfire effect"
+      ],
+      "why": "The large follow-up study behind the \"contested\" rating, instead of a popular book."
+    },
+    {
+      "principle": "Commitment and Consistency Principle",
+      "now": "Designing with the Mind in Mind by Jeff Johnson",
+      "new": [
+        "Burger, J. M. (1999). The foot-in-the-door compliance procedure"
+      ],
+      "why": "The review behind the rating, instead of a general design book."
+    },
+    {
+      "principle": "Decision Fatigue",
+      "now": "The Paradox of Choice – Why More Is Less by Barry Schwartz",
+      "new": [
+        "Vohs, K. D., et al. (2021). A multisite preregistered paradigmatic test of the ego-depletion effect"
+      ],
+      "why": "Schwartz writes about too much choice, not fatigue. This is the large test behind the rating."
+    },
+    {
+      "principle": "Dunning-Kruger Effect",
+      "now": "https://www.verywellmind.com/an-overview-of-the-dunning-kruger-effect-4160740",
+      "new": [
+        "Kruger, J., & Dunning, D. (1999). Unskilled and unaware of it: How difficulties in recognizing one's own incompetence lead to inflated self-assessments",
+        "Gignac, G. E., & Zajenkowski, M. (2020). The Dunning-Kruger effect is (mostly) a statistical artefact"
+      ],
+      "why": "The original study and its main criticism instead of a web summary."
+    },
+    {
+      "principle": "Jakob's Law",
+      "now": "https://lawsofux.com/jakobs-law/",
+      "new": [
+        "Nielsen, J. (2000). End of Web Design. https://www.nngroup.com/articles/end-of-web-design/"
+      ],
+      "why": "Nielsen's own article instead of a web summary."
+    },
+    {
+      "principle": "Loss Aversion",
+      "now": "https://www.behavioraleconomics.com/resources/mini-encyclopedia-of-be/loss-aversion/",
+      "new": [
+        "Kahneman, D., & Tversky, A. (1979). Prospect theory: An analysis of decision under risk"
+      ],
+      "why": "The original paper instead of a web summary."
+    },
+    {
+      "principle": "Miller's Rule",
+      "now": "https://www.nngroup.com/articles/chunking/",
+      "new": [
+        "Miller, G. A. (1956). The magical number seven, plus or minus two",
+        "Cowan, N. (2001). The magical number 4 in short-term memory"
+      ],
+      "why": "The two papers behind the rating instead of a web article."
+    },
+    {
+      "principle": "Social Proof",
+      "now": "Robert Cialdini (1984)",
+      "new": [
+        "Bohner, G., & Schlüter, L. E. (2014). A room with a viewpoint revisited"
+      ],
+      "why": "Cialdini's book is listed twice. This replaces the duplicate with a study behind the rating."
+    },
+    {
+      "principle": "Sunk Cost Fallacy",
+      "now": "https://thedecisionlab.com/biases/the-sunk-cost-fallacy",
+      "new": [
+        "Arkes, H. R., & Blumer, C. (1985). The psychology of sunk cost"
+      ],
+      "why": "The original study instead of a web summary."
+    },
+    {
+      "principle": "Zeigarnik Effect",
+      "now": "https://lawsofux.com/zeigarnik-effect/",
+      "new": [
+        "Ghibellini, R., & Meier, B. (2025). Interruption, recall and resumption: A meta-analysis of the Zeigarnik and Ovsiankina effects"
+      ],
+      "why": "The meta-analysis behind the rating instead of a web summary."
+    },
+    {
+      "principle": "Curiosity Gap",
+      "now": "Farley, J. (2016) - The Curiosity Gap: How to Intrigue Your Audience",
+      "new": [],
+      "why": "I could not find this source."
+    },
+    {
+      "principle": "Spark Effect",
+      "now": "The Art of User Motivation (2015)",
+      "new": [],
+      "why": "I could not find this source."
+    }
+  ]
+}
