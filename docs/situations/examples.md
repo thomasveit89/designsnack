@@ -912,7 +912,7 @@ Proposals from a well-known designer get approved without scrutiny.
 
 **Navigation and information architecture**  
 Your main navigation has grown to 12 top-level items as every team added its section.  
-→ Group items into 5–7 categories people would actually look for, and move rarely used ones into a secondary menu. Fewer, clearer choices make each visit faster.
+→ Group items into categories people would actually look for, and move rarely used ones into a secondary menu. Test the labels: clear names matter more than an exact number of items.
 
 **Search and filtering**  
 Your search page shows 15 filter groups at once.  
@@ -1472,7 +1472,7 @@ Your settings page has grown to 40 options.
 
 **Onboarding and first use**  
 Your app asks for notification and location permissions on first launch.  
-→ Ask at the moment the permission is needed and the benefit is obvious, like location when someone first searches nearby. Asking upfront without context gets far more refusals.
+→ Ask at the moment the permission is needed and the benefit is obvious, like location when someone first searches nearby. Asked upfront, people can't tell what they'd get in return.
 
 **Forms and data entry**  
 A sign-up form has fields that only apply to some people, like company details.  

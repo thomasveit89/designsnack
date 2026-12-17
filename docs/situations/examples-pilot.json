@@ -12,7 +12,7 @@
         {
           "situation": "navigation",
           "scenario": "Your main navigation has grown to 12 top-level items as every team added its section.",
-          "guidance": "Group items into 5–7 categories people would actually look for, and move rarely used ones into a secondary menu. Fewer, clearer choices make each visit faster.",
+          "guidance": "Group items into categories people would actually look for, and move rarely used ones into a secondary menu. Test the labels: clear names matter more than an exact number of items.",
           "basis": "practice"
         },
         {
@@ -236,7 +236,7 @@
         {
           "situation": "onboarding",
           "scenario": "Your app asks for notification and location permissions on first launch.",
-          "guidance": "Ask at the moment the permission is needed and the benefit is obvious, like location when someone first searches nearby. Asking upfront without context gets far more refusals.",
+          "guidance": "Ask at the moment the permission is needed and the benefit is obvious, like location when someone first searches nearby. Asked upfront, people can't tell what they'd get in return.",
           "basis": "practice"
         },
         {
