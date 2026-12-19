@@ -16,6 +16,14 @@ export const feedItems: FeedItem[] = [
     src: '/assets/feed/designsnack-posters.gif',
   },
   {
+    id: 'paint-cat',
+    type: 'video',
+    title: 'Paint Cat',
+    src: '/assets/feed/paint-cat.mp4',
+    poster: '/assets/feed/paint-cat-poster.jpg',
+    href: 'https://thomasveit89.github.io/paint-cat/',
+  },
+  {
     id: 'empire-builder',
     type: 'video',
     title: 'Empire Builder',
