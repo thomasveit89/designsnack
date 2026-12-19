@@ -1,10 +1,11 @@
 import { NextResponse } from 'next/server'
 
 const GITHUB_USERNAME = 'thomasveit89'
-const MAX_COMMITS = 3
-// Look at a few more push events than we need, so merge commits or
-// private/deleted repos can be skipped without leaving empty slots.
-const MAX_PUSH_EVENTS = 6
+// One card per repo: the most recently pushed public repos, newest first.
+const MAX_REPOS = 6
+// How long the repo list and each repo's latest commits stay cached.
+// Each refresh costs 1 + MAX_REPOS requests.
+const REVALIDATE_SECONDS = 600
 
 // Optional. Unauthenticated requests are limited to 60 per hour per IP,
 // which can be tight on shared hosting IPs.
@@ -25,44 +26,51 @@ export type CommitData = {
   date: string
 }
 
-type PushEvent = {
-  type: string
-  created_at: string
-  repo: { name: string }
-  // GitHub no longer includes `commits` in push event payloads,
-  // so only the head sha of the push is available.
-  payload: { head?: string }
+type Repo = {
+  name: string
+  full_name: string
+  html_url: string
+  fork: boolean
+  archived: boolean
+  private: boolean
+  default_branch: string
 }
 
-type CommitResponse = {
-  commit: { message: string }
+type RepoCommit = {
+  sha: string
+  commit: {
+    message: string
+    author: { date: string } | null
+    committer: { date: string } | null
+  }
 }
 
-async function fetchCommit(event: PushEvent): Promise<CommitData | null> {
-  const repoName = event.repo.name
-  const head = event.payload.head
-  if (!head) return null
-
+async function fetchLatestCommit(repo: Repo): Promise<CommitData | null> {
   try {
+    // The repos endpoint does not list the commits themselves, so ask for a
+    // few from the default branch and skip merge commits.
     const res = await fetch(
-      `https://api.github.com/repos/${repoName}/commits/${head}`,
-      // A commit never changes, so it can be cached for a long time.
-      { next: { revalidate: 86400 }, headers: GITHUB_HEADERS }
+      `https://api.github.com/repos/${repo.full_name}/commits?sha=${encodeURIComponent(repo.default_branch)}&per_page=5`,
+      { next: { revalidate: REVALIDATE_SECONDS }, headers: GITHUB_HEADERS }
     )
     if (!res.ok) return null
 
-    const data: CommitResponse = await res.json()
-    const message = data.commit.message.split('\n')[0]
-    if (message.startsWith('Merge')) return null
-
-    return {
-      sha: head.slice(0, 7),
-      message,
-      repo: repoName,
-      repoShort: repoName.split('/')[1] ?? repoName,
-      repoUrl: `https://github.com/${repoName}`,
-      date: event.created_at,
+    const commits: RepoCommit[] = await res.json()
+    for (const c of commits) {
+      const message = c.commit.message.split('\n')[0]
+      if (message.startsWith('Merge')) continue
+      const date = c.commit.committer?.date ?? c.commit.author?.date
+      if (!date) continue
+      return {
+        sha: c.sha.slice(0, 7),
+        message,
+        repo: repo.full_name,
+        repoShort: repo.name,
+        repoUrl: repo.html_url,
+        date,
+      }
     }
+    return null
   } catch {
     return null
   }
@@ -70,32 +78,27 @@ async function fetchCommit(event: PushEvent): Promise<CommitData | null> {
 
 export async function GET() {
   try {
-    const eventsRes = await fetch(
-      `https://api.github.com/users/${GITHUB_USERNAME}/events/public?per_page=30`,
-      { next: { revalidate: 300 }, headers: GITHUB_HEADERS }
+    // The public events feed was used before, but it only covers recent
+    // activity and one busy repo can fill it, so the other repos never
+    // showed up. The repo list sorted by last push covers all of them.
+    const reposRes = await fetch(
+      `https://api.github.com/users/${GITHUB_USERNAME}/repos?type=owner&sort=pushed&direction=desc&per_page=30`,
+      { next: { revalidate: REVALIDATE_SECONDS }, headers: GITHUB_HEADERS }
     )
 
-    if (!eventsRes.ok) {
+    if (!reposRes.ok) {
       return NextResponse.json({ commits: [] })
     }
 
-    const events: PushEvent[] = await eventsRes.json()
+    const repos: Repo[] = await reposRes.json()
+    const candidates = repos
+      .filter((r) => !r.fork && !r.archived && !r.private)
+      .slice(0, MAX_REPOS)
 
-    const pushEvents = events
-      .filter((e) => e.type === 'PushEvent' && e.payload.head)
-      .slice(0, MAX_PUSH_EVENTS)
-
-    const results = await Promise.all(pushEvents.map(fetchCommit))
-
-    // Events are newest first; Promise.all keeps that order.
-    const seen = new Set<string>()
-    const commits: CommitData[] = []
-    for (const commit of results) {
-      if (!commit || seen.has(commit.sha)) continue
-      seen.add(commit.sha)
-      commits.push(commit)
-      if (commits.length >= MAX_COMMITS) break
-    }
+    const results = await Promise.all(candidates.map(fetchLatestCommit))
+    const commits = results
+      .filter((c): c is CommitData => c !== null)
+      .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
 
     return NextResponse.json({ commits })
   } catch {

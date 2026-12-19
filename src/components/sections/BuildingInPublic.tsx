@@ -130,8 +130,6 @@ function CommitCardItem({ commit, index }: { commit: CommitData; index: number }
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-60px' })
 
-  const repoShort = commit.repo.split('/')[1] ?? commit.repo
-
   return (
     <motion.a
       ref={ref}
@@ -164,7 +162,7 @@ function CommitCardItem({ commit, index }: { commit: CommitData; index: number }
         <svg width="12" height="12" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
           <path d="M15.698 7.287 8.712.302a1.03 1.03 0 0 0-1.457 0l-1.45 1.45 1.84 1.84a1.223 1.223 0 0 1 1.55 1.56l1.773 1.774a1.224 1.224 0 0 1 1.267 2.025 1.226 1.226 0 0 1-2.002-1.317L8.58 5.888v4.261a1.226 1.226 0 1 1-1.006-.036V5.86a1.226 1.226 0 0 1-.647-1.611L5.093 2.413.302 7.203a1.03 1.03 0 0 0 0 1.457l6.986 6.986a1.03 1.03 0 0 0 1.456 0l6.953-6.953a1.031 1.031 0 0 0 0-1.406z" />
         </svg>
-        <span>{repoShort}</span>
+        <span>{commit.repoShort}</span>
         <span className="text-white/15">·</span>
         <span className="font-mono text-[12px] text-white/30 bg-white/5 px-1.5 py-0.5 rounded">
           {commit.sha}
@@ -178,8 +176,9 @@ function CommitCardItem({ commit, index }: { commit: CommitData; index: number }
 
 // ─── Section ─────────────────────────────────────────────────────────────────
 
-// Positions in the interleaved list where commit cards appear (0-indexed)
-const COMMIT_AT = [2, 4, 6] as const
+// Positions in the interleaved list where commit cards appear (0-indexed).
+// One card per repo, so keep this in step with MAX_REPOS in the API route.
+const COMMIT_AT = [1, 4, 6, 9, 11, 14] as const
 
 type GridSlot =
   | { kind: 'feed'; item: FeedItem; feedIndex: number }
@@ -265,7 +264,7 @@ export function BuildingInPublic() {
           }
           const commit = commits[ci]
           if (!commit) return null
-          return <CommitCardItem key={commit.sha} commit={commit} index={i} />
+          return <CommitCardItem key={commit.repo} commit={commit} index={i} />
         })}
       </div>
     </section>
