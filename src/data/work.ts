@@ -51,15 +51,15 @@ export const caseStudies: CaseStudy[] = [
     slug: 'laws-and-patterns',
     title: 'Laws & Patterns',
     oneLiner:
-      'A reference tool for 100+ UX laws, cognitive biases, and design heuristics – iOS app and web.',
+      'A reference tool for 110 UX laws, cognitive biases, and design heuristics – native iPhone app and web.',
     meta: {
       role: 'Designer + Developer',
       duration: '4 months',
-      year: '2025',
+      year: '2025–26',
       type: 'Self-initiated',
     },
     heroImage: '/assets/work/laws-and-patterns/laws-and-patterns.webp',
-    tools: ['Figma', 'React Native', 'Nativewind', 'Custom CLI', 'Supabase', 'Vercel'],
+    tools: ['Figma', 'SwiftUI', 'Next.js', 'Custom CLI', 'Supabase', 'Vercel', 'Claude Code', 'Grok Imagine', 'HyperFrames'],
     url: 'https://apps.apple.com/ch/app/designsnack-laws-patterns/id6754067995',
     urlLabel: 'App Store',
     nextSlug: 'amboss',

@@ -32,12 +32,12 @@ const projects = [
     slug: '/work/laws-and-patterns',
     title: 'Laws & Patterns',
     description:
-      'Designed and built a reference tool for 100+ UX laws and cognitive biases – iOS app and web.',
-    tag: 'Self-initiated · 2025',
+      'Designed and built a reference tool for 110 UX laws and cognitive biases – native iPhone app and web.',
+    tag: 'Self-initiated · 2025–26',
     bg: '#0d0d14',
     dark: true,
     image: '/assets/work/laws-and-patterns/laws-and-patterns.webp',
-    video: '/assets/work/laws-and-patterns/laws-and-patterns.mp4',
+    video: '/assets/work/laws-and-patterns/laws-and-patterns-loop.mp4',
   },
   {
     id: 'amboss',

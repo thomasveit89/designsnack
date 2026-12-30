@@ -45,7 +45,7 @@ export const feedItems: FeedItem[] = [
     id: 'laws-and-patterns',
     type: 'video',
     title: 'Laws & Patterns',
-    src: '/assets/feed/laws-and-patterns.mp4',
+    src: '/assets/feed/laws-and-patterns-2.mp4',
   },
   {
     id: 'design-system',

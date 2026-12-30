@@ -5,10 +5,10 @@ import { CaseStudyBody, Intro, Chapter, Closing } from '@/components/work/CaseSt
 
 export const metadata: Metadata = {
   title: 'Laws & Patterns — DESIGNSNACK',
-  description: 'A reference tool for 100+ UX laws, cognitive biases, and design heuristics – iOS app and web.',
+  description: 'A reference tool for 110 UX laws, cognitive biases, and design heuristics – native iPhone app and web.',
   openGraph: {
     title: 'Laws & Patterns — DESIGNSNACK',
-    description: 'A reference tool for 100+ UX laws, cognitive biases, and design heuristics – iOS app and web.',
+    description: 'A reference tool for 110 UX laws, cognitive biases, and design heuristics – native iPhone app and web.',
     url: 'https://designsnack.ch/work/laws-and-patterns',
   },
 }
@@ -58,9 +58,29 @@ export default function LawsAndPatternsPage() {
           was purely strategic, and it&apos;s already paying off.
         </Chapter>
 
+        <Chapter heading="Version 2.0 does less">
+          The first app had quizzes, flashcards and a paywall. For 2.0 I removed all of it and
+          kept the library. I replaced the React Native app with a native one in SwiftUI, with no
+          account, no ads and no tracking. Everything ships inside the app, so it works offline. And
+          it&apos;s completely free.
+        </Chapter>
+
+        <Chapter heading="One image per law">
+          All 110 principles now have their own image, in one consistent style: dark clay with a
+          single blue accent. Each one also shows how strong the research behind it is, because not
+          every famous UX law is equally well proven.
+        </Chapter>
+
+        <Chapter heading="Built with two AIs">
+          Claude Code wrote the Swift code and Grok Imagine created the images, side by side in
+          Herdr. The video above is made with code too, including its soundtrack. My part was
+          deciding what to build, what to cut, and when it felt right.
+        </Chapter>
+
         <Closing>
-          The iOS app is live on the App Store. The web version is integrated into this site. 100+
-          principles across UX laws, cognitive biases, and Gestalt. A reference I use myself.
+          The app is free on the App Store for iPhones with iOS 26 or later. The web version is
+          integrated into this site. 110 principles across UX laws, cognitive biases, and
+          heuristics. A reference I use myself.
         </Closing>
       </CaseStudyBody>
     </CaseStudyLayout>
