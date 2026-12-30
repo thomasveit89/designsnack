@@ -99,7 +99,11 @@ export function About() {
               design at full depth and build at full speed.
             </p>
             <p>
-              When I&apos;m not designing or building, I&apos;m travelling (40 countries and
+              When I&apos;m not designing or building, I&apos;m{' '}
+              <ActivityWord name="travel" current={activity} onChange={changeActivity}>
+                travelling
+              </ActivityWord>{' '}
+              (40 countries and
               counting),{' '}
               <ActivityWord name="football" current={activity} onChange={changeActivity}>
                 coaching football

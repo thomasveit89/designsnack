@@ -7,7 +7,8 @@ import { useEffect, useRef, useState } from 'react'
  * Everything is drawn on one canvas at the sprite's native resolution.
  *
  * Sprite sheet (tommy-pixel.png): three 199x241 frames (rest, blink, brows up)
- * followed by eight 17x17 football frames along the top.
+ * followed by eight 17x17 football frames along the top. Below the ball: 24 plane
+ * views (34x26, four per row), then four 47x4 eye strips looking left to right.
  */
 const W = 199
 const H = 241
@@ -39,7 +40,15 @@ const DRAIN_MS = 600
 const TOUCH_EVERY = 7000
 const WATER = { foam: [228, 235, 239], light: [118, 139, 155], mid: [70, 92, 109], deep: [42, 58, 72] }
 
-export type PortraitActivity = 'football' | 'surf'
+// Travelling: the plane circles the head. Angle 0 is on the right, a quarter turn is behind.
+const PLANE = { w: 34, h: 26, views: 24 }
+const ORBIT = { y: 62, rx: 86, ry: 45, ms: 5200 }
+const TRAIL = 3.9 // length of the dashed route, in radians
+const DASH = 0.15
+const EYES = { x: 72, y: 50, w: 47, h: 4, sheetY: 180 }
+const REST_EYES = -1
+
+export type PortraitActivity = 'football' | 'surf' | 'travel'
 
 type Spark = {
   x: number
@@ -169,6 +178,9 @@ export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelP
     let bounces = 0
     let sparks: Spark[] = []
     let surf: Surf | null = null
+    let looks: HTMLCanvasElement | null = null // rest frame with each eye direction
+    let flight: number | null = null // start time
+    let planeAt = { x: 0, y: 0 }
     let flow = 0 // distance the water has streamed past
     let lastNow = 0
     let nextSpray = 0
@@ -218,6 +230,15 @@ export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelP
           ...BLOCKS.map((n) => mosaic(photoData, n)),
           ...[...BLOCKS].reverse().map((n) => mosaic(spriteData, n)),
         ]
+        const eyes = makeCanvas(W * 4, H)
+        for (let i = 0; i < 4; i++) {
+          eyes.ctx.drawImage(sprites, 0, 0, W, H, i * W, 0, W, H)
+          eyes.ctx.drawImage(
+            sprites, W * 3, EYES.sheetY + i * EYES.h, EYES.w, EYES.h,
+            i * W + EYES.x, EYES.y, EYES.w, EYES.h,
+          )
+        }
+        looks = eyes.canvas
         sheet = sprites
         wake.current()
       } catch {
@@ -241,14 +262,59 @@ export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelP
     }
 
     /** Leans the body by shifting rows sideways, pivoting at the bottom. */
-    const drawLeaning = (frame: number, dy: number, lean: number) => {
+    const drawLeaning = (frame: number, dy: number, lean: number, eyes = REST_EYES) => {
+      const source = eyes === REST_EYES ? sheet! : looks!
+      const column = eyes === REST_EYES ? frame : eyes
       let from = 0
       const shift = (y: number) => Math.round(lean * 19 * (1 - y / H))
       for (let y = 1; y <= H; y++) {
         if (y < H && shift(y) === shift(from)) continue
-        ctx.drawImage(sheet!, frame * W, from, W, y - from, shift(from), HEADROOM + dy + from, W, y - from)
+        ctx.drawImage(source, column * W, from, W, y - from, shift(from), HEADROOM + dy + from, W, y - from)
         from = y
       }
+    }
+
+    const orbitPoint = (angle: number) => ({
+      x: HEAD_X + Math.cos(angle) * ORBIT.rx,
+      y: ORBIT.y - Math.sin(angle) * ORBIT.ry,
+    })
+
+    /** Draws the half of the route that is behind (or in front of) the head. */
+    const drawRoute = (angle: number, travelled: number, behind: boolean) => {
+      ctx.fillStyle = STEEL
+      const length = Math.min(TRAIL, travelled)
+      for (let i = Math.ceil((angle + 0.3) / DASH); i * DASH < angle + length; i++) {
+        const a = i * DASH
+        if (Math.sin(a) > 0 !== behind) continue
+        // the oldest dashes shrink before they vanish
+        const size = a - angle > TRAIL - 0.9 ? 1 : 2
+        const p = orbitPoint(a)
+        ctx.fillRect(Math.round(p.x), Math.round(HEADROOM + p.y), size, size)
+      }
+    }
+
+    const drawPlane = (angle: number) => {
+      const turn = Math.PI * 2
+      const view = Math.round((((angle % turn) + turn) % turn) / turn * PLANE.views) % PLANE.views
+      const p = orbitPoint(angle)
+      ctx.drawImage(
+        sheet!, W * 3 + (view % 4) * PLANE.w, BALL + Math.floor(view / 4) * PLANE.h, PLANE.w, PLANE.h,
+        Math.round(p.x - PLANE.w / 2), Math.round(HEADROOM + p.y - PLANE.h / 2), PLANE.w, PLANE.h,
+      )
+    }
+
+    const drawTravel = (angle: number, travelled: number, frame: number, dy: number) => {
+      const side = Math.cos(angle)
+      const behind = Math.sin(angle) > 0
+      let eyes = REST_EYES
+      if (frame !== BLINK && Math.abs(side) > 0.3) {
+        eyes = side < 0 ? (side < -0.7 ? 0 : 1) : side > 0.7 ? 3 : 2
+      }
+      drawRoute(angle, travelled, true)
+      if (behind) drawPlane(angle)
+      drawLeaning(frame, dy, side * 0.2 * smooth(travelled), eyes)
+      drawRoute(angle, travelled, false)
+      if (!behind) drawPlane(angle)
     }
 
     const drawWater = (level: number) => {
@@ -395,7 +461,24 @@ export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelP
         if (frame === REST && u > 0.3 && u < 0.7) frame = BROWS
       }
 
-      if (surf !== null) {
+      if (wanted.current.activity === 'travel' && surf === null && flight === null) {
+        flight = now
+        const p = orbitPoint(Math.PI)
+        burst(p.x, p.y, now, 8)
+      } else if (wanted.current.activity !== 'travel' && flight !== null) {
+        flight = null
+        burst(planeAt.x, planeAt.y, now, 8)
+      }
+
+      if (flight !== null) {
+        // takes off on the left and heads behind the head first
+        const travelled = ((now - flight) / ORBIT.ms) * Math.PI * 2
+        const angle = Math.PI - travelled
+        planeAt = orbitPoint(angle)
+        // looks up when the plane passes behind the cap
+        if (frame === REST && Math.sin(angle) > 0.9) frame = BROWS
+        drawTravel(angle, travelled, frame, dy)
+      } else if (surf !== null) {
         const speed = moveSurf(surf, now, dt)
         flow += (dt / 1000) * mix(24, 105, speed)
         const t = now - surf.start
@@ -443,6 +526,7 @@ export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelP
         } else {
           ballStart = null
           surf = null
+          flight = null
           sparks = []
         }
       }
@@ -453,7 +537,8 @@ export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelP
       if (step > 0 && step < LIVE) {
         ctx.drawImage(blocks[step - 1], 0, HEADROOM)
       } else if (step === LIVE && still) {
-        drawBody(REST, 0)
+        if (wanted.current.activity === 'travel') drawTravel(Math.PI / 5, 2.4, REST, 0)
+        else drawBody(REST, 0)
         if (wanted.current.activity === 'football') drawBall(HEAD_X, HEAD_Y - BALL / 2 + 1, 0)
         if (wanted.current.activity === 'surf') drawWater(GLIDE - 8)
       } else if (step === LIVE) {
