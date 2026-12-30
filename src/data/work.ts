@@ -59,7 +59,7 @@ export const caseStudies: CaseStudy[] = [
       type: 'Self-initiated',
     },
     heroImage: '/assets/work/laws-and-patterns/laws-and-patterns.webp',
-    tools: ['Figma', 'SwiftUI', 'Next.js', 'Custom CLI', 'Supabase', 'Vercel', 'Claude Code', 'Grok Imagine', 'HyperFrames'],
+    tools: ['Figma', 'SwiftUI', 'Next.js', 'Custom CLI', 'Vercel', 'Claude Code', 'Grok Imagine', 'HyperFrames'],
     url: 'https://apps.apple.com/ch/app/designsnack-laws-patterns/id6754067995',
     urlLabel: 'App Store',
     nextSlug: 'amboss',

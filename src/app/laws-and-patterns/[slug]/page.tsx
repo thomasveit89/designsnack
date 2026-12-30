@@ -1,7 +1,6 @@
 import type { Metadata } from 'next'
 import { notFound } from 'next/navigation'
 import {
-  fetchAllPrinciplesSafe,
   fetchAllPrinciples,
   fetchExamplesForPrinciple,
 } from '@/lib/principles'
@@ -11,7 +10,7 @@ import { PrincipleDetailClient } from '@/components/laws/PrincipleDetailClient'
 export const dynamicParams = true
 
 export async function generateStaticParams() {
-  const principles = await fetchAllPrinciplesSafe()
+  const principles = await fetchAllPrinciples()
   return principles.map((p) => ({ slug: p.slug }))
 }
 
@@ -21,7 +20,7 @@ export async function generateMetadata({
   params: Promise<{ slug: string }>
 }): Promise<Metadata> {
   const { slug } = await params
-  const principles = await fetchAllPrinciplesSafe()
+  const principles = await fetchAllPrinciples()
   const principle = principles.find((p) => p.slug === slug)
   if (!principle) return {}
 

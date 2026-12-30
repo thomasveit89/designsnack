@@ -1,11 +1,11 @@
 import { notFound } from 'next/navigation'
-import { fetchAllPrinciples, fetchAllPrinciplesSafe, fetchExamplesForPrinciple } from '@/lib/principles'
+import { fetchAllPrinciples, fetchExamplesForPrinciple } from '@/lib/principles'
 import { PrincipleModal } from '@/components/laws/PrincipleModal'
 
 // A principle opened from the library: same URL as the full page, shown over the list.
 // Direct visits and reloads skip this and render app/laws-and-patterns/[slug].
 export async function generateStaticParams() {
-  const principles = await fetchAllPrinciplesSafe()
+  const principles = await fetchAllPrinciples()
   return principles.map((p) => ({ slug: p.slug }))
 }
 

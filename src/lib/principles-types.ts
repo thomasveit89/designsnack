@@ -1,4 +1,4 @@
-// Client-safe: no Supabase import. Import this in client components.
+// Client-safe: types and labels only. Import this in client components.
 
 export type PrincipleType = 'ux_law' | 'cognitive_bias' | 'heuristic'
 

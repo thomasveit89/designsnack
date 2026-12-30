@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Suspense } from 'react'
-import { fetchAllPrinciplesSafe, fetchLibraryTaxonomy } from '@/lib/principles'
+import { fetchAllPrinciples, fetchLibraryTaxonomy } from '@/lib/principles'
 import { PrinciplesLibrary, PrinciplesLibraryFallback } from '@/components/laws/PrinciplesLibrary'
 
 export const metadata: Metadata = {
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
 }
 
 export default async function LawsAndPatternsPage() {
-  const [principles, taxonomy] = await Promise.all([fetchAllPrinciplesSafe(), fetchLibraryTaxonomy()])
+  const [principles, taxonomy] = await Promise.all([fetchAllPrinciples(), fetchLibraryTaxonomy()])
 
   return (
     <div className="min-h-screen bg-[#06080E] text-white font-sans">
