@@ -1,18 +1,56 @@
 'use client'
 
-import { useCallback, useRef, useState } from 'react'
+import { useCallback, useRef, useState, type ReactNode } from 'react'
 import { motion, useInView } from 'framer-motion'
-import { PixelPortrait } from '@/components/ui/PixelPortrait'
+import { PixelPortrait, type PortraitActivity } from '@/components/ui/PixelPortrait'
 
 const ease = [0.22, 1, 0.36, 1] as const
+
+interface ActivityWordProps {
+  name: PortraitActivity
+  current: PortraitActivity | null
+  onChange: (next: PortraitActivity | null, reveal?: boolean) => void
+  children: ReactNode
+}
+
+/** A word in the text that makes the pixel portrait act it out. */
+function ActivityWord({ name, current, onChange, children }: ActivityWordProps) {
+  const pointerType = useRef('mouse')
+  const on = current === name
+
+  return (
+    <button
+      type="button"
+      aria-pressed={on}
+      className="cursor-pointer underline decoration-steel-mist decoration-dotted decoration-2 underline-offset-[6px] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-steel-mist"
+      onPointerEnter={(e) => e.pointerType === 'mouse' && onChange(name)}
+      onPointerLeave={(e) => e.pointerType === 'mouse' && onChange(null)}
+      onPointerDown={(e) => {
+        pointerType.current = e.pointerType
+      }}
+      onBlur={() => on && onChange(null)}
+      onClick={(e) => {
+        // Touch and keyboard toggle; the mouse already plays on hover.
+        if (e.detail !== 0 && pointerType.current === 'mouse') return
+        onChange(on ? null : name, true)
+      }}
+    >
+      {children}
+    </button>
+  )
+}
 
 export function About() {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: '-80px' })
   const photoRef = useRef<HTMLDivElement>(null)
-  const pointerType = useRef('mouse')
-  const [football, setFootball] = useState(false)
-  const stopFootball = useCallback(() => setFootball(false), [])
+  const [activity, setActivity] = useState<PortraitActivity | null>(null)
+  const stopActivity = useCallback(() => setActivity(null), [])
+
+  const changeActivity = (next: PortraitActivity | null, reveal = false) => {
+    setActivity(next)
+    if (next && reveal) photoRef.current?.scrollIntoView({ block: 'nearest' })
+  }
 
   return (
     <section
@@ -63,26 +101,14 @@ export function About() {
             <p>
               When I&apos;m not designing or building, I&apos;m travelling (40 countries and
               counting),{' '}
-              <button
-                type="button"
-                aria-pressed={football}
-                className="cursor-pointer underline decoration-steel-mist decoration-dotted decoration-2 underline-offset-[6px] transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-steel-mist"
-                onPointerEnter={(e) => e.pointerType === 'mouse' && setFootball(true)}
-                onPointerLeave={(e) => e.pointerType === 'mouse' && setFootball(false)}
-                onPointerDown={(e) => {
-                  pointerType.current = e.pointerType
-                }}
-                onBlur={stopFootball}
-                onClick={(e) => {
-                  // Touch and keyboard toggle; the mouse already plays on hover.
-                  if (e.detail !== 0 && pointerType.current === 'mouse') return
-                  setFootball(!football)
-                  if (!football) photoRef.current?.scrollIntoView({ block: 'nearest' })
-                }}
-              >
+              <ActivityWord name="football" current={activity} onChange={changeActivity}>
                 coaching football
-              </button>
-              , or foil surfing.
+              </ActivityWord>
+              , or{' '}
+              <ActivityWord name="surf" current={activity} onChange={changeActivity}>
+                foil surfing
+              </ActivityWord>
+              .
             </p>
           </div>
         </motion.div>
@@ -98,8 +124,8 @@ export function About() {
           <PixelPortrait
             src="/assets/tommy.webp"
             alt="Thomas Veit — Design Engineer based in Romanshorn, Switzerland"
-            football={football}
-            onLeaveView={stopFootball}
+            activity={activity}
+            onLeaveView={stopActivity}
           />
         </motion.div>
       </div>

@@ -12,6 +12,7 @@ import { useEffect, useRef, useState } from 'react'
 const W = 199
 const H = 241
 const HEADROOM = 80 // rows above the photo, where the ball flies
+const SIDE = 10 // columns either side of the photo; stays inside the mobile page padding
 const BALL = 17
 const REST = 0
 const BLINK = 1
@@ -27,8 +28,42 @@ const STEP_MS = 50
 const BOUNCE_MS = 950
 const DRIFT = [0, 4, -3, 2, -4, 3]
 const STEEL = '#768B9B'
+const FOAM = '#e4ebef'
 
-type Spark = { x: number; y: number; vx: number; vy: number; born: number }
+// Surfing: water rows are measured from the top of the photo, so a larger level is lower.
+const CHEST = 166
+const GLIDE = 206
+const DRAINED = H + 8
+const LIFT = -12 // how far the body rises when the foil takes off
+const DRAIN_MS = 600
+const TOUCH_EVERY = 7000
+const WATER = { foam: [228, 235, 239], light: [118, 139, 155], mid: [70, 92, 109], deep: [42, 58, 72] }
+
+export type PortraitActivity = 'football' | 'surf'
+
+type Spark = {
+  x: number
+  y: number
+  vx: number
+  vy: number
+  gravity: number
+  born: number
+  life: number
+  color: string
+}
+type Surf = { start: number; end: number | null; level: number; dy: number; lean: number; touches: number }
+
+const clamp01 = (v: number) => Math.min(1, Math.max(0, v))
+const mix = (a: number, b: number, v: number) => a + (b - a) * v
+const smooth = (v: number) => {
+  const c = clamp01(v)
+  return c * c * (3 - 2 * c)
+}
+/** Stable pseudo-random value in 0..1 for a pixel. */
+const hash = (x: number, y: number) => {
+  const v = Math.sin(x * 127.1 + y * 311.7) * 43758.5453
+  return v - Math.floor(v)
+}
 
 function makeCanvas(w: number, h: number) {
   const canvas = document.createElement('canvas')
@@ -72,13 +107,13 @@ function loadImage(src: string) {
 interface PixelPortraitProps {
   src: string
   alt: string
-  /** Keep a football in the air while true. */
-  football?: boolean
+  /** What pixel Tommy is doing; without one he just idles on hover. */
+  activity?: PortraitActivity | null
   /** Called when the portrait scrolls out of view. */
   onLeaveView?: () => void
 }
 
-export function PixelPortrait({ src, alt, football = false, onLeaveView }: PixelPortraitProps) {
+export function PixelPortrait({ src, alt, activity = null, onLeaveView }: PixelPortraitProps) {
   const rootRef = useRef<HTMLDivElement>(null)
   const imgRef = useRef<HTMLImageElement>(null)
   const canvasRef = useRef<HTMLCanvasElement>(null)
@@ -86,8 +121,8 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
   const [hovered, setHovered] = useState(false)
   const [pinned, setPinned] = useState(false)
 
-  const active = hovered || pinned || football
-  const wanted = useRef({ active, football })
+  const active = hovered || pinned || activity !== null
+  const wanted = useRef({ active, activity })
   const wake = useRef<() => void>(() => {})
   const raiseBrows = useRef<() => void>(() => {})
   const leaveView = useRef(onLeaveView)
@@ -99,16 +134,16 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
   // A short linger on the way out keeps quick mouse passes from flickering.
   useEffect(() => {
     if (active) {
-      wanted.current = { active, football }
+      wanted.current = { active, activity }
       wake.current()
       return
     }
     const id = setTimeout(() => {
-      wanted.current = { active: false, football: false }
+      wanted.current = { active: false, activity: null }
       wake.current()
     }, 250)
     return () => clearTimeout(id)
-  }, [active, football])
+  }, [active, activity])
 
   useEffect(() => {
     const root = rootRef.current
@@ -133,11 +168,33 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
     let ballAt = { x: 0, y: 0 }
     let bounces = 0
     let sparks: Spark[] = []
+    let surf: Surf | null = null
+    let flow = 0 // distance the water has streamed past
+    let lastNow = 0
+    let nextSpray = 0
+    const water = makeCanvas(W + SIDE * 2, H)
 
     const burst = (x: number, y: number, now: number, count: number) => {
       for (let i = 0; i < count; i++) {
         const a = (i / count) * Math.PI * 2 + 0.4
-        sparks.push({ x, y, vx: Math.cos(a) * 45, vy: Math.sin(a) * 45, born: now })
+        const vx = Math.cos(a) * 45
+        const vy = Math.sin(a) * 45
+        sparks.push({ x: x + vx * 0.12, y: y + vy * 0.12, vx, vy, gravity: 0, born: now, life: 280, color: STEEL })
+      }
+    }
+
+    const spray = (x: number, y: number, now: number, count: number, power: number, spread: number) => {
+      for (let i = 0; i < count; i++) {
+        sparks.push({
+          x: x + (Math.random() - 0.5) * spread,
+          y,
+          vx: (Math.random() - 0.5) * power,
+          vy: -power * (0.5 + Math.random() * 0.6),
+          gravity: 260,
+          born: now,
+          life: 450 + Math.random() * 350,
+          color: Math.random() < 0.55 ? FOAM : STEEL,
+        })
       }
     }
 
@@ -183,7 +240,98 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
       )
     }
 
+    /** Leans the body by shifting rows sideways, pivoting at the bottom. */
+    const drawLeaning = (frame: number, dy: number, lean: number) => {
+      let from = 0
+      const shift = (y: number) => Math.round(lean * 19 * (1 - y / H))
+      for (let y = 1; y <= H; y++) {
+        if (y < H && shift(y) === shift(from)) continue
+        ctx.drawImage(sheet!, frame * W, from, W, y - from, shift(from), HEADROOM + dy + from, W, y - from)
+        from = y
+      }
+    }
+
+    const drawWater = (level: number) => {
+      const cw = W + SIDE * 2
+      const image = water.ctx.createImageData(cw, H)
+      const drift = Math.floor(flow)
+      for (let sx = 0; sx < cw; sx++) {
+        const x = sx + drift
+        const surface = Math.round(level + Math.sin(x / 17) * 2.4 + Math.sin((sx + flow * 1.35) / 7.3) * 1.1)
+        const density = (Math.min(sx, cw - 1 - sx) + 1) / 15
+        for (let y = Math.max(0, surface); y < H; y++) {
+          // loose pixels at the sides instead of a hard edge
+          if (density < 1 && hash(x, y) > density) continue
+          const depth = y - surface
+          const checker = (x + y) % 2 === 0
+          let c = WATER.deep
+          if (depth === 0 || (depth === 1 && hash(x, 1) < 0.45)) c = WATER.foam
+          else if (depth < 4 || (depth < 7 && checker)) c = WATER.light
+          else if (depth < 17 || (depth < 21 && checker)) c = WATER.mid
+          if (depth > 8 && y % 6 === 2 && Math.sin((sx + flow * 1.2) / 10 + y * 1.7) > 0.74) c = WATER.light
+          const i = (y * cw + sx) * 4
+          image.data[i] = c[0]
+          image.data[i + 1] = c[1]
+          image.data[i + 2] = c[2]
+          image.data[i + 3] = 255
+        }
+      }
+      water.ctx.putImageData(image, 0, 0)
+      ctx.drawImage(water.canvas, -SIDE, HEADROOM)
+    }
+
+    const drawWind = (strength: number) => {
+      ctx.fillStyle = STEEL
+      ctx.globalAlpha = 0.55 * strength
+      const span = W + SIDE * 2 + 60
+      for (let i = 0; i < 6; i++) {
+        const x = span - ((flow * (1.5 + (i % 3) * 0.35) + i * 83) % span) - SIDE - 30
+        ctx.fillRect(Math.round(x), HEADROOM + 8 + ((i * 47) % 118), 12 + (i % 3) * 7, 1)
+      }
+      ctx.globalAlpha = 1
+    }
+
+    /** Water rises, the foil takes off, then carving turns with an occasional touchdown. */
+    const moveSurf = (s: Surf, now: number, dt: number) => {
+      if (s.end !== null) {
+        const k = clamp01((dt * 2) / Math.max(dt, s.end + DRAIN_MS - now)) // fast first, then easing out
+        s.level = mix(s.level, DRAINED, k)
+        s.dy = mix(s.dy, 0, k)
+        s.lean = mix(s.lean, 0, k)
+        return 0
+      }
+      const t = now - s.start
+      const rise = smooth(t / 550)
+      const crouch = smooth((t - 550) / 300)
+      const lift = smooth((t - 850) / 650)
+      const glide = t - 1500
+      const ramp = smooth(glide / 1500)
+
+      const cycle = glide > 0 ? glide % TOUCH_EVERY : 0
+      const touch = Math.sin(clamp01((cycle - 5600) / 900) * Math.PI)
+      const touches = glide > 0 ? Math.floor((glide + TOUCH_EVERY - 6050) / TOUCH_EVERY) : 0
+
+      s.level = mix(mix(DRAINED, CHEST, rise), GLIDE, lift) - touch * 9
+      s.dy = mix(rise * 6 + crouch * 5, LIFT, lift) + ramp * Math.sin(glide / 620) * 2 + touch * 11
+      s.lean = ramp * Math.sin(glide / 640) * (1 - touch * 0.6)
+
+      if (now > nextSpray) {
+        nextSpray = now + 60
+        if (lift > 0 && lift < 1) spray(HEAD_X + 6, s.level, now, 6, 110, 150)
+        else if (Math.abs(s.lean) > 0.45) {
+          spray(s.lean > 0 ? W - 20 : 20, s.level, now, 2, 40 + Math.abs(s.lean) * 45, 26)
+        }
+      }
+      if (touches > s.touches) {
+        s.touches = touches
+        spray(HEAD_X + 6, s.level, now, 34, 120, 170)
+      }
+      return lift
+    }
+
     const drawLive = (now: number) => {
+      const dt = Math.min(50, now - lastNow)
+      lastNow = now
       let dy = now % 3000 < 1400 ? 0 : 1 // breathing
       let frame = REST
 
@@ -200,12 +348,27 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
         }
       }
 
-      if (wanted.current.football && ballStart === null) {
+      const playing = wanted.current.activity === 'football'
+      const surfing = wanted.current.activity === 'surf'
+
+      if (surfing && surf === null) {
+        surf = { start: now, end: null, level: DRAINED, dy: 0, lean: 0, touches: 0 }
+      } else if (!surfing && surf !== null && surf.end === null) {
+        surf.end = now
+        // a few drops run off the cap
+        for (const [x, delay] of [[70, 0], [118, 90], [84, 190]]) {
+          sparks.push({ x, y: 22, vx: 0, vy: 10, gravity: 420, born: now + delay, life: 420, color: FOAM })
+        }
+      }
+      if (surf !== null && surf.end !== null && now - surf.end > DRAIN_MS) surf = null
+
+      // the ball waits until the water is gone
+      if (playing && surf === null && ballStart === null) {
         ballStart = now - BOUNCE_MS / 2 // appears at the top of its arc
         bounces = 0
         const peak = narrow.matches ? 24 : 46
         burst(HEAD_X + 2, HEAD_Y - BALL / 2 - peak, now, 8)
-      } else if (!wanted.current.football && ballStart !== null) {
+      } else if (!playing && ballStart !== null) {
         ballStart = null
         burst(ballAt.x, ballAt.y, now, 8)
       }
@@ -232,14 +395,29 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
         if (frame === REST && u > 0.3 && u < 0.7) frame = BROWS
       }
 
-      drawBody(frame, dy)
+      if (surf !== null) {
+        const speed = moveSurf(surf, now, dt)
+        flow += (dt / 1000) * mix(24, 105, speed)
+        const t = now - surf.start
+        if (surf.end === null && t > 800 && t < 1900) frame = BROWS
+        if (speed > 0) drawWind(speed)
+        drawLeaning(frame, Math.round(surf.dy), surf.lean)
+        drawWater(surf.level)
+      } else {
+        drawBody(frame, dy)
+      }
       if (ballStart !== null) drawBall(ballAt.x, ballAt.y, Math.floor(now / 90) % 8)
 
-      ctx.fillStyle = STEEL
-      sparks = sparks.filter((s) => now - s.born < 280)
+      sparks = sparks.filter((s) => now - s.born < s.life)
       for (const s of sparks) {
         const age = (now - s.born) / 1000
-        ctx.fillRect(Math.round(s.x + s.vx * (age + 0.12)), Math.round(HEADROOM + s.y + s.vy * (age + 0.12)), 2, 2)
+        if (age < 0) continue
+        ctx.fillStyle = s.color
+        ctx.fillRect(
+          Math.round(s.x + s.vx * age),
+          Math.round(HEADROOM + s.y + s.vy * age + (s.gravity * age * age) / 2),
+          2, 2,
+        )
       }
     }
 
@@ -249,9 +427,13 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
       const goal = wanted.current.active ? LIVE : 0
       const still = reduced.matches
 
+      // let the water drain before turning back into the photo
+      const draining = goal === 0 && surf !== null
+
       if (still) {
         step = goal
-      } else if (step !== goal && now - lastStep >= STEP_MS) {
+        surf = null
+      } else if (step !== goal && !draining && now - lastStep >= STEP_MS) {
         step += Math.sign(goal - step)
         lastStep = now
         if (step === LIVE) {
@@ -260,17 +442,20 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
           browsUntil = 0
         } else {
           ballStart = null
+          surf = null
           sparks = []
         }
       }
 
-      ctx.clearRect(0, 0, W, H + HEADROOM)
+      ctx.setTransform(1, 0, 0, 1, SIDE, 0)
+      ctx.clearRect(-SIDE, 0, W + SIDE * 2, H + HEADROOM)
       img.style.opacity = step === 0 ? '1' : '0'
       if (step > 0 && step < LIVE) {
         ctx.drawImage(blocks[step - 1], 0, HEADROOM)
       } else if (step === LIVE && still) {
         drawBody(REST, 0)
-        if (wanted.current.football) drawBall(HEAD_X, HEAD_Y - BALL / 2 + 1, 0)
+        if (wanted.current.activity === 'football') drawBall(HEAD_X, HEAD_Y - BALL / 2 + 1, 0)
+        if (wanted.current.activity === 'surf') drawWater(GLIDE - 8)
       } else if (step === LIVE) {
         drawLive(now)
       }
@@ -322,11 +507,15 @@ export function PixelPortrait({ src, alt, football = false, onLeaveView }: Pixel
       <img ref={imgRef} src={src} alt={alt} className="block w-full rounded-t-[16px]" />
       <canvas
         ref={canvasRef}
-        width={W}
+        width={W + SIDE * 2}
         height={H + HEADROOM}
         aria-hidden="true"
-        className="pointer-events-none absolute bottom-0 left-0 z-10 w-full"
-        style={{ imageRendering: 'pixelated' }}
+        className="pointer-events-none absolute bottom-0 z-10"
+        style={{
+          imageRendering: 'pixelated',
+          left: `${(-SIDE / W) * 100}%`,
+          width: `${((W + SIDE * 2) / W) * 100}%`,
+        }}
       />
       <button
         type="button"
