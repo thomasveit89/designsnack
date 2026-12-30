@@ -23,7 +23,7 @@ export default function LawsAndPatternsPage() {
       oneLiner={project.oneLiner}
       meta={project.meta}
       heroImage={null}
-      heroVideo="/assets/work/laws-and-patterns/laws-and-patterns.mp4"
+      heroVideo="/assets/work/laws-and-patterns/laws-and-patterns-2.mp4"
       tools={project.tools}
       url={project.url}
       urlLabel={project.urlLabel}
